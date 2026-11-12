@@ -20,6 +20,18 @@ Reutiliza el **mismo origen, proveedor y referencia de cuenta** al importar de n
 
 > Brújula no solicita credenciales del bróker ni se conecta extraoficialmente a tu banco para completar registros.
 
+## Extractos de ING · XLS binario
+
+Selecciona el `.xls` original de ING; renombrar otro formato no lo convierte. Brújula reconoce una sola hoja de movimientos tras sus filas introductorias, con **F. VALOR, CATEGORÍA, SUBCATEGORÍA, DESCRIPCIÓN, COMENTARIO, IMPORTE (€) y SALDO (€)**. También admite unidades EUR explícitas. El límite es de 20 MB, 50.000 filas físicas y 32 columnas; se rechazan filas inválidas, otras divisas y varias hojas.
+
+- **Fecha valor, no de operación.** Conserva las columnas originales F. VALOR e IMPORTE. La vista previa muestra fecha, descripción, importe y saldo acumulado.
+- **Solo movimientos de efectivo.** Los importes positivos son ingresos; los negativos, reintegros. Los pagos no se convierten en compras de valores. Se proponen importes netos en EUR.
+- **Tus clasificaciones siguen siendo tuyas.** Se conserva la descripción, pero las categorías y comentarios bancarios no crean etiquetas ni reglas automáticas.
+- **Sin inventar un cierre.** El saldo por fila ayuda a comparar movimientos, pero no declara el efectivo global. El objetivo queda vacío; indícalo solo si puedes comprobar el total actual del origen seleccionado, siguiendo la conciliación común explicada abajo.
+- **Reimporta con coherencia.** Las coincidencias usan fecha, descripción normalizada, importe firmado, saldo y número de apariciones. Cambiar una categoría o comentario bancario no crea otro movimiento. Las filas idénticas se conservan por separado; un archivo parcial o solapado aún puede omitir una aparición distinta. Reutiliza el mismo alias y prefiere el extracto completo.
+
+El lector XLS es gratuito, funciona localmente y solo se descarga al abrir un XLS binario. Analizar el archivo no requiere credenciales ni subirlo al banco o a un servicio externo. El guardado utiliza tu cartera local o alojada existente. El formulario enlaza la licencia del lector.
+
 ## Duplicados y archivos incompletos
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.

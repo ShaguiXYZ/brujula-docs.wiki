@@ -20,6 +20,18 @@ Use the **same origin, provider and account reference** when reimporting the sam
 
 > Brújula does not ask for broker credentials or connect unofficially to your bank to complete missing records.
 
+## ING account statements · binary XLS
+
+Choose ING's original `.xls` export; renaming another format does not convert it. Brújula recognizes a single transaction sheet after its introductory rows, with **F. VALOR, CATEGORÍA, SUBCATEGORÍA, DESCRIPCIÓN, COMENTARIO, IMPORTE (€) and SALDO (€)**. Explicit EUR units are also accepted. Files are limited to 20 MB, 50,000 physical rows and 32 columns; invalid rows, other currencies and multiple sheets are rejected.
+
+- **Value date, not operation date.** Keep F. VALOR and IMPORTE mapped to their original columns. Preview displays date, description, amount and running balance.
+- **Cash movements only.** Positive amounts become income; negative amounts become withdrawals. Payments are not security purchases. Amounts default to net EUR.
+- **Your classifications stay yours.** Descriptions are retained, but bank categories and comments do not create labels or automatic rules.
+- **No invented closing balance.** Row balances support matching, not a document-level cash declaration. Expected cash starts blank; enter it only when you can verify the selected origin's current total, following the shared reconciliation below.
+- **Reimport consistently.** Matches use date, normalized description, signed amount, balance and occurrence count. Changing a bank category or comment does not create another movement. Identical rows are retained separately; incomplete or overlapping exports may still skip a distinct occurrence. Reuse the same account nickname and prefer the complete statement.
+
+The free XLS reader runs locally and is downloaded only when a binary XLS is opened. No bank credentials or file upload are required for parsing. Saving uses your existing local or hosted portfolio. The import form links to the reader's license.
+
 ## Duplicates and incomplete files
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
