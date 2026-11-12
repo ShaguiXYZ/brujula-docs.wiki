@@ -1,0 +1,35 @@
+# Help and common questions
+
+[Home](Home) · **English** · [Español](Ayuda)
+
+## I was approved, but I still cannot enter
+
+Use the offered access-check/retry control or sign in again with the approved Google account. Authorization does not mean an invitation email was sent, nor does it automatically share an existing portfolio.
+
+## A combined portfolio does not reflect an original's changes
+
+This is expected: combinations are snapshots. Import subsequent records into the correct origin of the combined portfolio. Read [Portfolios](Portfolios) before adding another source.
+
+## I cannot see another member's labels
+
+Labels are private per user. Shared financial records do not make personal labels visible.
+
+## Figures are partial or unavailable
+
+Read the nearby explanation before interpreting a total. Check missing costs, cash directions, quote dates/currencies and import coverage. Do not equate unknown information with zero.
+
+## An operation failed
+
+1. Read the inline error and any saved-progress warning.
+2. Keep the current draft and original files.
+3. Use the specific retry action when offered.
+4. If the warning says data was already saved, reload/review it instead of repeating creation or combination.
+5. If you contact an administrator, describe the screen, action, approximate time and expected outcome without financial or identity details. Use the provided sanitized diagnostic when available.
+
+Never send passwords, raw statements or backups in a public report. Do not promise that automatic reporting captured every problem.
+
+## A guide screenshot looks different
+
+Examples use fictional data. Screenshots may be in English and the guide may be ahead of your deployed version. Start with the controls and warnings actually shown in your installation.
+
+**Continue:** [Getting started](Getting-started) · [Privacy & backups](Privacy-and-backups)

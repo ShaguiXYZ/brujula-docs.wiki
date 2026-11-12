@@ -1,0 +1,35 @@
+# Ayuda y preguntas frecuentes
+
+[Inicio](Inicio) · [English](Help) · **Español**
+
+## Aprobaron mi acceso, pero no puedo entrar
+
+Utiliza el control de comprobación/reintento o inicia sesión con la cuenta de Google autorizada. Aprobar el acceso no significa enviar un correo de invitación ni compartir automáticamente una cartera existente.
+
+## La cartera combinada no refleja cambios en una original
+
+Es lo esperado: las combinaciones son instantáneas. Importa los registros posteriores en el origen correcto de la cartera combinada. Consulta [Carteras](Carteras) antes de añadir otro origen.
+
+## No veo las etiquetas de otro miembro
+
+Las etiquetas son privadas por usuario. Compartir registros financieros no hace visibles las etiquetas personales.
+
+## Las cifras son parciales o no están disponibles
+
+Lee su explicación antes de interpretar el total. Comprueba costes ausentes, dirección del efectivo, fechas/monedas de las cotizaciones y cobertura de importación. Lo desconocido no equivale a cero.
+
+## Una operación ha fallado
+
+1. Lee el error y cualquier aviso sobre progreso guardado.
+2. Conserva el borrador y los archivos originales.
+3. Utiliza el reintento específico cuando se ofrezca.
+4. Si el aviso dice que los datos ya se guardaron, recarga y revisa en lugar de repetir una creación o combinación.
+5. Al contactar con un administrador, indica pantalla, acción, hora aproximada y resultado esperado, sin datos financieros ni identidades. Utiliza el diagnóstico saneado ofrecido cuando exista.
+
+Nunca envíes contraseñas, extractos originales ni copias en un informe público. No presupongas que el reporte automático capturó todos los fallos.
+
+## La captura de la guía no coincide con mi pantalla
+
+Los ejemplos son ficticios. Las capturas pueden estar en inglés y la guía adelantarse a tu versión publicada. Sigue los controles y avisos que realmente muestre tu instalación.
+
+**Continuar:** [Primeros pasos](Primeros-pasos) · [Privacidad y copias](Privacidad-y-copias)

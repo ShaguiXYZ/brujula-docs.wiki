@@ -1,0 +1,38 @@
+# Portfolios
+
+[Home](Home) · **English** · [Español](Carteras)
+
+## Create and share deliberately
+
+Manage portfolios in **Preferences → Portfolios**. A new portfolio starts private and becomes active after successful creation. Sharing is a separate owner-controlled action; application access does not imply access to every portfolio.
+
+Members may see the portfolio's financial records according to their role. Your labels remain private to you.
+
+## Combine two portfolios
+
+1. Select two nonempty portfolios you own.
+2. Review whether they represent independent accounts or the same complete real account.
+3. Review the preview and warnings before confirmation.
+4. Create the combined portfolio and check its totals.
+
+The result is a **new private snapshot**. Originals are unchanged. Changing an original later does **not** update the combination, and importing into the combination does not update an original.
+
+Use same-account mode only when the sources really describe the same complete account. Contradictions or partial overlap need review, not forced merging.
+
+## Add another source without another portfolio
+
+Select an owned combined portfolio, then use **Preferences → Portfolios → Add portfolio to this combination**. Review the incoming source before confirming. The destination keeps its identity, settings and sharing; the source stays unchanged.
+
+If the destination is shared, its existing members can see added financial records. Repeated sources and ambiguous overlaps may be blocked.
+
+## Keep future figures coherent
+
+- Import and reconcile against the correct original origin; reuse its provider/account reference.
+- Account cash closes, holdings adjustments and cost conventions remain independent.
+- Review transfers between your own accounts; do not treat them as new income or consumption.
+- Combining starts future personal-finance rules, budgets and recurring entries empty; extending preserves the destination's settings, not the incoming source's future settings.
+- Avoid editing sources or the destination during review/confirmation. Large hosted operations may be rejected by safety limits.
+
+> If a warning says data was saved but opening or preference saving failed, reload and inspect the destination. **Do not repeat the combination/addition.**
+
+**Related:** [Imports](Imports) · [Personal finances](Personal-finances) · [Backups](Privacy-and-backups)

@@ -1,0 +1,38 @@
+# Finanzas personales
+
+[Inicio](Inicio) · [English](Personal-finances) · **Español**
+
+## Empieza por la actividad de la cuenta
+
+La pestaña **Finanzas personales** del resumen muestra primero entradas, salidas y flujo neto de efectivo del periodo.
+
+**Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
+
+## Utiliza la vista personal opcional
+
+Abre **Economía personal · opcional** para clasificar la actividad registrada.
+
+1. Selecciona cartera, periodo y filtros de etiquetas.
+2. Confirma una categoría principal por movimiento: ingreso, consumo, inversión, rentas de inversión o transferencia propia.
+3. Resuelve direcciones de efectivo desconocidas; no las deduzcas solo por el nombre.
+4. Revisa ingresos, consumo y su **excedente registrado**.
+
+| Cifra | Significado |
+| --- | --- |
+| Excedente registrado | Ingresos registrados menos consumo clasificado. |
+| Flujos netos de inversión | Actividad de inversión, separada del consumo. |
+| Cobertura | Clasificación de los registros disponibles; no demuestra que estén todas las cuentas del hogar. |
+
+Las transferencias propias no deben inflar ingresos ni consumo. La falta de datos puede producir subtotales o cifras no disponibles. Los importes personales siguen en EUR registrados aunque cambies la moneda visual de las inversiones.
+
+## Presupuestos y pagos recurrentes
+
+Los presupuestos mensuales usan el último mes del rango seleccionado; elegir varios meses no multiplica el límite. Confirma por separado las recurrencias para incorporarlas al calendario.
+
+Una recurrencia es una previsión: **Brújula no programa pagos bancarios**.
+
+## Protege tus preferencias
+
+Clasificaciones, reglas, presupuestos y recurrencias son privados del navegador, usuario y cartera. No se sincronizan automáticamente ni forman parte de la copia de movimientos. Exporta su archivo independiente antes de cambiar de dispositivo o restaurar.
+
+**Relacionado:** [Combinación de carteras](Carteras) · [Privacidad y copias](Privacidad-y-copias)

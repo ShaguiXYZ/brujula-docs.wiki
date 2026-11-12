@@ -1,0 +1,42 @@
+# Labels and automatic rules
+
+[Home](Home) · **English** · [Español](Etiquetas)
+
+## Two tasks, two spaces
+
+| Catalog | Automation |
+| --- | --- |
+| Create, find, rename or delete your vocabulary. | Define name rules or asset links for future transactions. |
+
+Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
+
+![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
+
+*Demonstration catalog. Counts describe your assignments, not everyone else's.*
+
+## Create a rule without losing your draft
+
+1. Create a label in **Catalog**, entering its name without the display prefix `#`.
+2. Open **Automation → Create or configure a rule**.
+3. Choose movement name or asset; provide its matching identity.
+4. Select up to five existing labels, then save.
+
+You can switch to Catalog to create a missing label and return: the rule draft stays intact and the new label is immediately available.
+
+![Automatic-rule editor showing an exact-name rule with a fictional label](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
+
+*Rules apply only to new transactions. Existing history is not relabelled.*
+
+Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
+
+## Assign labels to existing transactions
+
+In **Transactions**, use **+ Label** and select existing labels. Unchecking removes an assignment, not the catalog entry. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
+
+## Rename and delete safely
+
+Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. Confirm the scope shown on screen. Deleting a label does not delete transactions. Renaming to an existing label merges without duplicate assignments.
+
+Labels are private per user, including shared portfolios; the vocabulary is reusable across your portfolios. If a batch partially succeeds, saved changes remain and **Retry remaining changes** continues the unfinished work.
+
+**Related:** [Imports](Imports) · [Privacy](Privacy-and-backups)

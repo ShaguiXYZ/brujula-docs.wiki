@@ -1,0 +1,42 @@
+# Etiquetas y reglas automáticas
+
+[Inicio](Inicio) · [English](Labels) · **Español**
+
+## Dos tareas, dos espacios
+
+| Catálogo | Automatización |
+| --- | --- |
+| Crea, encuentra, renombra o elimina tu vocabulario. | Define reglas por nombre o vínculos a activos para futuros movimientos. |
+
+Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas de diez resultados. Automatización permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
+
+![Catálogo con etiquetas ficticias y controles separados para crear y buscar](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
+
+*Catálogo de demostración en inglés. Los recuentos corresponden a tus asignaciones, no a las de otros usuarios.*
+
+## Crea una regla sin perder el borrador
+
+1. Crea una etiqueta en **Catálogo**, sin escribir el prefijo visual `#`.
+2. Abre **Automatización → Crear o configurar una regla**.
+3. Elige nombre de movimiento o activo e indica su identidad.
+4. Selecciona hasta cinco etiquetas existentes y guarda.
+
+Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se conserva y la nueva etiqueta aparece inmediatamente al regresar.
+
+![Editor de reglas automáticas con un nombre exacto y una etiqueta ficticia](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
+
+*Demostración en inglés. Las reglas solo afectan a movimientos nuevos; no reetiquetan el historial.*
+
+Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
+
+## Etiqueta movimientos existentes
+
+En **Movimientos**, pulsa **+ Etiqueta** y selecciona etiquetas existentes. Desmarcar quita la asignación, no la entrada del catálogo. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
+
+## Renombra y elimina con seguridad
+
+Renombrar/eliminar desde Catálogo afecta a tus asignaciones en todas las carteras, aunque la búsqueda esté filtrada. Confirma el alcance indicado. Eliminar una etiqueta nunca borra movimientos; renombrarla como otra existente las fusiona sin duplicados.
+
+Las etiquetas son privadas por usuario, también en carteras compartidas; el vocabulario se reutiliza entre tus carteras. Si una operación termina parcialmente, lo guardado se conserva y **Reintentar lo pendiente** continúa lo que falta.
+
+**Relacionado:** [Importaciones](Importaciones) · [Privacidad](Privacidad-y-copias)
