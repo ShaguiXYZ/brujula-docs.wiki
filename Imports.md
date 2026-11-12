@@ -13,7 +13,8 @@ Keep the original export and make a backup before a substantial import. Use a fo
 3. Confirm its source/provider and a stable account reference.
 4. In a combined portfolio, select the correct original account origin.
 5. Review dates, amounts, cash direction, duplicates and rejected rows.
-6. Save only after the preview agrees with the source, then review the import result.
+6. Optionally enter expected cash and review its amount convention, as explained below.
+7. Save only after the preview agrees with the source, then review the import result.
 
 Use the **same origin, provider and account reference** when reimporting the same account. Another real account needs its own identity.
 
@@ -23,10 +24,35 @@ Use the **same origin, provider and account reference** when reimporting the sam
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
 
-For supported Openbank statements, an opening cash balance can be calculated only when the application confirms sufficient coverage in an empty portfolio. It is an inferred reconciliation, not a bank-certified historical balance.
+## Reconcile expected cash · optional
+
+The same cash section is available for every provider and backup import.
+
+![Optional expected cash and gross or net amount controls in the import form, using a fictional EUR 70 target](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/import-cash-en.png)
+
+*The common import form. This example uses synthetic data; entering a target does not certify the document's historical balance.*
+
+1. **Check the scope.** Enter the current cash of the entire selected account origin, including transactions already saved through today. Without separate origins, this is the whole portfolio. The provider/account nickname identifies imports; it does not create a separate cash ledger.
+2. **Enter or review the target.** A supported document-level EUR balance prefills the field, for example an Openbank header balance. Without it, or for another currency, the field stays blank. Check its date and coverage, then correct or clear it. A row's running balance is not used. Blank skips reconciliation; **zero is a valid target**.
+3. **Choose gross or net amounts.** Gross deducts fees and taxes separately; net assumes they are already included. This also affects purchase costs and reported results. Follow the document's convention, not a guess.
+4. **Review and confirm.** Brújula lists active closes on or after the earliest imported date in this origin. Continuing voids those reviewed closes and saves the calculated replacement; cancelling makes no financial changes. Other origins and earlier closes are preserved.
+
+### Why the closing amount can differ from your target
+
+The closing date is the **earliest imported day**, including duplicate rows. The close includes that whole day and earlier activity; only later saved, deduplicated flows through today are added.
+
+**Calculated close = expected cash − later cash flows.**
+
+For example, with a EUR 69.10 target and a later EUR 30.90 withdrawal, the earliest-day close is EUR 100.00. Adding that later withdrawal reaches EUR 69.10 without counting first-day activity twice.
+
+This works in an existing portfolio too. It is a calculated reconciliation, not a bank-certified historical balance. Invalid or skipped rows and unknown later cash flows prevent reconciliation rather than silently producing a plausible total. Do not edit the account during review and saving.
+
+## If cash verification fails
+
+Transactions may already have been saved even if the cash close failed, or a lost response may leave its status uncertain. Read the warning, reload cash and inspect the balance log before continuing. Reimporting the same file with the same identity skips duplicates and asks for a fresh reconciliation confirmation. Do not delete valid transactions or change the account reference to retry.
 
 ## After importing
 
-Check transaction counts and account activity. Apply private labels, reconcile balances if necessary, and retain the import report. A correction does not justify deleting unrelated original records.
+Check transaction counts and account activity. When you provided expected cash, look for **Expected cash verified**: the saved, deduplicated history must reach the target to the cent. Review the calculated close and any voided records in the cash log. Apply private labels and retain the import report. A correction does not justify deleting unrelated original records.
 
 **Related:** [Portfolios and origins](Portfolios) · [Labels](Labels) · [Help](Help)

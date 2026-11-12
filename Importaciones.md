@@ -13,7 +13,8 @@ Conserva el extracto original y realiza una copia antes de una importación impo
 3. Confirma su fuente/proveedor y una referencia de cuenta estable.
 4. En una cartera combinada, selecciona el origen de la cuenta original.
 5. Revisa fechas, importes, dirección del efectivo, duplicados y filas rechazadas.
-6. Guarda solo si la vista previa coincide con el extracto y comprueba el resultado.
+6. Si lo necesitas, indica el efectivo esperado y revisa la convención de importes explicada abajo.
+7. Guarda solo si la vista previa coincide con el extracto y comprueba el resultado.
 
 Reutiliza el **mismo origen, proveedor y referencia de cuenta** al importar de nuevo esa cuenta. Otra cuenta real necesita una identidad distinta.
 
@@ -23,10 +24,35 @@ Reutiliza el **mismo origen, proveedor y referencia de cuenta** al importar de n
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.
 
-En extractos Openbank compatibles, solo puede calcularse un saldo inicial si la aplicación confirma cobertura suficiente en una cartera vacía. Es una conciliación inferida, no un saldo histórico certificado por el banco.
+## Conciliar el efectivo esperado · opcional
+
+Todos los proveedores y la importación de copias ofrecen la misma sección de efectivo.
+
+![Campo opcional de efectivo esperado y selector de importes brutos o netos, con un objetivo ficticio de 70 EUR](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/import-cash-en.png)
+
+*Formulario común de importación, mostrado en inglés con datos ficticios. Indicar un objetivo no certifica el saldo histórico del documento.*
+
+1. **Comprueba el alcance.** Indica el efectivo actual de todo el origen contable seleccionado, incluidos los movimientos ya guardados hasta hoy. Sin orígenes separados, corresponde a toda la cartera. El alias de proveedor/cuenta identifica las importaciones; no crea un registro de efectivo independiente.
+2. **Introduce o revisa el objetivo.** Un saldo documental compatible en EUR, como la cabecera de Openbank, inicializa el campo. Sin ese dato, o si está en otra divisa, queda vacío. Comprueba su fecha y cobertura; después corrígelo o bórralo. No se usa el saldo acumulado de una fila. Vacío omite la conciliación; **cero es un objetivo válido**.
+3. **Elige importes brutos o netos.** Con brutos se restan aparte comisiones e impuestos; con netos se consideran incluidos. También afecta al coste de compra y los resultados. Sigue la convención del documento, no una suposición.
+4. **Revisa y confirma.** Brújula enumera los cierres activos de ese origen desde la fecha más antigua importada. Continuar anula los cierres revisados y guarda el sustituto calculado; cancelar no cambia los datos financieros. Se conservan los otros orígenes y los cierres anteriores.
+
+### Por qué el cierre puede diferir del objetivo
+
+La fecha de cierre es el **día más antiguo importado**, incluidas las filas duplicadas. El cierre incluye ese día completo y la actividad anterior; solo se suman los movimientos posteriores, guardados y deduplicados, hasta hoy.
+
+**Cierre calculado = efectivo esperado − flujos posteriores.**
+
+Por ejemplo, con un objetivo de 69,10 EUR y una retirada posterior de 30,90 EUR, el cierre del primer día será 100,00 EUR. Aplicar esa retirada posterior permite llegar a 69,10 EUR sin contar dos veces la actividad del primer día.
+
+También funciona en carteras con datos previos. Es una conciliación calculada, no un saldo histórico certificado por el banco. Las filas inválidas u omitidas y los flujos posteriores desconocidos impiden conciliar en lugar de producir un total aparentemente correcto. No edites la cuenta durante la revisión y el guardado.
+
+## Si falla la comprobación del efectivo
+
+Los movimientos pueden haberse guardado aunque falle el cierre; perder la respuesta también puede dejar su estado incierto. Lee el aviso, recarga el efectivo y revisa el registro de saldos antes de continuar. Reimportar el mismo archivo con la misma identidad omite duplicados y solicita una nueva confirmación de conciliación. No borres movimientos válidos ni cambies la referencia para reintentar.
 
 ## Después de importar
 
-Comprueba los recuentos y la actividad de la cuenta. Aplica etiquetas privadas, concilia los saldos cuando corresponda y conserva el informe. Una corrección no justifica borrar registros originales ajenos al problema.
+Comprueba los recuentos y la actividad de la cuenta. Si indicaste efectivo esperado, busca **Efectivo esperado comprobado**: el historial guardado y deduplicado debe alcanzar el objetivo al céntimo. Revisa el cierre calculado y los registros anulados en el historial de efectivo. Aplica etiquetas privadas y conserva el informe. Una corrección no justifica borrar registros originales ajenos al problema.
 
 **Relacionado:** [Carteras y orígenes](Carteras) · [Etiquetas](Etiquetas) · [Ayuda](Ayuda)
