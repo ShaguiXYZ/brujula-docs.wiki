@@ -6,6 +6,8 @@
 
 - El modo local guarda los registros en tu dispositivo; no lo protege una sesión de Google.
 - El modo alojado controla el acceso por usuario y cartera. Compartirla permite a los miembros autorizados ver sus registros financieros.
+- La aplicación instalada para Windows utiliza el modo local: su archivo SQLite se guarda en `%LOCALAPPDATA%\Brujula\data` y no se sincroniza con la web alojada. La web sigue utilizando su almacenamiento remoto actual.
+- La aplicación local necesita Internet para comprobar y descargar una actualización si la apruebas. Los símbolos consultados pueden enviarse al proveedor de cotizaciones seleccionado; los movimientos de la cartera no se envían.
 - Las etiquetas y asignaciones siguen privadas por usuario.
 - Leer esta wiki pública no inicia sesión ni concede acceso a carteras.
 

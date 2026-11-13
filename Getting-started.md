@@ -10,6 +10,17 @@
 
 Local information is not automatically moved to hosted storage when you sign in.
 
+## Use the local Windows app
+
+Choose this option if you want portfolio records to remain on your device instead of using the hosted service.
+
+1. Download the [Windows 64-bit local app](https://shagui-finance.web.app/local-updates/brujula-windows-x64.zip) and extract the ZIP.
+2. Run `Install-Brujula.cmd`; administrator permission is not required.
+3. If you have been using Brújula from Visual Studio Code, provide the full path to its `data\brujula.sqlite` file when asked. The installer verifies and copies it; it does not change or delete the original.
+4. Open Brújula from the Windows Start menu.
+
+The installed app stores its database at `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separate from files that are updated. It does not sync with the hosted website, which continues to work independently. Updates are checked against production only; Brújula asks before downloading and backs up the database before switching versions. Internet is needed for update checks and downloads. Portfolio records stay on your device; requested market symbols may be sent to the selected quote provider.
+
 ## 2. Sign in, when required
 
 1. Open your Brújula address.

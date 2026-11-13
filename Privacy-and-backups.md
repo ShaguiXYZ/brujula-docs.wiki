@@ -6,6 +6,8 @@
 
 - Local mode stores records on your device; it is not protected by a Google session.
 - Hosted mode uses authenticated portfolio access. Sharing a portfolio exposes its financial records to permitted members.
+- The installed Windows app is local mode: its SQLite file is stored in `%LOCALAPPDATA%\Brujula\data` and is not synchronized to the hosted website. The website continues to use its existing hosted storage.
+- The local app needs internet to check and download an update after you approve it. Requested market symbols may be sent to the selected quote provider; portfolio transactions are not sent.
 - Transaction labels and assignments remain private per user.
 - Reading this public wiki neither signs you in nor grants portfolio access.
 

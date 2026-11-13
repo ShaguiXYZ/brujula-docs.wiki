@@ -10,6 +10,17 @@
 
 Iniciar sesión no traslada automáticamente los datos locales al almacenamiento alojado.
 
+## Usa la aplicación local para Windows
+
+Elige esta opción si quieres mantener los datos de la cartera en tu dispositivo en vez de utilizar el servicio alojado.
+
+1. Descarga la [aplicación local para Windows de 64 bits](https://shagui-finance.web.app/local-updates/brujula-windows-x64.zip) y extrae el ZIP.
+2. Ejecuta `Install-Brujula.cmd`; no se requieren permisos de administrador.
+3. Si usabas Brújula desde Visual Studio Code, introduce la ruta completa a su archivo `data\brujula.sqlite` cuando se solicite. El instalador lo verifica y lo copia; no modifica ni elimina el original.
+4. Abre Brújula desde el menú Inicio de Windows.
+
+La aplicación instalada guarda la base de datos en `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separada de los archivos que se actualizan. No sincroniza con la web alojada, que sigue funcionando de forma independiente. Solo comprueba actualizaciones de producción; pregunta antes de descargarlas y respalda la base de datos antes de cambiar de versión. Se necesita Internet para comprobar y descargar actualizaciones. Los datos de la cartera permanecen en el dispositivo; los símbolos consultados pueden enviarse al proveedor de cotizaciones seleccionado.
+
 ## 2. Inicia sesión cuando sea necesario
 
 1. Abre tu dirección de Brújula.
