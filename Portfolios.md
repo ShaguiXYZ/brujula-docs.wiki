@@ -8,6 +8,12 @@ Manage portfolios in **Preferences → Portfolios**. A new portfolio starts priv
 
 Members may see the portfolio's financial records according to their role. Your labels remain private to you.
 
+## Open transactions for an asset
+
+In **Transactions → Period analysis**, expand **View monthly activity and breakdowns** and select the operation count on an asset card. The transaction list opens for that group, retaining your current search, dates, types and label filter. Remove the **Asset** chip to see the broader filtered list again.
+
+Groups use the ISIN when available, otherwise the asset name. The temporary filter does not change your records.
+
 ## Combine two portfolios
 
 1. Select two nonempty portfolios you own.

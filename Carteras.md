@@ -8,6 +8,12 @@ Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empiez
 
 Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
 
+## Abre los movimientos de un activo
+
+En **Movimientos → Análisis del periodo**, despliega **Ver actividad mensual y desgloses** y pulsa el número de operaciones de una tarjeta. Se abre la lista del grupo conservando la búsqueda y los filtros de fechas, tipos y etiqueta. Quita el indicador **Activo** para volver a la lista filtrada más amplia.
+
+Los grupos usan el ISIN si está disponible y, en caso contrario, el nombre del activo. El filtro temporal no modifica los registros.
+
 ## Combina dos carteras
 
 1. Selecciona dos carteras propias con contenido.
