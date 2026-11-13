@@ -6,6 +6,12 @@
 
 Utiliza el control de comprobación/reintento o inicia sesión con la cuenta de Google autorizada. Aprobar el acceso no significa enviar un correo de invitación ni compartir automáticamente una cartera existente.
 
+## Dónde está Administración
+
+Abre **Preferencias → Administración**. La pestaña solo está disponible en modo alojado para administradores activos de la aplicación, incluso si no tienen cartera. No aparece en modo local ni para usuarios normales o desactivados; ser propietario de una cartera no concede acceso de administrador.
+
+Las invitaciones, autorizaciones de acceso y permisos de usuario conservan su funcionamiento. Administración no comparte carteras ni concede acceso a los datos privados de otras personas.
+
 ## La cartera combinada no refleja cambios en una original
 
 Es lo esperado: las combinaciones son instantáneas. Importa los registros posteriores en el origen correcto de la cartera combinada. Consulta [Carteras](Carteras) antes de añadir otro origen.

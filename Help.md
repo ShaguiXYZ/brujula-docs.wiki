@@ -6,6 +6,12 @@
 
 Use the offered access-check/retry control or sign in again with the approved Google account. Authorization does not mean an invitation email was sent, nor does it automatically share an existing portfolio.
 
+## Where is Administration?
+
+Open **Settings → Administration**. This tab is available only in hosted mode to active application administrators, including those without a portfolio. It is not shown in local mode or to regular or disabled users; owning a portfolio does not grant administrator access.
+
+Invitations, access authorizations and user permissions work as before. Administration does not share portfolios or grant access to other people's private data.
+
 ## A combined portfolio does not reflect an original's changes
 
 This is expected: combinations are snapshots. Import subsequent records into the correct origin of the combined portfolio. Read [Portfolios](Portfolios) before adding another source.
