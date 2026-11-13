@@ -10,6 +10,8 @@
 
 Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas de diez resultados. Automatización permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
 
+Usa **Catálogo** y **Automatización** para cambiar de espacio. Con una pestaña enfocada, también puedes cambiar la selección con las flechas, Inicio y Fin.
+
 ![Catálogo con etiquetas ficticias y controles separados para crear y buscar](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
 
 *Catálogo de demostración en inglés. Los recuentos corresponden a tus asignaciones, no a las de otros usuarios.*

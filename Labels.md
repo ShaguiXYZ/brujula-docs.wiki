@@ -10,6 +10,8 @@
 
 Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
 
+Use **Catalog** and **Automation** to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
+
 ![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
 
 *Demonstration catalog. Counts describe your assignments, not everyone else's.*

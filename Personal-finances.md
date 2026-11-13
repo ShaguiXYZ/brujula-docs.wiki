@@ -6,6 +6,8 @@
 
 The dashboard's **Personal finances** tab starts with cash inflows, cash outflows and net cash flow for the selected period.
 
+Switch between **Overview**, **Market** and **Personal finances** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
+
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
 ## Correct available cash

@@ -6,6 +6,8 @@
 
 La pestaña **Finanzas personales** del resumen muestra primero entradas, salidas y flujo neto de efectivo del periodo.
 
+Cambia entre **Resumen**, **Mercado** y **Finanzas personales** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
+
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
 ## Corrige el efectivo disponible
