@@ -24,6 +24,8 @@ Provider search can return a limited set. Refine the name, ticker or exchange if
 
 Quotes may be delayed, unavailable or unsupported. No external market connection is needed merely to read this guide.
 
+Choose the comparison period in **Market** to update the chart. In the dashboard's detailed market analysis, **Loaded period** instead analyses only already-loaded data; its actual observation dates and exclusions are shown nearby.
+
 ## Use the assistant responsibly
 
 The assistant provides explanations based on available records and your selected portfolio. Its preferences are in **Preferences → Assistant**; profile ownership controls still apply.

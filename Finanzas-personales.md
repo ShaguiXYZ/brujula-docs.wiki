@@ -10,6 +10,8 @@ Cambia entre **Resumen**, **Mercado** y **Finanzas personales** con las pestaña
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
+Elige **Periodo** para cambiar la actividad de la cuenta mostrada. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista.
+
 ## Corrige el efectivo disponible
 
 Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
@@ -36,6 +38,8 @@ Las transferencias propias no deben inflar ingresos ni consumo. La falta de dato
 ## Presupuestos y pagos recurrentes
 
 Los presupuestos mensuales usan el último mes del rango seleccionado; elegir varios meses no multiplica el límite. Confirma por separado las recurrencias para incorporarlas al calendario.
+
+Elige **Mes del calendario** para revisar los pagos previstos de un mes concreto; esto no cambia el periodo de actividad de la cuenta.
 
 Una recurrencia es una previsión: **Brújula no programa pagos bancarios**.
 

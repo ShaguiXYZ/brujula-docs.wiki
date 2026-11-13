@@ -10,6 +10,8 @@ Switch between **Overview**, **Market** and **Personal finances** using the tabs
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
+Choose **Period** to change the account activity shown. Its selection is separate from transaction filters; the displayed dates describe the period used by this view.
+
 ## Correct available cash
 
 Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in EUR and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record.
@@ -36,6 +38,8 @@ Own transfers should not inflate personal income or consumption. Missing or ambi
 ## Budgets and recurring payments
 
 Monthly budgets use the selected range's final month; a multi-month selection does not multiply the monthly limit. Confirm recurring entries separately before they appear in the calendar.
+
+Choose **Calendar month** to review planned payments for a specific month; this does not change the account activity period.
 
 A recurring entry is a planning estimate: **Brújula does not schedule bank payments**.
 

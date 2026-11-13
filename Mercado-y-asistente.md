@@ -24,6 +24,8 @@ El proveedor puede devolver resultados limitados. Acota por nombre, símbolo o m
 
 Las cotizaciones pueden estar retrasadas, no disponibles o no admitidas. Leer esta guía no requiere conectarse a un proveedor de mercado.
 
+Elige el periodo de comparación en **Mercado** para actualizar el gráfico. En el análisis detallado de mercado del resumen, **Periodo cargado** analiza solo datos ya cargados; las fechas reales observadas y exclusiones se muestran junto al control.
+
 ## Utiliza el asistente con criterio
 
 El asistente explica la información disponible de la cartera seleccionada. Su configuración está en **Preferencias → Asistente**; se mantienen los controles de propiedad del perfil.
