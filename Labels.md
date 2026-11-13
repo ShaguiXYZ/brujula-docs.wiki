@@ -31,7 +31,7 @@ Suggestions show up to twenty matches and exclude selected labels. Type to narro
 
 ## Assign labels to existing transactions
 
-In **Transactions**, use **+ Label** and select existing labels. Unchecking removes an assignment, not the catalog entry. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
+In **Transactions**, use **+ Label** and select an existing label. If one is missing, type its name in search and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
 
 ## Rename and delete safely
 

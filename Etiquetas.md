@@ -31,7 +31,7 @@ Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para aco
 
 ## Etiqueta movimientos existentes
 
-En **Movimientos**, pulsa **+ Etiqueta** y selecciona etiquetas existentes. Desmarcar quita la asignación, no la entrada del catálogo. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
+En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Si falta, escribe su nombre en la búsqueda y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
 
 ## Renombra y elimina con seguridad
 
