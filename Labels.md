@@ -31,7 +31,7 @@ Suggestions show up to twenty matches and exclude selected labels. Type to narro
 
 ## Move labels and rules between installations
 
-In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 2 MB and ask for confirmation before saving.
+In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 20 MB and ask for confirmation before saving.
 
 The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain transaction label assignments, transactions or other financial records. To transfer assignments and portfolio data, use the portfolio backup instead.
 

@@ -31,7 +31,7 @@ Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para aco
 
 ## Traslada etiquetas y reglas entre instalaciones
 
-En **Preferencias → Etiquetas → Catálogo**, pulsa **Exportar configuración** para descargar un JSON versionado o **Importar configuración** para seleccionar uno. Solo se aceptan archivos de configuración de etiquetas de Brújula de hasta 2 MB; antes de guardar se pide confirmación.
+En **Preferencias → Etiquetas → Catálogo**, pulsa **Exportar configuración** para descargar un JSON versionado o **Importar configuración** para seleccionar uno. Solo se aceptan archivos de configuración de etiquetas de Brújula de hasta 20 MB; antes de guardar se pide confirmación.
 
 El archivo contiene tu catálogo privado, las reglas automáticas por nombre y los vínculos a activos. Estos vínculos pueden incluir nombres de activos e ISIN; guarda el archivo de forma segura. **No** contiene asignaciones a movimientos, movimientos ni otros datos financieros. Para trasladar asignaciones y datos de una cartera, usa la copia de seguridad de la cartera.
 
