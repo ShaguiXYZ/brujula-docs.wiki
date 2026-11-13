@@ -8,6 +8,12 @@ La pestaña **Finanzas personales** del resumen muestra primero entradas, salida
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
+## Corrige el efectivo disponible
+
+Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
+
+Guardar un importe distinto registra un cierre de hoy que incluye los movimientos hasta hoy. Conserva la convención de importes brutos o netos de esa cuenta (brutos por defecto), no modifica movimientos y mantiene los cierres anteriores en el registro. Usa **Conciliar efectivo** para elegir una fecha anterior o cambiar la convención. Si no se puede confirmar el guardado, recarga el efectivo y revisa el registro antes de reintentar.
+
 ## Utiliza la vista personal opcional
 
 Abre **Economía personal · opcional** para clasificar la actividad registrada.

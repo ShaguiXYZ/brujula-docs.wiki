@@ -8,6 +8,12 @@ The dashboard's **Personal finances** tab starts with cash inflows, cash outflow
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
+## Correct available cash
+
+Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in EUR and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record.
+
+Saving a changed amount records a close for today, including transactions through today. It keeps that account's existing gross/net amount convention (gross by default), leaves transactions untouched and preserves earlier closes in the cash log. Use **Reconcile cash** for an earlier closing date or to change the convention. If a save cannot be confirmed, reload cash and check the log before retrying.
+
 ## Use the optional personal view
 
 Open **Personal economy · optional** when you want to classify recorded activity.
