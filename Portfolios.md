@@ -8,6 +8,12 @@ Manage portfolios in **Preferences → Portfolios**. A new portfolio starts priv
 
 Members may see the portfolio's financial records according to their role. Your labels remain private to you.
 
+## Choose a transaction period
+
+In **Transactions → Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month.
+
+Dates are fixed when you choose a period; they do not advance automatically. Edit either date to customize the range. **Clear filters** removes all transaction filters, while **All history** removes only the date bounds.
+
 ## Open transactions for an asset
 
 In **Transactions → Period analysis**, expand **View monthly activity and breakdowns** and select the operation count on an asset card. The transaction list opens for that group, retaining your current search, dates, types and label filter. Remove the **Asset** chip to see the broader filtered list again.

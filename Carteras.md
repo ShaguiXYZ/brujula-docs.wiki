@@ -8,6 +8,12 @@ Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empiez
 
 Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
 
+## Elige un periodo de movimientos
+
+En **Movimientos → Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo.
+
+Las fechas quedan fijadas al elegir un periodo; no avanzan automáticamente. Modifica cualquiera para personalizar el intervalo. **Limpiar filtros** elimina todos los filtros de movimientos; **Todo el historial** elimina solo las fechas.
+
 ## Abre los movimientos de un activo
 
 En **Movimientos → Análisis del periodo**, despliega **Ver actividad mensual y desgloses** y pulsa el número de operaciones de una tarjeta. Se abre la lista del grupo conservando la búsqueda y los filtros de fechas, tipos y etiqueta. Quita el indicador **Activo** para volver a la lista filtrada más amplia.
