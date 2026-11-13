@@ -12,6 +12,8 @@ Cambia entre **Resumen**, **Mercado** y **Finanzas personales** con las pestaña
 
 Elige **Periodo** para cambiar la actividad de la cuenta mostrada. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista.
 
+Abre **Ver movimientos por etiqueta** y después **Elegir etiquetas** para comparar solo las que te interesan. Todas están seleccionadas por defecto, incluida **Sin etiqueta** cuando hay movimientos sin asignar. La escala se ajusta a las etiquetas visibles; la selección no modifica los totales ni los demás gráficos y se conserva solo durante la sesión. Usa **Mostrar todas** para recuperarlas. Cuando hay muchas, carga más filas; una operación con varias etiquetas aparece en cada una, por lo que sus importes no se deben sumar.
+
 ## Corrige el efectivo disponible
 
 Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
