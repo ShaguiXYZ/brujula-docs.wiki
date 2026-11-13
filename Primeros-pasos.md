@@ -21,6 +21,12 @@ Elige esta opción si quieres mantener los datos de la cartera en tu dispositivo
 
 La aplicación instalada guarda la base de datos en `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separada de los archivos que se actualizan. No sincroniza con la web alojada, que sigue funcionando de forma independiente. Solo comprueba actualizaciones de producción; pregunta antes de descargarlas y respalda la base de datos antes de cambiar de versión. Se necesita Internet para comprobar y descargar actualizaciones. Los datos de la cartera permanecen en el dispositivo; los símbolos consultados pueden enviarse al proveedor de cotizaciones seleccionado.
 
+### Actualiza mientras Brújula está abierta
+
+Cuando haya una actualización de producción, un aviso ofrece **Actualizar** o **Más tarde**. Antes de actualizar, guarda los cambios pendientes en **todas las pestañas abiertas de Brújula**. La descarga se verifica mientras funciona la aplicación; después el servicio se reinicia brevemente y se recarga la pestaña que inició la actualización. Las demás pestañas pueden ofrecer la recarga al detectar la nueva página. Mantén abierta la ventana del servicio y revísala si falla la actualización; la versión anterior y la copia se restauran cuando es posible.
+
+Si tu instalación es anterior a esta función, primero reinicia Brújula y acepta la actualización en su ventana de inicio habitual cuando esta función llegue a producción. Las siguientes actualizaciones podrán iniciarse desde la aplicación.
+
 ## 2. Inicia sesión cuando sea necesario
 
 1. Abre tu dirección de Brújula.

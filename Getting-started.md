@@ -21,6 +21,12 @@ Choose this option if you want portfolio records to remain on your device instea
 
 The installed app stores its database at `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separate from files that are updated. It does not sync with the hosted website, which continues to work independently. Updates are checked against production only; Brújula asks before downloading and backs up the database before switching versions. Internet is needed for update checks and downloads. Portfolio records stay on your device; requested market symbols may be sent to the selected quote provider.
 
+### Update while Brújula is open
+
+When a production update is available, a notice offers **Update** or **Later**. Before updating, save pending work in **all open Brújula tabs**. The download is verified while the app is running; the service then restarts briefly and the tab that started the update reloads. Other tabs can offer a reload when they detect the new page. Keep the service window open, and check it if an update fails; the previous version and backup are restored when possible.
+
+If your installation predates this feature, first restart Brújula and accept the update in its existing startup window after this feature reaches production. Updates after that can be initiated from the app.
+
 ## 2. Sign in, when required
 
 1. Open your Brújula address.
