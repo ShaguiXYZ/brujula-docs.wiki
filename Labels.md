@@ -29,6 +29,14 @@ You can switch to Catalog to create a missing label and return: the rule draft s
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
 
+## Move labels and rules between installations
+
+In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 2 MB and ask for confirmation before saving.
+
+The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain transaction label assignments, transactions or other financial records. To transfer assignments and portfolio data, use the portfolio backup instead.
+
+Import merges into the current user's existing settings: new labels, rules and asset links are added, while an existing label, normalized rule name or asset key is kept when there is a duplicate. The operation does not relabel transaction history.
+
 ## Assign labels to existing transactions
 
 In **Transactions**, use **+ Label** and select an existing label. If one is missing, type its name in search and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.

@@ -29,6 +29,14 @@ Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se cons
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
 
+## Traslada etiquetas y reglas entre instalaciones
+
+En **Preferencias → Etiquetas → Catálogo**, pulsa **Exportar configuración** para descargar un JSON versionado o **Importar configuración** para seleccionar uno. Solo se aceptan archivos de configuración de etiquetas de Brújula de hasta 2 MB; antes de guardar se pide confirmación.
+
+El archivo contiene tu catálogo privado, las reglas automáticas por nombre y los vínculos a activos. Estos vínculos pueden incluir nombres de activos e ISIN; guarda el archivo de forma segura. **No** contiene asignaciones a movimientos, movimientos ni otros datos financieros. Para trasladar asignaciones y datos de una cartera, usa la copia de seguridad de la cartera.
+
+La importación combina la configuración con la cuenta activa: añade etiquetas, reglas y vínculos nuevos; si ya existe una etiqueta, un nombre de regla normalizado o una clave de activo, conserva la entrada existente. No reetiqueta el historial.
+
 ## Etiqueta movimientos existentes
 
 En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Si falta, escribe su nombre en la búsqueda y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
