@@ -10,7 +10,7 @@
 
 Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas de diez resultados. Automatización permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
 
-Usa **Catálogo** y **Automatización** para cambiar de espacio. Con una pestaña enfocada, también puedes cambiar la selección con las flechas, Inicio y Fin.
+Usa las pestañas **Catálogo** y **Automatización** para cambiar de espacio. Con una pestaña enfocada, también puedes cambiar la selección con las flechas, Inicio y Fin.
 
 ![Catálogo con etiquetas ficticias y controles separados para crear y buscar](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
 
@@ -28,6 +28,8 @@ Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se cons
 ![Editor de reglas automáticas con un nombre exacto y una etiqueta ficticia](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
 
 *Demostración en inglés. Las reglas solo afectan a movimientos nuevos; no reetiquetan el historial.*
+
+En las reglas por nombre de movimiento, marca **Interpretar como expresión regular** para usar patrones JavaScript sin distinguir mayúsculas y sin barras `/.../`. Usa `dividendo|interés` para **OR** (cualquiera de los términos) o `^(?=.*dividendo)(?=.*interés)` para **AND** (ambos términos, en cualquier orden). Sin `^` o `$`, el patrón puede coincidir dentro del nombre.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
 

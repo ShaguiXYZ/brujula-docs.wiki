@@ -10,7 +10,7 @@
 
 Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
 
-Use **Catalog** and **Automation** to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
+Use the **Catalog** and **Automation** tabs to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
 
 ![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
 
@@ -28,6 +28,8 @@ You can switch to Catalog to create a missing label and return: the rule draft s
 ![Automatic-rule editor showing an exact-name rule with a fictional label](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
 
 *Rules apply only to new transactions. Existing history is not relabelled.*
+
+For movement-name rules, select **Interpret as a regular expression** to use case-insensitive JavaScript patterns without `/.../` delimiters. Use `dividend|interest` for **OR** (either term) or `^(?=.*dividend)(?=.*interest)` for **AND** (both terms, in any order). Without `^` or `$`, a pattern can match within the name.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
 
