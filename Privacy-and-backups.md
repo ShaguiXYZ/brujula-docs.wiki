@@ -23,6 +23,8 @@ Do not post statements, account identifiers, screenshots with real identities, c
 
 Backups can contain sensitive financial information. Browser-private classifications, budgets and recurring entries require their separate preference file.
 
+Local portfolio-file restoration accepts up to 10,000 cash closes and 10,000 position adjustments per request, with record validation, duplicate/conflict checks and SQLite rollback on failure. These limits do not change hosted write restrictions or Drive's encrypted-history limits. Label assignments are restored in batches of up to 10,000 locally or 200 hosted; the maximum of five labels per transaction still applies. Restoration can finish partially across different data types or batches: read every warning before retrying.
+
 ## Optional encrypted Google Drive copy
 
 The local SQLite database remains the active copy. Drive is an opt-in, manual snapshot history, not automatic synchronization or a substitute for a separate backup.

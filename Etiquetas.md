@@ -43,6 +43,10 @@ La importación combina la configuración con la cuenta activa: añade etiquetas
 
 En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Si falta, escribe su nombre en la búsqueda y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
 
+Usa las casillas de las filas o **Seleccionar filtrados** para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
+
+El editor permite asignar o quitar las etiquetas elegidas, sin borrar otras asignaciones ni movimientos. Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. En local se guardan hasta 10.000 asignaciones por lote, en una transacción SQLite; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+
 ## Renombra y elimina con seguridad
 
 Renombrar/eliminar desde Catálogo afecta a tus asignaciones en todas las carteras, aunque la búsqueda esté filtrada. Confirma el alcance indicado. Eliminar una etiqueta nunca borra movimientos; renombrarla como otra existente las fusiona sin duplicados.

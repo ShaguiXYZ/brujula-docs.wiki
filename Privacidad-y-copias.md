@@ -23,6 +23,8 @@ No publiques extractos, identificadores de cuenta, capturas con identidades real
 
 Las copias pueden contener información financiera sensible. Las clasificaciones, presupuestos y recurrencias privados del navegador requieren su archivo independiente.
 
+La restauración local de archivos de cartera admite hasta 10.000 cierres de efectivo y 10.000 regularizaciones por solicitud, con validación, comprobación de duplicados/conflictos y rollback de SQLite ante fallos. Estos límites no cambian las restricciones de escritura alojadas ni los límites del historial cifrado de Drive. Las asignaciones de etiquetas se recuperan por lotes de hasta 10.000 en local o 200 en alojado; sigue vigente el máximo de cinco etiquetas por movimiento. La recuperación puede quedar parcial entre tipos de datos o lotes: revisa todos los avisos antes de reintentar.
+
 ## Copia cifrada opcional en Google Drive
 
 La base SQLite local sigue siendo la copia activa. Drive es un historial opcional de instantáneas manuales, no una sincronización automática ni un sustituto de otra copia de seguridad.

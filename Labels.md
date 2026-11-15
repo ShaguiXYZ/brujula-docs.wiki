@@ -43,6 +43,10 @@ Import merges into the current user's existing settings: new labels, rules and a
 
 In **Transactions**, use **+ Label** and select an existing label. If one is missing, type its name in search and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
 
+Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
+
+The editor adds or removes the chosen labels without deleting other assignments or transactions. Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+
 ## Rename and delete safely
 
 Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. Confirm the scope shown on screen. Deleting a label does not delete transactions. Renaming to an existing label merges without duplicate assignments.
