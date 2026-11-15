@@ -8,6 +8,12 @@ Manage portfolios in **Preferences → Portfolios**. A new portfolio starts priv
 
 Members may see the portfolio's financial records according to their role. Your labels remain private to you.
 
+## Delete a local portfolio
+
+Select the portfolio and open **Preferences → Portfolios → Delete this portfolio**. Check its name and confirm. In local mode, you can also delete the initial portfolio as long as another remains.
+
+Deletion removes its transactions and associated data and cannot be undone. Export a backup first if you want to keep them. The last local portfolio cannot be deleted; you can clear its data under **Data & backups**.
+
 ## Choose a transaction period
 
 In **Transactions → Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month.

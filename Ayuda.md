@@ -24,6 +24,8 @@ Las etiquetas son privadas por usuario. Compartir registros financieros no hace 
 
 Lee su explicación antes de interpretar el total. Comprueba costes ausentes, dirección del efectivo, fechas/monedas de las cotizaciones y cobertura de importación. Lo desconocido no equivale a cero.
 
+Los avisos importantes en la pantalla utilizan un recuadro coherente. Lee el mensaje y las acciones sugeridas: el texto, no solo el color, explica si la información es parcial, una operación está en curso o un error requiere atención.
+
 ## Una operación ha fallado
 
 1. Lee el error y cualquier aviso sobre progreso guardado.

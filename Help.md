@@ -24,6 +24,8 @@ Labels are private per user. Shared financial records do not make personal label
 
 Read the nearby explanation before interpreting a total. Check missing costs, cash directions, quote dates/currencies and import coverage. Do not equate unknown information with zero.
 
+Important inline notices use a consistent bordered panel. Read the message and any suggested action: the text, not color alone, explains whether information is partial, an operation is in progress or an error needs attention.
+
 ## An operation failed
 
 1. Read the inline error and any saved-progress warning.

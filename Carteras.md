@@ -8,6 +8,12 @@ Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empiez
 
 Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
 
+## Elimina una cartera local
+
+Selecciona la cartera y abre **Preferencias → Carteras → Eliminar esta cartera**. Comprueba el nombre y confirma la eliminación. En el modo local puedes eliminar también la cartera inicial, siempre que quede al menos otra cartera.
+
+La eliminación borra sus movimientos y datos asociados y no se puede deshacer. Exporta una copia antes si quieres conservarlos. La última cartera local no puede eliminarse; puedes borrar sus datos desde **Datos y copias**.
+
 ## Elige un periodo de movimientos
 
 En **Movimientos → Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo.
