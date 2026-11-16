@@ -10,6 +10,8 @@
 
 Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
 
+In **Catalog**, type part of a label to see suggestions and choose one with the arrow keys and Enter, or click it. The list filters to the chosen label; you can also keep typing to search.
+
 Use the **Catalog** and **Automation** tabs to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
 
 ![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)

@@ -16,12 +16,16 @@ No publiques extractos, identificadores de cuenta, capturas con identidades real
 
 ## Conserva dos tipos de copia
 
-1. Exporta los datos admitidos de la cartera desde **Preferencias → Datos y copias**.
+1. Exporta los datos admitidos de la cartera desde **Preferencias → Datos y copias**, incluidas las etiquetas de movimientos y los límites mensuales por etiqueta.
 2. Exporta aparte las preferencias de finanzas personales desde su panel.
 3. Guarda ambos archivos de forma segura, identificando cartera y fecha.
 4. Antes de restaurar, revisa el alcance y los avisos: no presupongas que se incluyen todos los ajustes.
 
-Las copias pueden contener información financiera sensible. Las clasificaciones, presupuestos y recurrencias privados del navegador requieren su archivo independiente.
+Las copias pueden contener información financiera sensible. Las clasificaciones, reglas de nombre exacto, presupuestos por categoría y recurrencias privados del navegador requieren su archivo independiente. Los límites mensuales de gasto por etiqueta son datos de cartera y se incluyen en las copias compatibles de Brújula; no forman parte del archivo de preferencias del navegador.
+
+La versión 10 de la copia JSON incluye los límites mensuales por etiqueta. Las copias versión 9 siguen siendo compatibles; sus límites heredados inicializan el mes actual y el siguiente. Las versiones anteriores no contienen límites mensuales por etiqueta. Las instantáneas cifradas locales de Drive capturan la base SQLite completa, incluidos los vínculos entre carteras y los límites mensuales.
+
+Una exportación JSON de una cartera linkada contiene los registros visibles en esa vista, pero no conserva los vínculos con sus fuentes; al restaurarla no se recrea una cartera linkada. Usa una instantánea cifrada de Drive para conservar esas relaciones. Antes de depender de una recuperación entre dispositivos, restaura una instantánea en otro dispositivo local y comprueba que la cartera linkada y sus fuentes estén disponibles.
 
 La restauración local de archivos de cartera admite hasta 10.000 cierres de efectivo y 10.000 regularizaciones por solicitud, con validación, comprobación de duplicados/conflictos y rollback de SQLite ante fallos. Estos límites no cambian las restricciones de escritura alojadas ni los límites del historial cifrado de Drive. Las asignaciones de etiquetas se recuperan por lotes de hasta 10.000 en local o 200 en alojado; sigue vigente el máximo de cinco etiquetas por movimiento. La recuperación puede quedar parcial entre tipos de datos o lotes: revisa todos los avisos antes de reintentar.
 

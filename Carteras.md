@@ -26,6 +26,17 @@ En **Movimientos → Análisis del periodo**, despliega **Ver actividad mensual 
 
 Los grupos usan el ISIN si está disponible y, en caso contrario, el nombre del activo. El filtro temporal no modifica los registros.
 
+## Crea una cartera linkada
+
+1. Abre **Preferencias → Carteras → Crear cartera linkada**.
+2. Ponle un nombre y selecciona una o varias carteras propias. No se puede usar otra cartera linkada como origen.
+3. Elige fuentes que representen cuentas y movimientos sin solaparse. El vínculo **no copia ni deduplica** los registros: si seleccionas varias veces la misma cuenta o movimiento, se contará varias veces y los totales podrían quedar inflados.
+4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada.
+5. Para cambiar las fuentes más adelante, abre **Preferencias → Carteras → Gestionar carteras fuente**. Añade una cartera propia no linkada o quita una fuente; debe quedar al menos una. Al quitarla, sus movimientos y etiquetas permanecen en la original y dejan de mostrarse en la linkada. Los límites mensuales propios de la linkada no cambian.
+6. Para eliminar el vínculo por completo, elimina la cartera linkada. No se puede eliminar una cartera fuente mientras tenga vínculos.
+
+Los saldos de efectivo y las regularizaciones son de solo lectura en una cartera linkada; cámbialos en su cartera de origen. En el modo alojado, cada miembro debe tener acceso a todas las fuentes y la cartera linkada no puede conceder más acceso que ellas. Antes de añadir una fuente a una cartera compartida, comprueba el acceso de sus miembros.
+
 ## Combina dos carteras
 
 1. Selecciona dos carteras propias con contenido.

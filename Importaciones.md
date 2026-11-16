@@ -18,6 +18,12 @@ Conserva el extracto original y realiza una copia antes de una importación impo
 
 Reutiliza el **mismo origen, proveedor y referencia de cuenta** al importar de nuevo esa cuenta. Otra cuenta real necesita una identidad distinta.
 
+Si un nombre de activo o una descripción supera los 200 caracteres, Brújula lo acorta y añade una huella estable para distinguir textos largos. Si falta un identificador de origen, genera uno para reconocer ese movimiento al volver a importar, incluso después de editarlo. La parte final no se guarda: conserva el extracto original. El informe de importación indica cuántas filas procesadas se modificaron, incluidas las coincidencias omitidas, y muestra hasta 20 posiciones entre los movimientos leídos; no son necesariamente las filas del archivo. Los ISIN y los identificadores de origen demasiado largos se rechazan, no se recortan.
+
+En **Mensajes**, abre el informe y selecciona **Editar movimientos ajustados** para revisar cada movimiento guardado que pueda vincularse con una fila modificada. El enlace abre su edición; los movimientos eliminados o no vinculados requieren una revisión manual del extracto.
+
+Si una carga falla de forma inesperada, revisa **Mensajes → Errores de la aplicación** y utiliza **Copiar diagnóstico**. El aviso incluye la fase, el proveedor reconocido, la versión y el modo, pero no el nombre del archivo, mensajes originales, trazas, identidades ni datos financieros. Puedes añadir pasos para reproducirlo sin datos personales. Si falló el guardado, comprueba los movimientos antes de reintentar: una carga alojada puede haberse guardado parcialmente.
+
 > Brújula no solicita credenciales del bróker ni se conecta extraoficialmente a tu banco para completar registros.
 
 ## Extractos de ING · XLS binario
@@ -26,7 +32,7 @@ Selecciona el `.xls` original de ING; renombrar otro formato no lo convierte. Br
 
 - **Fecha valor, no de operación.** Conserva las columnas originales F. VALOR e IMPORTE. La vista previa muestra fecha, descripción, importe y saldo acumulado.
 - **Solo movimientos de efectivo.** Los importes positivos son ingresos; los negativos, reintegros. Los pagos no se convierten en compras de valores. Se proponen importes netos en EUR.
-- **Tus clasificaciones siguen siendo tuyas.** Se conserva la descripción, pero las categorías y comentarios bancarios no crean etiquetas ni reglas automáticas.
+- **Tus clasificaciones siguen siendo tuyas.** Se usa la descripción como nombre, con el límite indicado arriba; las categorías y comentarios bancarios no crean etiquetas ni reglas automáticas.
 - **Sin inventar un cierre.** El saldo por fila ayuda a comparar movimientos, pero no declara el efectivo global. El objetivo queda vacío; indícalo solo si puedes comprobar el total actual del origen seleccionado, siguiendo la conciliación común explicada abajo.
 - **Reimporta con coherencia.** Las coincidencias usan fecha, descripción normalizada, importe firmado, saldo y número de apariciones. Cambiar una categoría o comentario bancario no crea otro movimiento. Las filas idénticas se conservan por separado; un archivo parcial o solapado aún puede omitir una aparición distinta. Reutiliza el mismo alias y prefiere el extracto completo.
 

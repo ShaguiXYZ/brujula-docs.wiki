@@ -12,7 +12,7 @@ Switch between **Overview**, **Market** and **Personal finances** using the tabs
 
 Choose **Period** to change the account activity shown. Its selection is separate from transaction filters; the displayed dates describe the period used by this view.
 
-Use **Filter by label** to select matching transactions, or include **Unlabelled**. Selecting several labels includes transactions matching any of them, counting each transaction once in totals. With no labels selected, all recorded activity in the period is included. Inflows and outflows include transactions before a cash close as well as those after it; each transaction uses its account's gross/net convention at that date.
+Use **Filter by label** to choose one or more existing labels from the suggestions; you can type comma-separated terms. Use the arrow keys and Enter to choose a suggestion. Each selection appears as a filter you can remove independently. You can also include **Unlabelled**. Selecting several labels includes transactions matching any of them, counting each transaction once in totals. With no labels selected, all recorded activity in the period is included. Inflows and outflows include transactions before a cash close as well as those after it; each transaction uses its account's gross/net convention at that date.
 
 **Total calculated cash at each month end** always shows the whole portfolio, not a label subtotal. Its scope is stated immediately above the chart: label filters change inflows, outflows and net flow, not the balance line. Each account uses its latest closing balance at that point and subsequent transactions; without a close, its opening balance is an estimated EUR 0. The current month's point runs through the displayed end date, not a future month end.
 
@@ -51,8 +51,18 @@ Choose **Calendar month** to review planned payments for a specific month; this 
 
 A recurring entry is a planning estimate: **Brújula does not schedule bank payments**.
 
+## Set monthly spending limits by label
+
+1. Create the label in **Preferences → Labels** and assign it to the relevant transactions.
+2. Open **Personal finances → Spending limits by label** and select the current calendar month.
+3. Under **Plan limits for next month**, choose a saved label, enter a positive monthly limit in recorded EUR, and save. Use **Edit** or **Remove** to change next month's plan. The visual alert is informational; it does not block transactions. Each portfolio has its own limits.
+
+The limits shown for a month are the plan carried forward from the latest earlier month with a saved plan. A change made during the current month takes effect next month; unchanged limits carry forward automatically. Past months are read-only. The summary covers only the final month in the selected range, through its displayed end date. It counts classified consumption assigned to each label; refunds reduce the amount, while investments, transfers and unclassified transactions are excluded. Dashboard label filters do not change these calculations. If one transaction has several labels, it counts toward each matching limit, so those amounts overlap and must not be added together. Progress bars show usage, with a warning when a limit is exceeded. Partial or unavailable actuals are identified rather than shown as zero.
+
+These limits are separate from the category budgets below, which remain private browser preferences. Label plans are stored with the active portfolio and remain private to the user. Hosted mode stores them in the user's account; local mode stores them in the local database. Brújula JSON version 10 backups include the monthly history, and encrypted local Drive database snapshots include the local plans. Version 9 backups remain importable: their flat limits seed the current month and next month, without inventing earlier history. Earlier JSON backup versions do not contain label limits. Restoring a version 10 JSON backup replaces the months it contains and leaves other saved months unchanged. Renaming or deleting a label updates current and future plans, but leaves past-month history unchanged.
+
 ## Protect your preferences
 
-Classifications, rules, budgets and recurring entries are private to the current browser, user and portfolio. They are not automatically synchronized or included in transaction backups. Export their separate preference file before changing device or restoring.
+Classifications, rules, category budgets and recurring entries are private to the current browser, user and portfolio. They are not automatically synchronized or included in portfolio backups. Export their separate preference file before changing device or restoring. Monthly limits by label are portfolio data, not browser preferences; they are included in supported Brújula backups.
 
 **Related:** [Portfolio combinations](Portfolios) · [Privacy & backups](Privacy-and-backups)

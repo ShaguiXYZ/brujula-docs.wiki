@@ -16,12 +16,16 @@ Do not post statements, account identifiers, screenshots with real identities, c
 
 ## Keep two kinds of backup
 
-1. Use **Preferences → Data & backups** for the portfolio's supported data export.
+1. Use **Preferences → Data & backups** for the portfolio's supported data export, including transaction labels and monthly spending limits by label.
 2. Separately export personal-finance preferences from their panel.
 3. Store both files securely and verify you can identify the intended portfolio and date.
 4. Review scope and warnings before restoring; do not assume every setting is included.
 
-Backups can contain sensitive financial information. Browser-private classifications, budgets and recurring entries require their separate preference file.
+Backups can contain sensitive financial information. Browser-private classifications, exact-name rules, category budgets and recurring entries require their separate preference file. Monthly spending limits by label are portfolio data and are included in supported Brújula backups; they are not part of that browser-preference file.
+
+JSON backup version 10 includes monthly limits by label. Version 9 backups remain importable; their legacy limits seed the current and next month. Earlier versions do not contain monthly label limits. Local encrypted Drive snapshots capture the complete SQLite database, including linked-portfolio relationships and monthly limits.
+
+A JSON export from a linked portfolio contains the records shown in that view, but does not preserve the source links; restoring it does not recreate a linked portfolio. Use an encrypted Drive snapshot to retain those relationships. Before relying on cross-device recovery, restore a snapshot on another local device and confirm the linked portfolio and its sources are available.
 
 Local portfolio-file restoration accepts up to 10,000 cash closes and 10,000 position adjustments per request, with record validation, duplicate/conflict checks and SQLite rollback on failure. These limits do not change hosted write restrictions or Drive's encrypted-history limits. Label assignments are restored in batches of up to 10,000 locally or 200 hosted; the maximum of five labels per transaction still applies. Restoration can finish partially across different data types or batches: read every warning before retrying.
 

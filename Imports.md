@@ -18,6 +18,12 @@ Keep the original export and make a backup before a substantial import. Use a fo
 
 Use the **same origin, provider and account reference** when reimporting the same account. Another real account needs its own identity.
 
+If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions among rows read; these are not necessarily file row numbers. Overlong ISINs and source identifiers are rejected, not truncated.
+
+In **Messages**, open the report and select **Edit adjusted transactions** to review each saved transaction that can be linked to an adjusted row. The link opens its editor; deleted or unlinked transactions require a manual statement review.
+
+If an import fails unexpectedly, check **Messages → Application errors** and select **Copy diagnostic**. The report includes the stage, recognized provider, version and runtime mode, but not the file name, original messages, traces, identities or financial data. You can add reproduction steps without personal data. If saving failed, check your transactions before retrying: a hosted import may have been partly saved.
+
 > Brújula does not ask for broker credentials or connect unofficially to your bank to complete missing records.
 
 ## ING account statements · binary XLS
@@ -26,7 +32,7 @@ Choose ING's original `.xls` export; renaming another format does not convert it
 
 - **Value date, not operation date.** Keep F. VALOR and IMPORTE mapped to their original columns. Preview displays date, description, amount and running balance.
 - **Cash movements only.** Positive amounts become income; negative amounts become withdrawals. Payments are not security purchases. Amounts default to net EUR.
-- **Your classifications stay yours.** Descriptions are retained, but bank categories and comments do not create labels or automatic rules.
+- **Your classifications stay yours.** Descriptions become names, subject to the limit above; bank categories and comments do not create labels or automatic rules.
 - **No invented closing balance.** Row balances support matching, not a document-level cash declaration. Expected cash starts blank; enter it only when you can verify the selected origin's current total, following the shared reconciliation below.
 - **Reimport consistently.** Matches use date, normalized description, signed amount, balance and occurrence count. Changing a bank category or comment does not create another movement. Identical rows are retained separately; incomplete or overlapping exports may still skip a distinct occurrence. Reuse the same account nickname and prefer the complete statement.
 

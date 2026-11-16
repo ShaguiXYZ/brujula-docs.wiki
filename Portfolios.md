@@ -26,6 +26,17 @@ In **Transactions → Period analysis**, expand **View monthly activity and brea
 
 Groups use the ISIN when available, otherwise the asset name. The temporary filter does not change your records.
 
+## Create a linked portfolio
+
+1. Open **Preferences → Portfolios → Create linked portfolio**.
+2. Name the link and select one or more portfolios you own. A linked portfolio cannot be used as a source.
+3. Choose sources that represent non-overlapping accounts and transactions. Links do **not** copy or deduplicate records: selecting the same account or movement more than once counts it more than once and can overstate totals.
+4. Create the link. Transactions, cash balances and position adjustments are read from the sources. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio.
+5. To change sources later, open **Preferences → Portfolios → Manage source portfolios**. Add an owned non-linked portfolio or remove a source; at least one source must remain. Removing a source leaves its transactions and labels in the original and removes them from the linked view. The linked portfolio's monthly limits are unchanged.
+6. To remove the link entirely, delete the linked portfolio. A source portfolio cannot be deleted while a link refers to it.
+
+Cash balances and position adjustments are read-only in a linked portfolio; change them in their source portfolio. In hosted mode, every member must have access to every source, and the linked portfolio cannot grant more access than its sources. Before adding a source to a shared portfolio, check that its members have access.
+
 ## Combine two portfolios
 
 1. Select two nonempty portfolios you own.
