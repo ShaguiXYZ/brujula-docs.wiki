@@ -10,7 +10,7 @@ Switch between **Overview**, **Market** and **Personal finances** using the tabs
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
-Choose **Period** to change the account activity shown. Its selection is separate from transaction filters; the displayed dates describe the period used by this view.
+Choose **Period** to change the account activity shown. By default, activity starts with the current calendar month through today. Its selection is separate from transaction filters; the displayed dates describe the period used by this view. Market comparisons and portfolio-history charts keep their own period controls.
 
 Use **Filter by label** to choose one or more existing labels from the suggestions; you can type comma-separated terms. Use the arrow keys and Enter to choose a suggestion. Each selection appears as a filter you can remove independently. You can also include **Unlabelled**. Selecting several labels includes transactions matching any of them, counting each transaction once in totals. With no labels selected, all recorded activity in the period is included. Inflows and outflows include transactions before a cash close as well as those after it; each transaction uses its account's gross/net convention at that date.
 

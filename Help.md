@@ -26,6 +26,10 @@ Read the nearby explanation before interpreting a total. Check missing costs, ca
 
 Important inline notices use a consistent bordered panel. Read the message and any suggested action: the text, not color alone, explains whether information is partial, an operation is in progress or an error needs attention.
 
+## What survives a refresh?
+
+Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. The default period for Transactions and account activity is the current calendar month through today; choose **All history** to include earlier records.
+
 ## An operation failed
 
 1. Read the inline error and any saved-progress warning.

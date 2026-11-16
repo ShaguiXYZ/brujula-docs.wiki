@@ -10,7 +10,7 @@ Cambia entre **Resumen**, **Mercado** y **Finanzas personales** con las pestaña
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
-Elige **Periodo** para cambiar la actividad de la cuenta mostrada. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista.
+Elige **Periodo** para cambiar la actividad de la cuenta mostrada. Por defecto, la actividad empieza en el mes natural actual y llega hasta hoy. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista. Las comparaciones de mercado y los gráficos de evolución de cartera conservan sus propios controles de periodo.
 
 Usa **Filtrar por etiqueta** para elegir una o varias etiquetas existentes en las sugerencias; puedes escribir términos separados por comas. Usa las flechas y Enter para elegir una sugerencia. Cada selección aparece como un filtro que puedes quitar por separado. También puedes incluir **Sin etiqueta**. Si eliges varias etiquetas, se incluyen los movimientos que coincidan con cualquiera de ellas, contando cada movimiento una sola vez en los totales. Sin etiquetas seleccionadas se incluye toda la actividad registrada del periodo. Las entradas y salidas incluyen tanto los movimientos anteriores a un cierre de efectivo como los posteriores; cada movimiento sigue la convención bruta o neta de su cuenta en esa fecha.
 

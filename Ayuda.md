@@ -26,6 +26,10 @@ Lee su explicación antes de interpretar el total. Comprueba costes ausentes, di
 
 Los avisos importantes en la pantalla utilizan un recuadro coherente. Lee el mensaje y las acciones sugeridas: el texto, no solo el color, explica si la información es parcial, una operación está en curso o un error requiere atención.
 
+## ¿Qué se conserva al recargar?
+
+En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Por defecto, Movimientos y la actividad de la cuenta muestran el mes natural actual hasta hoy; elige **Todo el historial** para incluir los registros anteriores.
+
 ## Una operación ha fallado
 
 1. Lee el error y cualquier aviso sobre progreso guardado.
