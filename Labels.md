@@ -12,6 +12,8 @@ Open **Preferences → Labels**. Both lists have search and ten-result pages. Au
 
 In **Catalog**, type part of a label to see suggestions and choose one with the arrow keys and Enter, or click it. The list filters to the chosen label; you can also keep typing to search.
 
+In **Automation**, search by movement name, asset name, ISIN or label. Separate terms with commas to show matches for any term; a single term works as before.
+
 Use the **Catalog** and **Automation** tabs to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
 
 ![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
@@ -45,7 +47,7 @@ Import merges into the current user's existing settings: new labels, rules and a
 
 ## Assign labels to existing transactions
 
-In **Transactions**, use **+ Label** and select an existing label. If one is missing, type its name in search and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
+In **Transactions**, use **+ Label** and select an existing label. Search one or more labels by separating terms with commas; matches for any term remain available to select. To create a missing label, search for its name without a comma and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
 
 Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 

@@ -35,6 +35,8 @@ Open **Personal economy · optional** when you want to classify recorded activit
 3. Resolve unknown cash directions rather than guessing from transaction names.
 4. Review recorded income, consumption and their **recorded surplus**.
 
+In the transaction review, search names or transaction IDs. Separate terms with commas to include matches for any term; a single-term search is unchanged.
+
 | Figure | Meaning |
 | --- | --- |
 | Recorded surplus | Recorded income minus classified consumption. |

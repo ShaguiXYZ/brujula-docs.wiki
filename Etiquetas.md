@@ -12,6 +12,8 @@ Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas d
 
 En **Catálogo**, escribe parte del nombre para ver sugerencias y elige una con las flechas y Enter, o pulsa con el ratón. La lista se filtra por la etiqueta elegida; también puedes seguir escribiendo para buscar.
 
+En **Automatización**, busca por nombre de movimiento o activo, ISIN o etiqueta. Separa los términos con comas para mostrar coincidencias de cualquiera; un solo término sigue funcionando como hasta ahora.
+
 Usa las pestañas **Catálogo** y **Automatización** para cambiar de espacio. Con una pestaña enfocada, también puedes cambiar la selección con las flechas, Inicio y Fin.
 
 ![Catálogo con etiquetas ficticias y controles separados para crear y buscar](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
@@ -45,7 +47,7 @@ La importación combina la configuración con la cuenta activa: añade etiquetas
 
 ## Etiqueta movimientos existentes
 
-En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Si falta, escribe su nombre en la búsqueda y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
+En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Busca una o varias separando los términos con comas; se muestran las coincidencias de cualquiera de ellos para que puedas seleccionarlas. Para crear una etiqueta que falte, busca su nombre sin comas y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
 
 Usa las casillas de las filas o **Seleccionar filtrados** para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
 

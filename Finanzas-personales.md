@@ -35,6 +35,8 @@ Abre **Economía personal · opcional** para clasificar la actividad registrada.
 3. Resuelve direcciones de efectivo desconocidas; no las deduzcas solo por el nombre.
 4. Revisa ingresos, consumo y su **excedente registrado**.
 
+En la revisión de movimientos, busca por nombre o ID de movimiento. Separa los términos con comas para incluir las coincidencias de cualquiera; la búsqueda de un solo término se mantiene igual.
+
 | Cifra | Significado |
 | --- | --- |
 | Excedente registrado | Ingresos registrados menos consumo clasificado. |
