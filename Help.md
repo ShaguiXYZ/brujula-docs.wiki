@@ -28,7 +28,7 @@ Important inline notices use a consistent bordered panel. Read the message and a
 
 ## What survives a refresh?
 
-Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. The default period for Transactions and account activity is the current calendar month through today; choose **All history** to include earlier records.
+Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. The default period for Transactions is the last 12 calendar months through today, and account activity defaults to the current calendar month; choose **All history** to include earlier records.
 
 ## An operation failed
 

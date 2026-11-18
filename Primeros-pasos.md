@@ -2,46 +2,29 @@
 
 [Inicio](Inicio) · [English](Getting-started) · **Español**
 
-## 1. Distingue tu modalidad
+## 1. Abre la misma aplicación en todos tus dispositivos
 
-| Uso local | Uso alojado |
-| --- | --- |
-| Los registros se guardan en una base de datos de tu dispositivo. No hay una sesión de Google que proteja el acceso local. | Inicia sesión con Google. La autorización de la aplicación y la pertenencia a cada cartera determinan lo que puedes abrir. |
+Abre [brujula-xyz.web.app](https://brujula-xyz.web.app/) en Chrome, Edge o Safari. Brújula mantiene la base activa en ese navegador y dispositivo; la dirección sirve los archivos de la aplicación, no tus datos financieros.
 
-Iniciar sesión no traslada automáticamente los datos locales al almacenamiento alojado.
+1. Abre la dirección con HTTPS.
+2. Elige **Instalar Brújula** cuando lo ofrezca el navegador.
+3. En Android, abre el menú del navegador y selecciona **Instalar aplicación**.
+4. En iPhone o iPad, abre **Compartir** en Safari y elige **Añadir a pantalla de inicio**.
+5. En Windows o macOS, instálala desde la barra de direcciones o el menú del navegador.
 
-## Usa la aplicación local para Windows
+Tras la primera carga completa, la aplicación instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina la base local de ese dispositivo.
 
-Elige esta opción si quieres mantener los datos de la cartera en tu dispositivo en vez de utilizar el servicio alojado.
+## 2. Sincroniza cada dispositivo de forma privada
 
-1. Descarga la [aplicación local para Windows de 64 bits](https://shagui-finance.web.app/local-updates/brujula-windows-x64.zip) y extrae el ZIP.
-2. Ejecuta `Install-Brujula.cmd`; no se requieren permisos de administrador.
-3. Si usabas Brújula desde Visual Studio Code, introduce la ruta completa a su archivo `data\brujula.sqlite` cuando se solicite. El instalador lo verifica y lo copia; no modifica ni elimina el original.
-4. Abre Brújula desde el menú Inicio de Windows.
+Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. La sincronización es manual y nunca combina copias diferentes; si hay ramas distintas, debes elegir expresamente.
 
-La aplicación instalada guarda la base de datos en `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separada de los archivos que se actualizan. No sincroniza con la web alojada, que sigue funcionando de forma independiente. Solo comprueba actualizaciones de producción; pregunta antes de descargarlas y respalda la base de datos antes de cambiar de versión. Se necesita Internet para comprobar y descargar actualizaciones. Los datos de la cartera permanecen en el dispositivo; los símbolos consultados pueden enviarse al proveedor de cotizaciones seleccionado.
+Para trasladar una cartera existente a la aplicación unificada, exporta una copia JSON de Brújula desde la versión local o alojada anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia antigua. Las instantáneas existentes de Drive contienen el formato SQLite anterior y el navegador no puede restaurarlas automáticamente; conserva la instalación antigua hasta comprobar la migración JSON.
 
-### Actualiza mientras Brújula está abierta
+## 3. Conserva una segunda copia
 
-Cuando haya una actualización de producción, un aviso ofrece **Actualizar** o **Más tarde**. Antes de actualizar, guarda los cambios pendientes en **todas las pestañas abiertas de Brújula**. La descarga se verifica mientras funciona la aplicación; después el servicio se reinicia brevemente y se recarga la pestaña que inició la actualización. Las demás pestañas pueden ofrecer la recarga al detectar la nueva página. Mantén abierta la ventana del servicio y revísala si falla la actualización; la versión anterior y la copia se restauran cuando es posible.
+La sincronización con Google Drive es cómoda, pero no sustituye una exportación JSON independiente. Guárdala en un lugar seguro e identifica la fecha y la cartera.
 
-Si tu instalación es anterior a esta función, primero reinicia Brújula y acepta la actualización en su ventana de inicio habitual cuando esta función llegue a producción. Las siguientes actualizaciones podrán iniciarse desde la aplicación.
-
-## 2. Inicia sesión cuando sea necesario
-
-1. Abre tu dirección de Brújula.
-2. Elige inglés o español.
-3. Pulsa **Continuar con Google**.
-4. Si no tienes acceso, utiliza la solicitud que ofrece la pantalla.
-5. Tras su aprobación, utiliza el control de comprobación/reintento disponible o inicia sesión de nuevo.
-
-La aprobación concede autorización; no significa que se haya enviado una invitación por correo. Tampoco comparte automáticamente la cartera de otra persona.
-
-![Pantalla de acceso de Brújula con enlace a la guía pública](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/login-en.png)
-
-*Apariencia del acceso alojado, sin identidad real. Captura en inglés; la pantalla también está disponible en español.*
-
-## 3. Selecciona la cartera correcta
+## 4. Selecciona la cartera correcta
 
 Comprueba la cartera activa antes de importar o editar. Una cartera creada correctamente queda seleccionada automáticamente. Empieza con un extracto pequeño y completo y revisa la vista previa.
 

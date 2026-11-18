@@ -2,46 +2,29 @@
 
 [Home](Home) · **English** · [Español](Primeros-pasos)
 
-## 1. Understand your mode
+## 1. Open the same application on every device
 
-| Local use | Hosted use |
-| --- | --- |
-| Records stay in a database on your device. There is no Google session protecting local access. | Sign in with Google. Application authorization and portfolio membership determine what you can open. |
+Open [brujula-xyz.web.app](https://brujula-xyz.web.app/) in Chrome, Edge or Safari. Brújula keeps the active database in that browser and device; the address serves the application files, not your financial records.
 
-Local information is not automatically moved to hosted storage when you sign in.
+1. Open the address over HTTPS.
+2. Choose **Install Brújula** in the browser when it is offered.
+3. On Android, use the browser menu and choose **Install app**.
+4. On iPhone or iPad, open Safari's **Share** menu and choose **Add to Home Screen**.
+5. On Windows or macOS, install it from the browser address bar or menu.
 
-## Use the local Windows app
+After the first complete load, the installed application opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local database.
 
-Choose this option if you want portfolio records to remain on your device instead of using the hosted service.
+## 2. Keep each device synchronized privately
 
-1. Download the [Windows 64-bit local app](https://shagui-finance.web.app/local-updates/brujula-windows-x64.zip) and extract the ZIP.
-2. Run `Install-Brujula.cmd`; administrator permission is not required.
-3. If you have been using Brújula from Visual Studio Code, provide the full path to its `data\brujula.sqlite` file when asked. The installer verifies and copies it; it does not change or delete the original.
-4. Open Brújula from the Windows Start menu.
+Open **Settings → Data & backups**, choose a passphrase of at least 12 characters and connect your Google account. Brújula encrypts each copy on the device before saving it in the private app-data area of your Drive. Drive synchronization is manual and never merges different copies; when branches differ, choose explicitly.
 
-The installed app stores its database at `%LOCALAPPDATA%\Brujula\data\brujula.sqlite`, separate from files that are updated. It does not sync with the hosted website, which continues to work independently. Updates are checked against production only; Brújula asks before downloading and backs up the database before switching versions. Internet is needed for update checks and downloads. Portfolio records stay on your device; requested market symbols may be sent to the selected quote provider.
+To move an existing portfolio into the unified application, export a Brújula JSON backup from the previous local or hosted version, open the new address and use **Import backup**. Review the active portfolio and import report before removing or overwriting the old copy. Existing Drive snapshots contain the older SQLite format and cannot be restored automatically by the browser application; keep the old installation until the JSON migration has been verified.
 
-### Update while Brújula is open
+## 3. Keep a second backup
 
-When a production update is available, a notice offers **Update** or **Later**. Before updating, save pending work in **all open Brújula tabs**. The download is verified while the app is running; the service then restarts briefly and the tab that started the update reloads. Other tabs can offer a reload when they detect the new page. Keep the service window open, and check it if an update fails; the previous version and backup are restored when possible.
+Google Drive synchronization is convenient, but it is not a replacement for an independent JSON export. Keep one in secure storage and record the date and portfolio.
 
-If your installation predates this feature, first restart Brújula and accept the update in its existing startup window after this feature reaches production. Updates after that can be initiated from the app.
-
-## 2. Sign in, when required
-
-1. Open your Brújula address.
-2. Choose English or Spanish.
-3. Select **Continue with Google**.
-4. If you do not have application access, use the access request offered on screen.
-5. After approval, use the available access-check/retry control or sign in again.
-
-Approval is authorization, not evidence that an invitation email was sent. It does not automatically share someone else's portfolio.
-
-![Brújula sign-in screen with the public user-guide link](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/login-en.png)
-
-*Hosted sign-in appearance, rendered with no real identity. The public guide is available before signing in.*
-
-## 3. Choose the correct portfolio
+## 4. Choose the correct portfolio
 
 Review the active portfolio before importing or editing records. Creating a portfolio successfully selects it automatically. Start with a small, complete export and review its import preview.
 

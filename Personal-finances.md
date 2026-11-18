@@ -26,45 +26,48 @@ Owners and editors can choose **Edit balance** on the **Available cash** card, e
 
 Saving a changed amount records a close for today, including transactions through today. It keeps that account's existing gross/net amount convention (gross by default), leaves transactions untouched and preserves earlier closes in the cash log. Use **Reconcile cash** for an earlier closing date or to change the convention. If a save cannot be confirmed, reload cash and check the log before retrying.
 
-## Use the optional personal view
+## Classify with labels
 
-Open **Personal economy · optional** when you want to classify recorded activity.
+The economic class belongs to the label, not to each transaction. In **Preferences → Labels**, give each label a class: consumption, income, investment, investment income or own transfer. Every transaction with that label is then classified the same way, in every portfolio. Cash direction always comes from the transaction itself, so a refund labelled as consumption still reduces spending.
 
-1. Select the intended portfolio, period and label filters.
-2. Confirm one primary category per transaction: income, consumption, investment, investment income or own transfer.
-3. Resolve unknown cash directions rather than guessing from transaction names.
-4. Review recorded income, consumption and their **recorded surplus**.
+Without an economic class, a label is neutral for the personal analysis. Spending limits still count its outgoing payments, because the label already states what the payment was for.
 
-In the transaction review, search names or transaction IDs. Separate terms with commas to include matches for any term; a single-term search is unchanged.
+If one transaction has labels with different classes, for example *groceries* (consumption) and *broker* (own transfer), it is in **conflict**: it does not count in the analysis or in any limit until you resolve it. Prefer one class per transaction: keep classes on the labels that describe purpose and leave descriptive labels without a class. When a transaction genuinely needs different treatment, add an exception.
+
+## Read the optional personal analysis
+
+Open **Personal analysis · optional** to see recorded income, consumption and their **recorded surplus** for the selected period.
 
 | Figure | Meaning |
 | --- | --- |
 | Recorded surplus | Recorded income minus classified consumption. |
-| Net investment flows | Investment cash activity, separate from consumption. |
+| Net investments | Investment purchases minus sales, separate from consumption. |
 | Coverage | Classification of available records, not proof that all household accounts were imported. |
 
-Own transfers should not inflate personal income or consumption. Missing or ambiguous data can produce partial or unavailable figures. Personal amounts remain recorded EUR even if investment display currency changes.
+The analysis also shows investment income and own transfers, and how many transactions in the period have no economic class. Own transfers do not inflate income or consumption. Missing or ambiguous data produces partial or unavailable figures rather than zeros. Personal amounts remain recorded EUR even if the investment display currency changes.
 
-## Budgets and recurring payments
+## Resolve conflicts with exceptions
 
-Monthly budgets use the selected range's final month; a multi-month selection does not multiply the monthly limit. Confirm recurring entries separately before they appear in the calendar.
-
-Choose **Calendar month** to review planned payments for a specific month; this does not change the account activity period.
-
-A recurring entry is a planning estimate: **Brújula does not schedule bank payments**.
-
+**Exceptions** lists label conflicts first, then the exceptions you have saved. For each transaction, choose its economic class and cash direction and select **Save exception**; choose **Exclude from the analysis** to leave it out. **Remove exception** returns the transaction to its label classes. Exceptions take priority over label classes and never change transactions or labels.
 ## Set monthly spending limits by label
 
 1. Create the label in **Preferences → Labels** and assign it to the relevant transactions.
-2. Open **Personal finances → Spending limits by label** and select the current calendar month.
-3. Under **Plan limits for next month**, choose a saved label, enter a positive monthly limit in recorded EUR, and save. Use **Edit** or **Remove** to change next month's plan. The visual alert is informational; it does not block transactions. Each portfolio has its own limits.
+2. Open **Personal finances**, expand **Spending limits by label** (collapsed by default; Brújula remembers whether you left it open during the session) and select the current calendar month.
+3. Each progress card for the current month has **Edit**, **Fix** and **Remove**. To add a limit or change an amount, use **Add or change a limit** below the cards: choose a saved label, enter a positive monthly limit in recorded EUR, and save. Saving a label that already has a limit replaces its amount. **Edit** on a card loads its values into this form. Changes apply to the current month immediately.
+4. To recalculate the current month automatically, use **Recalculate this month's limits**:
+   - **Calculate this month's limits** averages each active label's effective limits over the six complete months before the current month. Carried-forward limits count; months without an applicable limit for that label do not. A label with no limit history receives a spending estimate instead, so a label you removed can return if it still has spending.
+   - **Estimate this month from spending** sets each label's limit to its average monthly consumption over those six months. Months without spending count as EUR 0, spreading occasional expenses, but only from the month of your first recorded movement; months with partial or unavailable data are excluded. Labels without data keep their limit.
 
-The limits shown for a month are the plan carried forward from the latest earlier month with a saved plan. A change made during the current month takes effect next month; unchanged limits carry forward automatically. Past months are read-only. The summary covers only the final month in the selected range, through its displayed end date. It counts classified consumption assigned to each label; refunds reduce the amount, while investments, transfers and unclassified transactions are excluded. Dashboard label filters do not change these calculations. If one transaction has several labels, it counts toward each matching limit, so those amounts overlap and must not be added together. Progress bars show usage, with a warning when a limit is exceeded. Partial or unavailable actuals are identified rather than shown as zero.
+   Results are rounded to cents and replace the current month's limits immediately: every limit that is not fixed is updated, missing labels are added, and fixed limits keep their amount.
+5. Use **Fix** to keep a limit unchanged by automatic calculations, or **Unfix** to allow later calculations to update it. You can still edit a fixed limit's amount manually.
 
-These limits are separate from the category budgets below, which remain private browser preferences. Label plans are stored with the active portfolio and remain private to the user. Hosted mode stores them in the user's account; local mode stores them in the local database. Brújula JSON version 10 backups include the monthly history, and encrypted local Drive database snapshots include the local plans. Version 9 backups remain importable: their flat limits seed the current month and next month, without inventing earlier history. Earlier JSON backup versions do not contain label limits. Restoring a version 10 JSON backup replaces the months it contains and leaves other saved months unchanged. Renaming or deleting a label updates current and future plans, but leaves past-month history unchanged.
+You only manage the current month. Following months inherit its limits, together with their fixed state, until you change them again, so there is no separate plan for next month. The limits shown for any month are the plan carried forward from the latest earlier month with a saved plan. Past months are read-only. The summary covers only the final month in the selected range, through its displayed end date. It counts consumption assigned to each label, and also labelled payments that have no classification yet: adding a label to an outgoing payment already states what it was for. Refunds classified as consumption reduce the amount; investments, transfers, other explicit classifications and unclassified incoming money are excluded. A month counts as partial only when a labelled transaction has no calculable cash amount. Transactions in label conflict are left out until you resolve them, without making the month partial. In a linked portfolio, label classes apply as everywhere else and exceptions saved in a source portfolio are reused; exceptions saved in the linked portfolio take precedence and source preferences are never changed. Dashboard label filters do not change these calculations. If one transaction has several labels, it counts toward each matching limit, so those amounts overlap and must not be added together. The overview counts limits within or over budget and separates partial or unavailable actuals. Each card shows spending against its limit, the percentage used and the remaining amount or overspend. Average, **From spending** and fixed badges identify how a limit was determined. Partial or unavailable actuals are identified rather than shown as zero.
+
+Label plans are stored with the active portfolio and remain private to the user. Hosted mode stores them in the user's account; local mode stores them in the local database. Brújula JSON version 11 and later backups include monthly history, fixed states and average provenance, and encrypted local Drive database snapshots include local plans. Version 10 backups remain importable; their limits have no fixed or average metadata. Version 9 backups also remain importable: their flat limits seed the current month and next month, without inventing earlier history. Earlier JSON backup versions do not contain label limits. Restoring a version 10 or later JSON backup replaces the months it contains and leaves other saved months unchanged. Renaming or deleting a label updates current and future plans, but leaves past-month history unchanged.
 
 ## Protect your preferences
 
-Classifications, rules, category budgets and recurring entries are private to the current browser, user and portfolio. They are not automatically synchronized or included in portfolio backups. Export their separate preference file before changing device or restoring. Monthly limits by label are portfolio data, not browser preferences; they are included in supported Brújula backups.
+Exceptions are private to the current browser, user and portfolio. They are not automatically synchronized or included in portfolio backups; export their file with **Export exceptions** before changing device or restoring. Label economic classes are private to your user and shared across your portfolios; they are included in Brújula JSON version 12 backups. Monthly limits by label are portfolio data and are included in supported Brújula backups.
 
+Exact-name rules, category budgets, recurring payments and period comparisons were retired: label classes and spending limits by label replace them. Previous transaction classifications are kept as exceptions.
 **Related:** [Portfolio combinations](Portfolios) · [Privacy & backups](Privacy-and-backups)

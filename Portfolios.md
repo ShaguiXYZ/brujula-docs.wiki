@@ -18,7 +18,7 @@ Deletion removes its transactions and associated data and cannot be undone. Expo
 
 In **Transactions → Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month.
 
-Dates are fixed when you choose a period; they do not advance automatically. Edit either date to customize the range. **Clear filters** removes all transaction filters, while **All history** removes only the date bounds.
+Dates are fixed when you choose a period; they do not advance automatically. Edit either date to customize the range. By default, Transactions shows the last 12 months. **Clear filters** removes all other transaction filters and restores that default period, while **All history** removes only the date bounds.
 
 ## Open transactions for an asset
 
@@ -31,7 +31,7 @@ Groups use the ISIN when available, otherwise the asset name. The temporary filt
 1. Open **Preferences → Portfolios → Create linked portfolio**.
 2. Name the link and select one or more portfolios you own. A linked portfolio cannot be used as a source.
 3. Choose sources that represent non-overlapping accounts and transactions. Links do **not** copy or deduplicate records: selecting the same account or movement more than once counts it more than once and can overstate totals.
-4. Create the link. Transactions, cash balances and position adjustments are read from the sources. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio.
+4. Create the link. Transactions, cash balances and position adjustments are read from the sources. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio. Personal-finance classifications made in a source portfolio also apply in the linked view unless you classify the transaction there.
 5. To change sources later, open **Preferences → Portfolios → Manage source portfolios**. Add an owned non-linked portfolio or remove a source; at least one source must remain. Removing a source leaves its transactions and labels in the original and removes them from the linked view. The linked portfolio's monthly limits are unchanged.
 6. To remove the link entirely, delete the linked portfolio. A source portfolio cannot be deleted while a link refers to it.
 
@@ -59,7 +59,7 @@ If the destination is shared, its existing members can see added financial recor
 - Import and reconcile against the correct original origin; reuse its provider/account reference.
 - Account cash closes, holdings adjustments and cost conventions remain independent.
 - Review transfers between your own accounts; do not treat them as new income or consumption.
-- Combining starts future personal-finance rules, budgets and recurring entries empty; extending preserves the destination's settings, not the incoming source's future settings.
+- Combining keeps the personal-finance exceptions of both sources; extending preserves the destination's exceptions. Label economic classes belong to your user and apply to every portfolio.
 - Avoid editing sources or the destination during review/confirmation. Large hosted operations may be rejected by safety limits.
 
 > If a warning says data was saved but opening or preference saving failed, reload and inspect the destination. **Do not repeat the combination/addition.**

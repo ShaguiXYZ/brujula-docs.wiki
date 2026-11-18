@@ -18,7 +18,7 @@ La eliminación borra sus movimientos y datos asociados y no se puede deshacer. 
 
 En **Movimientos → Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo.
 
-Las fechas quedan fijadas al elegir un periodo; no avanzan automáticamente. Modifica cualquiera para personalizar el intervalo. **Limpiar filtros** elimina todos los filtros de movimientos; **Todo el historial** elimina solo las fechas.
+Las fechas quedan fijadas al elegir un periodo; no avanzan automáticamente. Modifica cualquiera para personalizar el intervalo. Por defecto, Movimientos muestra los últimos 12 meses. **Limpiar filtros** elimina el resto de filtros de movimientos y restablece ese periodo por defecto; **Todo el historial** elimina solo las fechas.
 
 ## Abre los movimientos de un activo
 
@@ -31,7 +31,7 @@ Los grupos usan el ISIN si está disponible y, en caso contrario, el nombre del 
 1. Abre **Preferencias → Carteras → Crear cartera linkada**.
 2. Ponle un nombre y selecciona una o varias carteras propias. No se puede usar otra cartera linkada como origen.
 3. Elige fuentes que representen cuentas y movimientos sin solaparse. El vínculo **no copia ni deduplica** los registros: si seleccionas varias veces la misma cuenta o movimiento, se contará varias veces y los totales podrían quedar inflados.
-4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada.
+4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada. Las clasificaciones de finanzas personales hechas en una cartera fuente también se aplican en la linkada, salvo que clasifiques allí el movimiento.
 5. Para cambiar las fuentes más adelante, abre **Preferencias → Carteras → Gestionar carteras fuente**. Añade una cartera propia no linkada o quita una fuente; debe quedar al menos una. Al quitarla, sus movimientos y etiquetas permanecen en la original y dejan de mostrarse en la linkada. Los límites mensuales propios de la linkada no cambian.
 6. Para eliminar el vínculo por completo, elimina la cartera linkada. No se puede eliminar una cartera fuente mientras tenga vínculos.
 
@@ -59,7 +59,7 @@ Si el destino está compartido, sus miembros verán los registros financieros a�
 - Importa y concilia contra el origen original correcto, conservando proveedor y referencia de cuenta.
 - Los cierres de efectivo, ajustes de posiciones y convenciones de coste siguen separados por cuenta.
 - Revisa las transferencias propias: no deben inflar ingresos ni consumo.
-- Combinar deja vacías las futuras reglas, presupuestos y recurrencias personales; ampliar conserva las del destino, sin copiar las futuras del origen entrante.
+- Combinar conserva las excepciones de finanzas personales de ambos orígenes; ampliar conserva las del destino. Las clases económicas de las etiquetas pertenecen a tu usuario y se aplican en todas las carteras.
 - Evita editar las carteras durante la revisión y confirmación. Las operaciones alojadas grandes pueden superar los límites de seguridad.
 
 > Si un aviso indica que los datos se guardaron pero falló la apertura o una preferencia, recarga y revisa el destino. **No repitas la combinación ni la ampliación.**

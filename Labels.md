@@ -31,11 +31,15 @@ You can switch to Catalog to create a missing label and return: the rule draft s
 
 ![Automatic-rule editor showing an exact-name rule with a fictional label](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
 
-*Rules apply only to new transactions. Existing history is not relabelled.*
+*Rules label new transactions automatically. They change existing history only when you choose Apply to existing.*
 
 For movement-name rules, select **Interpret as a regular expression** to use case-insensitive JavaScript patterns without `/.../` delimiters. Use `dividend|interest` for **OR** (either term) or `^(?=.*dividend)(?=.*interest)` for **AND** (both terms, in any order). Without `^` or `$`, a pattern can match within the name.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
+
+## Label existing transactions with a rule
+
+In the rule list, select **Apply to existing** next to a movement-name rule. Brújula finds matching transactions in the active portfolio, shows how many match and how many are missing any of the rule's labels, and asks for confirmation. It only adds missing labels: existing labels are kept. If a transaction already has five labels, the extra labels are skipped and reported. In a linked portfolio, labels are saved in the source portfolios. If the operation is interrupted, apply the rule again: transactions already labelled are not changed twice. Asset links are not included in this action.
 
 ## Move labels and rules between installations
 
@@ -52,6 +56,14 @@ In **Transactions**, use **+ Label** and select an existing label. Search one or
 Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 
 The editor adds or removes the chosen labels without deleting other assignments or transactions. Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+
+## Give each label an economic class
+
+In **Catalog**, each label has an **Economic class** selector: consumption, income, investment, investment income, own transfer or **No class**. The change is saved immediately and applies to every transaction with that label, in all your portfolios. Personal finances uses it for the personal analysis and spending limits; cash direction still comes from each transaction.
+
+Give a class to labels that describe a purpose (*groceries*, *salary*) and leave descriptive labels (*holiday*, *shared*) without one. If a transaction has labels with different classes, it is in conflict and does not count until you resolve it under **Personal finances → Exceptions**. See [Personal finances](Personal-finances).
+
+Renaming a label keeps its class; merging into an existing label keeps the destination's class; deleting a label removes its class. Classes are private to your user and are not part of the labels-and-rules transfer file; Brújula JSON version 12 backups include them.
 
 ## Rename and delete safely
 

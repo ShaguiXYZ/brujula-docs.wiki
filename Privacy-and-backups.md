@@ -4,11 +4,11 @@
 
 ## Know what is shared
 
-- Local mode stores records on your device; it is not protected by a Google session.
-- Hosted mode uses authenticated portfolio access. Sharing a portfolio exposes its financial records to permitted members.
-- The installed Windows app is local mode: its active SQLite file is stored in `%LOCALAPPDATA%\Brujula\data` and is not synchronized to the hosted website. The website continues to use its existing hosted storage.
-- In local mode, records stay on the device unless you explicitly request an optional encrypted Google Drive copy. Synchronization is manual; the hosted website is not involved.
-- The local app needs internet to check and download an update after you approve it. Requested market symbols may be sent to the selected quote provider; portfolio transactions are not sent to quote providers.
+- The unified application stores its active database in the browser of each device. It is not protected by an application account or copied to the Hosting server.
+- Google Drive contains only encrypted snapshots that you explicitly request.
+- The old local Windows installation still uses `%LOCALAPPDATA%\Brujula\data` SQLite files. Move its data through a Brújula JSON export; browser mode cannot directly restore legacy SQLite Drive snapshots.
+- The old hosted address continues to be available during migration and still uses its existing authenticated Firestore storage.
+- PWA updates use the normal static Hosting site. Requested market symbols may be sent to the selected quote provider; portfolio transactions are not sent to quote providers.
 - Transaction labels and assignments remain private per user.
 - Reading this public wiki neither signs you in nor grants portfolio access.
 
@@ -21,9 +21,9 @@ Do not post statements, account identifiers, screenshots with real identities, c
 3. Store both files securely and verify you can identify the intended portfolio and date.
 4. Review scope and warnings before restoring; do not assume every setting is included.
 
-Backups can contain sensitive financial information. Browser-private classifications, exact-name rules, category budgets and recurring entries require their separate preference file. Monthly spending limits by label are portfolio data and are included in supported Brújula backups; they are not part of that browser-preference file.
+Backups can contain sensitive financial information. Browser-private personal-finance exceptions require their separate exceptions file. Label economic classes (version 12) and monthly spending limits by label are included in supported Brújula backups; they are not part of that exceptions file.
 
-JSON backup version 10 includes monthly limits by label. Version 9 backups remain importable; their legacy limits seed the current and next month. Earlier versions do not contain monthly label limits. Local encrypted Drive snapshots capture the complete SQLite database, including linked-portfolio relationships and monthly limits.
+JSON backup version 10 includes monthly limits by label. Version 9 backups remain importable; their legacy limits seed the current and next month. Earlier versions do not contain monthly label limits. Unified-app Drive snapshots capture the complete IndexedDB database, including linked-portfolio relationships and monthly limits. Legacy snapshots contain SQLite and require the old launcher.
 
 A JSON export from a linked portfolio contains the records shown in that view, but does not preserve the source links; restoring it does not recreate a linked portfolio. Use an encrypted Drive snapshot to retain those relationships. Before relying on cross-device recovery, restore a snapshot on another local device and confirm the linked portfolio and its sources are available.
 
@@ -31,13 +31,13 @@ Local portfolio-file restoration accepts up to 10,000 cash closes and 10,000 pos
 
 ## Optional encrypted Google Drive copy
 
-The local SQLite database remains the active copy. Drive is an opt-in, manual snapshot history, not automatic synchronization or a substitute for a separate backup.
+The browser database on the current device remains the active copy. Drive is an opt-in, manual snapshot history, not automatic synchronization or a substitute for a separate backup.
 
-1. In the local app, open **Preferences → Data & backups**. Review the privacy and cost notices; expand **Privacy, limits and restore** for more detail. Choose a unique encryption passphrase of at least 12 characters, confirm it and accept the upload consent.
+1. In the installed or browser app, open **Preferences → Data & backups**. Review the privacy and cost notices; expand **Privacy, limits and restore** for more detail. Choose a unique encryption passphrase of at least 12 characters, confirm it and accept the upload consent.
 2. Opening **Data & backups** loads Google's sign-in library so the connection can normally start with one click. Google receives your IP address when the library loads; no sign-in or portfolio data transfer starts until you select **Connect and make first copy**. Then choose the Google account that should hold the copy. Brújula encrypts each snapshot on your device before uploading it to the app's private Drive data area. Google receives encrypted snapshot contents and visible file/revision metadata; the passphrase is never sent or stored by Brújula.
 3. On another local device, use the same Google account and passphrase, then request synchronization. If copies differ, choose the local copy or a Drive branch; Drive branches show their creation date and a short revision ID. Brújula never merges them.
 4. Request synchronization manually when needed. Disconnecting a device removes its local link only; it does not delete encrypted Drive history.
-5. To return to a specific version, open **Manage copies and versions**. On a device not yet linked to Drive, first confirm the encryption passphrase and consent to encrypted storage, then choose the Google account that holds the copies. This authenticates history access; it does not create a copy. Revisions are listed by date and short ID; you can restore a historical version too. Restoring replaces the active local database without merging data, and the launcher retains the previous database in its verified recovery backups.
+5. To return to a specific version, open **Manage copies and versions**. On a device not yet linked to Drive, first confirm the encryption passphrase and consent to encrypted storage, then choose the Google account that holds the copies. This authenticates history access; it does not create a copy. Revisions are listed by date and short ID; you can restore a historical version too. Restoring replaces the active browser database without merging data, and the browser retains the previous database as recovery data. A legacy SQLite snapshot must be migrated through JSON in the old application.
 6. The same manager can delete a current branch. Brújula removes its exclusive revisions and retains revisions shared with other branches. If that branch contains the entire history, confirming may delete every remote copy. Deletion can be partial if Drive changes or a request fails; close Brújula on other devices and authenticate the remaining history again before continuing.
 
 When managing copies, the status shows whether access or history is being checked. If no Brújula copies remain in the selected account, it says so instead of opening the selector: the local database remains intact and you can create a new copy using manual synchronization.

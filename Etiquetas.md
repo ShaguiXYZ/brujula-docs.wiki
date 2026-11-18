@@ -31,11 +31,15 @@ Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se cons
 
 ![Editor de reglas automáticas con un nombre exacto y una etiqueta ficticia](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
 
-*Demostración en inglés. Las reglas solo afectan a movimientos nuevos; no reetiquetan el historial.*
+*Demostración en inglés. Las reglas etiquetan automáticamente los movimientos nuevos; solo cambian el historial si eliges Aplicar a existentes.*
 
 En las reglas por nombre de movimiento, marca **Interpretar como expresión regular** para usar patrones JavaScript sin distinguir mayúsculas y sin barras `/.../`. Usa `dividendo|interés` para **OR** (cualquiera de los términos) o `^(?=.*dividendo)(?=.*interés)` para **AND** (ambos términos, en cualquier orden). Sin `^` o `$`, el patrón puede coincidir dentro del nombre.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
+
+## Etiqueta movimientos existentes con una regla
+
+En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre de movimiento. Brújula busca los movimientos de la cartera activa que la cumplen, indica cuántos coinciden y a cuántos les falta alguna de sus etiquetas, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las etiquetas se guardan en las carteras de origen. Si la operación se interrumpe, vuelve a aplicar la regla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
 
 ## Traslada etiquetas y reglas entre instalaciones
 
@@ -52,6 +56,14 @@ En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Bu
 Usa las casillas de las filas o **Seleccionar filtrados** para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
 
 El editor permite asignar o quitar las etiquetas elegidas, sin borrar otras asignaciones ni movimientos. Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. En local se guardan hasta 10.000 asignaciones por lote, en una transacción SQLite; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+
+## Asigna una clase económica a cada etiqueta
+
+En **Catálogo**, cada etiqueta tiene un selector **Clase económica**: consumo, ingreso, inversión, renta de inversión, transferencia propia o **Sin clase**. El cambio se guarda al momento y se aplica a todos los movimientos con esa etiqueta, en todas tus carteras. Finanzas personales lo usa para el análisis personal y los límites de gasto; la dirección del efectivo sigue saliendo de cada movimiento.
+
+Asigna clase a las etiquetas que describen una finalidad (*supermercado*, *nómina*) y deja sin clase las descriptivas (*vacaciones*, *compartido*). Si un movimiento tiene etiquetas con clases distintas, queda en conflicto y no cuenta hasta que lo resuelvas en **Finanzas personales → Excepciones**. Consulta [Finanzas personales](Finanzas-personales).
+
+Renombrar una etiqueta conserva su clase; fusionarla con otra existente conserva la clase de la de destino; eliminarla elimina su clase. Las clases son privadas de tu usuario y no forman parte del archivo de etiquetas y reglas; las copias JSON de Brújula versión 12 las incluyen.
 
 ## Renombra y elimina con seguridad
 
