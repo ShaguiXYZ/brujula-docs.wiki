@@ -15,14 +15,14 @@ Una cotización ausente no equivale a precio cero. Un coste desconocido no se co
 
 ## Encuentra y vincula datos de mercado
 
-1. Busca la cotización adecuada en **Mercado**.
-2. Comprueba símbolo/mercado y moneda.
-3. Confirma la moneda si aparece como valor predeterminado y no como dato verificado.
+1. En la aplicación unificada para móvil/escritorio, obtén una [clave personal gratuita de Alpha Vantage](https://www.alphavantage.co/support/#api-key).
+2. Abre **Mercado**, guarda la clave y mantenla privada. Brújula la conserva solo en ese navegador; no la sincroniza con Drive.
+3. Busca la cotización adecuada y comprueba símbolo/mercado y moneda.
 4. Añade/selecciona solo los activos que quieras seguir y vincula posiciones compatibles cuando corresponda.
 
-El proveedor puede devolver resultados limitados. Acota por nombre, símbolo o mercado; las páginas no garantizan recorrer todo su catálogo.
+La clave gratuita normal permite 25 consultas al día. Brújula solicita datos solo al pulsar Buscar o Actualizar, conserva resultados en caché durante 24 horas y no programa llamadas en segundo plano. Cada símbolo sin caché puede consumir una consulta de historial diario. El proveedor puede devolver resultados limitados; acota por nombre, símbolo o mercado.
 
-Las cotizaciones pueden estar retrasadas, no disponibles o no admitidas. Leer esta guía no requiere conectarse a un proveedor de mercado.
+Las cotizaciones pueden estar retrasadas, no disponibles o no admitidas. Brújula envía a Alpha Vantage únicamente la búsqueda o símbolo elegido y tu clave API, nunca tus movimientos. Leer esta guía no requiere conectarse a un proveedor. Yahoo no se ofrece en la PWA porque sus endpoints no oficiales bloquean CORS y sus condiciones restringen la recogida automatizada sin permiso previo.
 
 Elige el periodo de comparación en **Mercado** para actualizar el gráfico. En el análisis detallado de mercado del resumen, **Periodo cargado** analiza solo datos ya cargados; las fechas reales observadas y exclusiones se muestran junto al control.
 

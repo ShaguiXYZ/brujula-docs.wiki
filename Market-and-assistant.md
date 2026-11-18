@@ -15,14 +15,14 @@ A missing quote is not a zero price. Unknown cost does not become an invented ga
 
 ## Find and link market data
 
-1. Search for the appropriate listing in **Market**.
-2. Verify its ticker/exchange and currency.
-3. Confirm a currency when it is offered as a default rather than verified metadata.
+1. In the unified desktop/mobile app, get a [free personal Alpha Vantage key](https://www.alphavantage.co/support/#api-key).
+2. Open **Market**, save the key and keep it private. Brújula stores it only in that browser; it is not synchronized through Drive.
+3. Search for the appropriate listing, then verify its ticker/exchange and currency.
 4. Add/select the assets you actually want to track and link compatible positions when appropriate.
 
-Provider search can return a limited set. Refine the name, ticker or exchange if the expected listing is missing; pagination does not guarantee the provider's entire catalog.
+The normal free key allows 25 requests per day. Brújula makes requests only for your Search or Refresh action, caches results for 24 hours and never schedules background calls. Each uncached symbol can use one daily-history request. Search can return a limited set; refine the name, ticker or exchange if the expected listing is missing.
 
-Quotes may be delayed, unavailable or unsupported. No external market connection is needed merely to read this guide.
+Quotes may be delayed, unavailable or unsupported. Brújula sends only the entered search or selected symbol and your API key to Alpha Vantage, never portfolio transactions. No external market connection is needed merely to read this guide. Yahoo is not offered through the PWA because its unofficial endpoints block browser CORS and its terms restrict automated collection without prior permission.
 
 Choose the comparison period in **Market** to update the chart. In the dashboard's detailed market analysis, **Loaded period** instead analyses only already-loaded data; its actual observation dates and exclusions are shown nearby.
 
