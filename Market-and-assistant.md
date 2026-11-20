@@ -57,13 +57,13 @@ Read the coverage count: unlinked or unsupported positions and those without usa
 
 In **Gains and losses by position**, use **Sort by** to show the highest monetary result first (the default), the highest return, or positions A–Z. Bars keep a shared monetary scale. When sorting by return, unavailable percentages follow available ones; positions without enough data remain visible and are not treated as a zero result.
 
-### Suggest classifications for a linked stock
+### Classify every open position
 
 1. In **Summary → Market**, expand **Detailed analysis → Configure sector, region and currency exposure**.
-2. Select a linked stock and choose **Suggest classifications**. This uses the personal Alpha Vantage key saved in **Settings → Market**, even for supported US listings linked through the Yahoo proxy.
-3. Review the sector and issuer country suggested for blank fields, then choose **Save classification**. Existing entries are not overwritten. The issuer country does not show where the business earns its revenue.
+2. Choose **Suggest classifications** to open the editable list of every open position. Values already saved in this browser are loaded into their rows; enter or revise sector, region and currency exposure as needed.
+3. For a supported linked stock—including supported US listings linked through the Yahoo proxy—choose **Suggest** on that row to fill only blank sector and issuer-country fields. This uses the personal Alpha Vantage key saved in **Settings → Market**. Review the suggestions, then choose **Save all classifications**.
 
-An uncached lookup uses one request from the same daily quota as market data. The app caches the result in this browser for 24 hours and does not request suggestions when you open the Summary. Coverage depends on the listing. Fund and ETF breakdowns and underlying currency exposure are not inferred; you can still classify them manually.
+Suggestions are optional and requested one row at a time; opening the list never sends a request for every holding. Each uncached lookup uses one request from the same personal daily quota as market data, and successful results are cached in this browser for 24 hours. If a refresh fails but an older cached suggestion is available, the app identifies it as older than 24 hours so you can review it before saving. Coverage depends on the listing. The issuer country does not show where a business earns its revenue. Fund and ETF breakdowns and underlying currency exposure are not inferred; classify those fields manually.
 
 ## Use the assistant responsibly
 

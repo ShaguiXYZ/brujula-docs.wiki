@@ -57,13 +57,13 @@ Revisa la cobertura: se excluyen posiciones sin enlace, divisa compatible o hist
 
 En **Ganancias y pérdidas por posición**, usa **Ordenar por** para mostrar primero el mayor resultado monetario (opción inicial), la mayor rentabilidad o las posiciones de la A a la Z. Las barras mantienen una escala monetaria común. Al ordenar por rentabilidad, los porcentajes no disponibles aparecen después de los disponibles; las posiciones sin datos suficientes siguen visibles y no cuentan como resultado cero.
 
-### Sugiere clasificaciones para una acción vinculada
+### Clasifica todas las posiciones abiertas
 
 1. En **Resumen → Mercado**, abre **Análisis detallado → Configurar exposición por sector, región y divisa**.
-2. Selecciona una acción vinculada y pulsa **Sugerir clasificaciones**. Se usa tu clave personal de Alpha Vantage guardada en **Preferencias → Mercado**, también para cotizaciones estadounidenses compatibles vinculadas a través del proxy de Yahoo.
-3. Revisa el sector y el país del emisor sugeridos para los campos vacíos y pulsa **Guardar clasificación**. No se sobrescriben los valores existentes. El país del emisor no indica dónde obtiene sus ingresos la empresa.
+2. Pulsa **Sugerir clasificaciones** para abrir la lista editable de todas las posiciones abiertas. En cada fila aparecen los valores guardados en este navegador; introduce o actualiza el sector, la región y la exposición a divisa que correspondan.
+3. En una acción vinculada compatible —incluidas las cotizaciones estadounidenses admitidas a través del proxy de Yahoo— pulsa **Sugerir** en su fila para completar solo el sector y el país del emisor que estén vacíos. Se usa tu clave personal de Alpha Vantage guardada en **Preferencias → Mercado**. Revisa las sugerencias y pulsa **Guardar todas las clasificaciones**.
 
-Cada consulta sin caché consume una petición del mismo cupo diario que los datos de mercado. El resultado se guarda en la caché del navegador durante 24 horas y abrir el Resumen no solicita sugerencias. La cobertura depende de la cotización. No se infieren desgloses de fondos o ETF ni la exposición a divisa; puedes seguir clasificándolos manualmente.
+Las sugerencias son opcionales y se consultan de una en una; abrir la lista no solicita datos para todas las posiciones. Cada consulta sin caché consume una petición del mismo cupo diario personal que los datos de mercado, y los resultados correctos se guardan en la caché del navegador durante 24 horas. Si falla la actualización y hay una sugerencia anterior en caché, la aplicación indica que tiene más de 24 horas para que la revises antes de guardarla. La cobertura depende de la cotización. El país del emisor no indica dónde obtiene sus ingresos la empresa. No se infieren desgloses de fondos o ETF ni la exposición a divisa; clasifica esos campos manualmente.
 
 ## Utiliza el asistente con criterio
 
