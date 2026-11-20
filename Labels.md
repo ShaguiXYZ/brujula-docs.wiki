@@ -51,11 +51,23 @@ Import merges into the current user's existing settings: new labels, rules and a
 
 ## Assign labels to existing transactions
 
-In **Transactions**, use **+ Label** and select an existing label. Search one or more labels by separating terms with commas; matches for any term remain available to select. To create a missing label, search for its name without a comma and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels. Bulk actions affect selected transactions in the active portfolio; review the action before saving.
+In **Transactions**, use **+ Label** and select an existing label. Search one or more labels by separating terms with commas; matches for any term remain available to select. To create a missing label, search for its name without a comma and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels.
 
 Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 
-The editor adds or removes the chosen labels without deleting other assignments or transactions. Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+Selected transactions appear first in the filtered list; deselecting one restores its original position. In the label editor, labels assigned to every selected transaction appear first, followed by partially assigned labels and then unassigned labels. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
+
+Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+
+## Filter transactions by labels
+
+In **Transactions**, use **Filter by labels** to add one or more labels. The list and **Period analysis** include transactions matching any selected label, once per transaction. Add **Unlabelled** to include transactions without labels. Selected labels appear only in **Active filters**: remove individual filters with **×**, or choose **Clear labels** on the right of that row to keep your other filters unchanged.
+
+The navigation count shows transactions matching the active search and filters, including the selected period. It is separate from the count of checked rows used for bulk actions.
+
+Under **Filters → Period**, choose **Year to date** for 1 January through today, or choose an interval up to 5 years. Month-based intervals include the current calendar month. Preset periods advance with the calendar; you can also select **All history** or edit the dates for a fixed custom range.
+
+In **Period analysis**, expand **View monthly activity and breakdowns** to sort assets by transaction count (the default) or name. Under **View label breakdown**, sort by volume, absolute net flow, transaction count or name. These controls change the order, not the filters or amounts.
 
 ## Give each label an economic class
 

@@ -8,6 +8,10 @@ Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empiez
 
 Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
 
+## Elige una cartera principal
+
+Si tienes varias carteras, abre **Preferencias → Carteras** y elige una **Cartera principal**. Brújula la abre al iniciar la aplicación. Desmarca **Abrir siempre la principal al iniciar** para conservarla marcada pero retomar la última cartera usada. Si la principal ya no existe o pierdes el acceso, Brújula abre sin avisos la última usada o la primera disponible. La elección se guarda en este dispositivo para tu cuenta, así que configúrala en cada dispositivo.
+
 ## Elimina una cartera local
 
 Selecciona la cartera y abre **Preferencias → Carteras → Eliminar esta cartera**. Comprueba el nombre y confirma la eliminación. En el modo local puedes eliminar también la cartera inicial, siempre que quede al menos otra cartera.
@@ -18,7 +22,9 @@ La eliminación borra sus movimientos y datos asociados y no se puede deshacer. 
 
 En **Movimientos → Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo.
 
-Las fechas quedan fijadas al elegir un periodo; no avanzan automáticamente. Modifica cualquiera para personalizar el intervalo. Por defecto, Movimientos muestra los últimos 12 meses. **Limpiar filtros** elimina el resto de filtros de movimientos y restablece ese periodo por defecto; **Todo el historial** elimina solo las fechas.
+Los periodos predefinidos avanzan con el calendario, también al recargar; modifica una fecha para usar un intervalo personalizado fijo. Los intervalos antiguos sin un periodo conocido permanecen fijos. Por defecto, Movimientos muestra **En lo que va de año**, desde el 1 de enero hasta hoy. **Limpiar filtros** elimina el resto de filtros de movimientos y restablece ese periodo por defecto; **Todo el historial** elimina solo las fechas. Del 1 al 15 de enero puedes elegir **Ver últimos 12 meses** para obtener más contexto, sin cambios automáticos de selección.
+
+En **Movimientos** y en **Resumen → Últimos movimientos**, **Efectivo** muestra `+` para las entradas y `−` para las salidas, con las comisiones e impuestos según el criterio bruto o neto de la cuenta. El cero no lleva signo y `—` indica que no se conoce el efecto en efectivo.
 
 ## Abre los movimientos de un activo
 
@@ -34,6 +40,8 @@ Los grupos usan el ISIN si está disponible y, en caso contrario, el nombre del 
 4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada. Las clasificaciones de finanzas personales hechas en una cartera fuente también se aplican en la linkada, salvo que clasifiques allí el movimiento.
 5. Para cambiar las fuentes más adelante, abre **Preferencias → Carteras → Gestionar carteras fuente**. Añade una cartera propia no linkada o quita una fuente; debe quedar al menos una. Al quitarla, sus movimientos y etiquetas permanecen en la original y dejan de mostrarse en la linkada. Los límites mensuales propios de la linkada no cambian.
 6. Para eliminar el vínculo por completo, elimina la cartera linkada. No se puede eliminar una cartera fuente mientras tenga vínculos.
+
+**Preferencias → Datos y copias** no muestra **Borrar datos de esta cartera** en una cartera linkada. Eliminar el vínculo no borra los registros de origen.
 
 Los saldos de efectivo y las regularizaciones son de solo lectura en una cartera linkada; cámbialos en su cartera de origen. En el modo alojado, cada miembro debe tener acceso a todas las fuentes y la cartera linkada no puede conceder más acceso que ellas. Antes de añadir una fuente a una cartera compartida, comprueba el acceso de sus miembros.
 

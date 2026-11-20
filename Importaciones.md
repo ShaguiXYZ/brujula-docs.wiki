@@ -38,6 +38,18 @@ Selecciona el `.xls` original de ING; renombrar otro formato no lo convierte. Br
 
 El lector XLS es gratuito, funciona localmente y solo se descarga al abrir un XLS binario. Analizar el archivo no requiere credenciales ni subirlo al banco o a un servicio externo. El guardado utiliza tu cartera local o alojada existente. El formulario enlaza la licencia del lector.
 
+## Extractos de Banco Santander · XLSX
+
+Selecciona el `.xlsx` original de exportación de la cuenta; cambiar la extensión de otro archivo no lo convierte. Brújula busca en la primera hoja una única fila con **Fecha operación, Fecha valor, Concepto, Importe, Saldo y Divisa**, aunque haya filas introductorias. El extracto debe tener una sola hoja, hasta 50.000 filas físicas y 32 columnas, y no superar 20 MB.
+
+- **Solo efectivo en EUR.** La divisa debe ser EUR. Los importes positivos son ingresos y los negativos, reintegros; no se crean compras ni ventas de valores.
+- **Valores con símbolo de euro.** Las celdas de importe y saldo pueden incluir `€` al final.
+- **Fecha de operación.** Se usa para fechar el movimiento; la fecha valor también se conserva para reconocer reimportaciones.
+- **El saldo por fila no es un cierre de cartera.** Se usa para identificar filas; el efectivo esperado queda vacío hasta que lo compruebes e indiques.
+- **Sin ID de operación.** Las coincidencias se calculan con fechas, concepto, importe firmado, saldo, divisa y número de apariciones. Reutiliza el mismo alias de cuenta y prefiere el extracto completo: un archivo parcial solapado puede omitir una aparición distinta.
+
+El archivo se analiza localmente en el navegador. La importación conserva el concepto como nombre del movimiento y usa la conciliación de efectivo común descrita abajo.
+
 ## Duplicados y archivos incompletos
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.
@@ -71,6 +83,6 @@ Los movimientos pueden haberse guardado aunque falle el cierre; perder la respue
 
 ## Después de importar
 
-Comprueba los recuentos y la actividad de la cuenta. Si indicaste efectivo esperado, busca **Efectivo esperado comprobado**: el historial guardado y deduplicado debe alcanzar el objetivo al céntimo. Revisa el cierre calculado y los registros anulados en el historial de efectivo. Aplica etiquetas privadas y conserva el informe. Una corrección no justifica borrar registros originales ajenos al problema.
+Comprueba los recuentos y la actividad de la cuenta. Si indicaste efectivo esperado, busca **Efectivo esperado comprobado**: el historial guardado y deduplicado debe alcanzar el objetivo al céntimo. Revisa el cierre calculado y los registros anulados en el historial de efectivo. Aplica etiquetas privadas y conserva el informe. Si el origen ya tiene un cierre activo y el historial ya alcanza tu efectivo esperado, Brújula no crea un cierre nuevo ni anula ninguno; el informe indica que el efectivo ya cuadraba. Una corrección no justifica borrar registros originales ajenos al problema.
 
 **Relacionado:** [Carteras y orígenes](Carteras) · [Etiquetas](Etiquetas) · [Ayuda](Ayuda)

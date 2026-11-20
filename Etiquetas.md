@@ -51,11 +51,23 @@ La importación combina la configuración con la cuenta activa: añade etiquetas
 
 ## Etiqueta movimientos existentes
 
-En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Busca una o varias separando los términos con comas; se muestran las coincidencias de cualquiera de ellos para que puedas seleccionarlas. Para crear una etiqueta que falte, busca su nombre sin comas y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas. Las acciones masivas afectan a los movimientos seleccionados de la cartera activa; revisa la acción antes de guardar.
+En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Busca una o varias separando los términos con comas; se muestran las coincidencias de cualquiera de ellos para que puedas seleccionarlas. Para crear una etiqueta que falte, busca su nombre sin comas y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas.
 
 Usa las casillas de las filas o **Seleccionar filtrados** para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
 
-El editor permite asignar o quitar las etiquetas elegidas, sin borrar otras asignaciones ni movimientos. Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. En local se guardan hasta 10.000 asignaciones por lote, en una transacción SQLite; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+Los movimientos seleccionados aparecen al principio de la lista filtrada; al desmarcar uno, vuelve a su posición original. En el editor, primero aparecen las etiquetas asignadas a todos los movimientos seleccionados, después las asignadas solo a algunos y, al final, las que no están asignadas. Una casilla marcada indica que todos tienen la etiqueta; un guion indica que solo algunos. Al desmarcarla, se quita únicamente donde ya estaba asignada. Al marcar una etiqueta no asignada, se aplica a todos los movimientos seleccionados: puedes combinar altas y bajas en un mismo guardado. **Guardar + vincular** también aplica las etiquetas nuevas elegidas en esta edición a futuros movimientos del activo.
+
+Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. En local se guardan hasta 10.000 asignaciones por lote, en una transacción SQLite; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+
+## Filtra movimientos por etiquetas
+
+En **Movimientos**, usa **Filtrar por etiquetas** para añadir una o varias. Tanto la lista como **Análisis del periodo** incluyen los movimientos que coincidan con cualquiera de ellas, una sola vez por movimiento. Añade **Sin etiqueta** para incluir los movimientos sin asignación. Las etiquetas elegidas aparecen solo en **Filtros activos**: quita cada una con **×** o pulsa **Limpiar etiquetas**, a la derecha de esa fila, sin cambiar los demás filtros.
+
+El número del menú cuenta los movimientos que coinciden con la búsqueda y los filtros activos, incluido el periodo elegido. Es independiente del número de filas marcadas para acciones masivas.
+
+En **Filtros → Periodo**, elige **En lo que va de año** para incluir desde el 1 de enero hasta hoy, o selecciona entre los plazos disponibles de hasta 5 años. Los plazos por meses incluyen el mes natural actual. Los periodos predefinidos avanzan con el calendario; también puedes elegir **Todo el historial** o editar las fechas para fijar un intervalo personalizado.
+
+En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** para ordenar el desglose por activo por número de movimientos (opción inicial) o nombre. En **Ver desglose por etiqueta**, ordena por volumen, flujo neto absoluto, número de movimientos o nombre. Estos controles solo cambian el orden, no los filtros ni los importes.
 
 ## Asigna una clase económica a cada etiqueta
 

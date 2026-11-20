@@ -4,7 +4,7 @@
 
 ## 1. Abre la misma aplicación en todos tus dispositivos
 
-Abre [brujula-xyz.web.app](https://brujula-xyz.web.app/) en Chrome, Edge o Safari. Brújula mantiene la base activa en ese navegador y dispositivo; la dirección sirve los archivos de la aplicación, no tus datos financieros.
+Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari. Brújula mantiene la base activa en ese navegador y dispositivo; la dirección sirve los archivos de la aplicación, no tus datos financieros.
 
 1. Abre la dirección con HTTPS.
 2. Elige **Instalar Brújula** cuando lo ofrezca el navegador.
@@ -14,9 +14,11 @@ Abre [brujula-xyz.web.app](https://brujula-xyz.web.app/) en Chrome, Edge o Safar
 
 Tras la primera carga completa, la aplicación instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina la base local de ese dispositivo.
 
+Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
+
 ## 2. Sincroniza cada dispositivo de forma privada
 
-Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. La sincronización es manual y nunca combina copias diferentes; si hay ramas distintas, debes elegir expresamente.
+Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Continuar con Google** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. Con la frase recordada y el acceso vigente, la sincronización es automática durante la misma sesión de página. Después de recargar, volver a abrir o caducar el acceso, pulsa **Reconectar con Google** para reanudarla. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
 
 Para trasladar una cartera existente a la aplicación unificada, exporta una copia JSON de Brújula desde la versión local o alojada anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia antigua. Las instantáneas existentes de Drive contienen el formato SQLite anterior y el navegador no puede restaurarlas automáticamente; conserva la instalación antigua hasta comprobar la migración JSON.
 
@@ -28,4 +30,10 @@ La sincronización con Google Drive es cómoda, pero no sustituye una exportaci�
 
 Comprueba la cartera activa antes de importar o editar. Una cartera creada correctamente queda seleccionada automáticamente. Empieza con un extracto pequeño y completo y revisa la vista previa.
 
+En las listas de datos, un resaltado discreto sigue al ratón o al foco del teclado. No selecciona el registro; utiliza las casillas o acciones disponibles para hacerlo.
+
 **Después:** [Importar tus primeros registros](Importaciones) · [Privacidad y copias](Privacidad-y-copias)
+
+## 5. Lee el Resumen de un vistazo
+
+**Resumen → Resumen** es la pantalla de inicio y no tiene secciones plegadas. Bajo tu patrimonio total agrupa todo en dos categorías: **Mercado** (composición por valor de mercado o coste, posiciones abiertas, evolución histórica si está cargada y actividad de compra; solo aparece si tienes actividad de mercado) y **Movimientos** (entradas, salidas y flujo neto de efectivo del mes frente al anterior, gráfico de seis meses, mayores salidas por etiqueta de los últimos tres meses y tus últimos registros). Una franja final de **Estado de los datos** muestra la cobertura de cotizaciones, los movimientos etiquetados y las ventas por revisar. Las cifras del mes son flujos de efectivo, no ahorro, y un bloque vacío explica qué falta en lugar de mostrar ceros.

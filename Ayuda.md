@@ -28,7 +28,11 @@ Los avisos importantes en la pantalla utilizan un recuadro coherente. Lee el men
 
 ## ¿Qué se conserva al recargar?
 
-En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Por defecto, Movimientos muestra los últimos 12 meses naturales hasta hoy y la actividad de la cuenta, el mes natural actual; elige **Todo el historial** para incluir los registros anteriores.
+En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. Elige **Todo el historial** en Movimientos para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
+
+## La lista de movimientos no cabe en la pantalla
+
+En pantallas amplias, la lista conserva sus columnas y permite que los detalles largos del activo se ajusten dentro de la fila. En pantallas estrechas, cada movimiento se reorganiza como una tarjeta compacta para leer el importe, la fecha y el tipo sin desplazamiento horizontal.
 
 ## Una operación ha fallado
 

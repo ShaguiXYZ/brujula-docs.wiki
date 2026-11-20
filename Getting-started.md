@@ -4,7 +4,7 @@
 
 ## 1. Open the same application on every device
 
-Open [brujula-xyz.web.app](https://brujula-xyz.web.app/) in Chrome, Edge or Safari. Brújula keeps the active database in that browser and device; the address serves the application files, not your financial records.
+Open [brujulaxyz.web.app](https://brujulaxyz.web.app/) in Chrome, Edge or Safari. Brújula keeps the active database in that browser and device; the address serves the application files, not your financial records.
 
 1. Open the address over HTTPS.
 2. Choose **Install Brújula** in the browser when it is offered.
@@ -14,9 +14,11 @@ Open [brujula-xyz.web.app](https://brujula-xyz.web.app/) in Chrome, Edge or Safa
 
 After the first complete load, the installed application opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local database.
 
+When a new version is available, Brújula can offer **Update** or **Later**. Save unfinished work before updating. An older installation affected by a missing update notice may need one manual reload after the fix is published; do not clear site data.
+
 ## 2. Keep each device synchronized privately
 
-Open **Settings → Data & backups**, choose a passphrase of at least 12 characters and connect your Google account. Brújula encrypts each copy on the device before saving it in the private app-data area of your Drive. Drive synchronization is manual and never merges different copies; when branches differ, choose explicitly.
+Open **Settings → Data & backups**, choose a passphrase of at least 12 characters and connect your Google account; on a device without a link, a dismissible **Continue with Google** banner at the top takes you there. Brújula encrypts each copy on the device before saving it in the private app-data area of your Drive. With a remembered passphrase and valid Google access, synchronization runs automatically during the same page session. After a reload, reopening or expiry, use **Reconnect with Google** to resume. Brújula never opens Google's window in the background or merges different copies.
 
 To move an existing portfolio into the unified application, export a Brújula JSON backup from the previous local or hosted version, open the new address and use **Import backup**. Review the active portfolio and import report before removing or overwriting the old copy. Existing Drive snapshots contain the older SQLite format and cannot be restored automatically by the browser application; keep the old installation until the JSON migration has been verified.
 
@@ -28,4 +30,10 @@ Google Drive synchronization is convenient, but it is not a replacement for an i
 
 Review the active portfolio before importing or editing records. Creating a portfolio successfully selects it automatically. Start with a small, complete export and review its import preview.
 
+In data lists, a subtle highlight follows the mouse or keyboard focus. It does not select a record; use the available checkboxes or actions for that.
+
 **Next:** [Import your first records](Imports) · [Understand privacy and backups](Privacy-and-backups)
+
+## 5. Read the Summary at a glance
+
+**Summary → Summary** is the start screen and has no collapsed sections. Under your total wealth it groups everything in two categories: **Market** (composition by market value or cost, open positions, historical evolution when loaded, and purchase activity; shown only when you have market activity) and **Transactions** (this month's cash inflows, outflows and net flow compared with the previous month, a six-month chart, the largest labelled outflows of the last three months and your latest records). A final **Data status** strip shows price coverage, labelled transactions and sales to review. Month figures are cash flows, not savings, and an empty block explains what is missing instead of showing zeros.

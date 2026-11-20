@@ -38,6 +38,18 @@ Choose ING's original `.xls` export; renaming another format does not convert it
 
 The free XLS reader runs locally and is downloaded only when a binary XLS is opened. No bank credentials or file upload are required for parsing. Saving uses your existing local or hosted portfolio. The import form links to the reader's license.
 
+## Banco Santander account statements · XLSX
+
+Choose the original `.xlsx` account export; renaming another file does not convert it. Brújula searches the first worksheet for one header row containing **Fecha operación, Fecha valor, Concepto, Importe, Saldo and Divisa**, including after introductory rows. The export must have one worksheet, no more than 50,000 physical rows or 32 columns, and must stay within the 20 MB file limit.
+
+- **EUR cash only.** Currency must be EUR. Positive amounts become income and negative amounts withdrawals; this does not create security purchases or sales.
+- **Euro-formatted values.** Amount and balance cells may include a trailing `€` symbol.
+- **Operation date.** This dates the movement; value date is also retained for reimport matching.
+- **A row balance is not a portfolio close.** It is used to identify rows; expected cash stays blank until you verify and enter it.
+- **No transaction ID.** Matches use both dates, concept, signed amount, balance, currency and occurrence count. Reuse the same account nickname and prefer the complete statement: a partial overlapping export may skip a distinct occurrence.
+
+The file is processed locally in your browser. The concept is retained as the transaction name; use the shared cash-reconciliation guidance below.
+
 ## Duplicates and incomplete files
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
@@ -71,6 +83,6 @@ Transactions may already have been saved even if the cash close failed, or a los
 
 ## After importing
 
-Check transaction counts and account activity. When you provided expected cash, look for **Expected cash verified**: the saved, deduplicated history must reach the target to the cent. Review the calculated close and any voided records in the cash log. Apply private labels and retain the import report. A correction does not justify deleting unrelated original records.
+Check transaction counts and account activity. When you provided expected cash, look for **Expected cash verified**: the saved, deduplicated history must reach the target to the cent. Review the calculated close and any voided records in the cash log. Apply private labels and retain the import report. If the origin already has an active closing and the history already reaches your expected cash, Brújula creates no new closing and voids none; the report says the cash already matched. A correction does not justify deleting unrelated original records.
 
 **Related:** [Portfolios and origins](Portfolios) · [Labels](Labels) · [Help](Help)

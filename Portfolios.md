@@ -8,6 +8,10 @@ Manage portfolios in **Preferences → Portfolios**. A new portfolio starts priv
 
 Members may see the portfolio's financial records according to their role. Your labels remain private to you.
 
+## Choose a primary portfolio
+
+With more than one portfolio, open **Preferences → Portfolios** and pick a **Primary portfolio**. Brújula opens it when the app starts. Clear the **Always open the primary on start** option to keep the primary marked but resume the last portfolio you used instead. If the primary no longer exists or you lose access, Brújula silently opens the last used or the first available portfolio. The choice is stored on this device for your account, so set it on each device.
+
 ## Delete a local portfolio
 
 Select the portfolio and open **Preferences → Portfolios → Delete this portfolio**. Check its name and confirm. In local mode, you can also delete the initial portfolio as long as another remains.
@@ -18,7 +22,9 @@ Deletion removes its transactions and associated data and cannot be undone. Expo
 
 In **Transactions → Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month.
 
-Dates are fixed when you choose a period; they do not advance automatically. Edit either date to customize the range. By default, Transactions shows the last 12 months. **Clear filters** removes all other transaction filters and restores that default period, while **All history** removes only the date bounds.
+Preset periods advance with the calendar, including after a reload; edit either date to use a fixed custom range. Older saved ranges without a known preset remain fixed. By default, Transactions shows **Year to date**, from 1 January through today. **Clear filters** removes all other transaction filters and restores that default period, while **All history** removes only the date bounds. From 1–15 January, the optional **Show last 12 months** action provides a longer view without changing your selection automatically.
+
+In **Transactions** and **Summary → Recent transactions**, **Cash amount** shows `+` for money in and `−` for money out, accounting for fees and taxes according to the account's gross or net convention. Zero has no sign, and `—` means the cash impact is unknown.
 
 ## Open transactions for an asset
 
@@ -34,6 +40,8 @@ Groups use the ISIN when available, otherwise the asset name. The temporary filt
 4. Create the link. Transactions, cash balances and position adjustments are read from the sources. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio. Personal-finance classifications made in a source portfolio also apply in the linked view unless you classify the transaction there.
 5. To change sources later, open **Preferences → Portfolios → Manage source portfolios**. Add an owned non-linked portfolio or remove a source; at least one source must remain. Removing a source leaves its transactions and labels in the original and removes them from the linked view. The linked portfolio's monthly limits are unchanged.
 6. To remove the link entirely, delete the linked portfolio. A source portfolio cannot be deleted while a link refers to it.
+
+**Preferences → Data & backups** does not show **Delete this portfolio’s data** for a linked portfolio. Removing the link does not erase its source records.
 
 Cash balances and position adjustments are read-only in a linked portfolio; change them in their source portfolio. In hosted mode, every member must have access to every source, and the linked portfolio cannot grant more access than its sources. Before adding a source to a shared portfolio, check that its members have access.
 
