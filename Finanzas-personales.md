@@ -2,17 +2,27 @@
 
 [Inicio](Inicio) · [English](Personal-finances) · **Español**
 
-## Empieza por la actividad de la cuenta
+## Consulta la actividad de la cuenta y la previsión de efectivo
 
-La pestaña **Finanzas personales** del resumen muestra primero entradas, salidas y flujo neto de efectivo del periodo.
+La pestaña **Finanzas personales** del resumen muestra primero la previsión de cobros y pagos que registres, seguida de las entradas, salidas y el flujo neto de efectivo del periodo. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
 
-Cambia entre **Resumen**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
+Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
+
+Añade un pago o cobro previsto en **Compromisos previstos** para estimar el efectivo a 30 y 90 días. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
 ## Planifica mes a mes
 
 La pestaña **Planificador mensual** muestra un calendario de 12 meses del año que elijas. Cada mes indica el gasto medio, la inversión media y los ingresos medios, las tres etiquetas donde más dinero se va, el margen previsto (ingresos − gasto − inversión neta) y una barra que compara su gasto con el del mes más caro del año. Los meses ya vividos muestran además lo que ocurrió, cómo se compara con la media, en qué se gastó más y sus mayores salidas de dinero; los meses futuros muestran las mayores salidas del mismo mes en años anteriores. Los ingresos incluyen los dividendos, que se indican aparte. Si un mes no tiene movimientos clasificados, se estima con las entradas y salidas de efectivo sin clasificar y se marca con ~; asignar una clase económica a las etiquetas da cifras exactas.
 
-Cada mes promedia el mismo mes del calendario en años anteriores, de modo que se conservan los gastos estacionales. Elige **Histórico usado** (12 meses, 2 años o 3 años): se recomiendan tres años porque suaviza los eventos puntuales sin mezclar hábitos antiguos. Con menos histórico, Brújula usa el disponible e indica cuántos meses ha usado. Si un mes no tiene histórico, se muestra el mes típico. Solo cuentan los meses completos con movimientos clasificados; se omiten el mes en curso y el primer mes de datos importados. Asigna una clase económica a tus etiquetas en **Preferencias → Etiquetas** para obtener cifras con sentido. Las medias son estimaciones, no garantías ni asesoramiento financiero.
+Cada mes promedia el mismo mes del calendario en años anteriores, de modo que se conservan los gastos estacionales. Elige **Histórico usado** (12 meses, 2 años o 3 años; también 5 o 10 años cuando el historial completo disponible lo permite): se recomiendan tres años porque suaviza los eventos puntuales sin mezclar hábitos antiguos. Las opciones de 5 y 10 años no se muestran si faltan meses completos. Con menos histórico, Brújula usa el disponible e indica cuántos meses ha usado. Si un mes no tiene histórico, se muestra el mes típico. Solo cuentan los meses completos con movimientos clasificados; se omiten el mes en curso y el primer mes de datos importados. Asigna una clase económica a tus etiquetas en **Preferencias → Etiquetas** para obtener cifras con sentido. Las medias son estimaciones, no garantías ni asesoramiento financiero.
+
+En **Preferencias → Etiquetas**, cada etiqueta puede activar **Excluir del planificador mensual**. Los movimientos que tengan esa etiqueta quedan fuera de las cifras históricas y reales del planificador. La etiqueta y sus movimientos siguen disponibles en el resto de la aplicación; la exclusión solo afecta a este planificador y se puede revertir cuando quieras.
+
+Para gastos recurrentes que solo deben aparecer una vez en un resumen —por ejemplo, una hipoteca mensual— activa **Una salida por resumen** en la misma fila. **Salidas recurrentes estimadas** muestra cada etiqueta por separado: suma sus pagos dentro de cada mes, calcula la media histórica y usa la descripción del movimiento más reciente. El valor lleva `≈` para dejar claro que es una estimación, no un pago futuro exacto. Las demás operaciones aparecen por separado en **Salidas históricas de referencia**. En un mes real se muestra el total mensual completo. Si un mes contiene varias coincidencias de la misma etiqueta, Brújula muestra una advertencia para revisar posibles pagos duplicados o cargos excepcionales; todos siguen incluidos en medias y totales.
+
+Las etiquetas nuevas se consideran repetibles de forma predeterminada. Brújula no activa esta opción por el nombre de la etiqueta, porque incluso una hipoteca puede tener un ajuste, una regularización o un cobro excepcional que deba conservarse. Activa **Una salida por resumen** de forma explícita solo para los conceptos que quieras tratar así en el planificador.
+
+La exclusión y la salida única son privadas para cada usuario y cartera en este navegador. Al renombrar o fusionar etiquetas, ambas opciones pasan a la etiqueta resultante; en una fusión se conserva la opción si cualquiera de las dos la tenía. Al eliminar una etiqueta también se eliminan sus opciones aquí. Estas preferencias no se sincronizan con otros navegadores o dispositivos, por lo que debes revisarlas por separado. Si se interrumpe un cambio de etiqueta, utiliza **Reintentar lo pendiente**; se conservan los cambios ya guardados.
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 

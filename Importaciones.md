@@ -54,6 +54,10 @@ El archivo se analiza localmente en el navegador. La importación conserva el co
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.
 
+Las coincidencias se limitan a la cartera, origen contable, proveedor y referencia de cuenta; no identifican una misma operación entre fuentes diferentes. En el almacenamiento del navegador, una identidad coincidente con datos contradictorios detiene la importación en vez de reemplazar el registro guardado. Revisa los movimientos originales y guardados antes de reintentar.
+
+En ING y Openbank, si una fila tiene fecha, concepto, tipo e importe coincidentes con un movimiento guardado de la misma cuenta, pero una huella distinta, Brújula pide revisarla antes de guardar. Marca únicamente las filas que quieras incorporar; las demás se omiten, sin modificar los movimientos ni etiquetas existentes. Las identidades exactamente coincidentes siguen omitiéndose automáticamente: un extracto parcial puede ocultar una operación realmente distinta. Si hay más de 500 posibles coincidencias, divide el extracto para revisarlas. Si omites alguna, no se puede conciliar el efectivo esperado en esa carga; revisa el extracto o deja el objetivo vacío.
+
 ## Conciliar el efectivo esperado · opcional
 
 Todos los proveedores y la importación de copias ofrecen la misma sección de efectivo.
@@ -84,5 +88,13 @@ Los movimientos pueden haberse guardado aunque falle el cierre; perder la respue
 ## Después de importar
 
 Comprueba los recuentos y la actividad de la cuenta. Si indicaste efectivo esperado, busca **Efectivo esperado comprobado**: el historial guardado y deduplicado debe alcanzar el objetivo al céntimo. Revisa el cierre calculado y los registros anulados en el historial de efectivo. Aplica etiquetas privadas y conserva el informe. Si el origen ya tiene un cierre activo y el historial ya alcanza tu efectivo esperado, Brújula no crea un cierre nuevo ni anula ninguno; el informe indica que el efectivo ya cuadraba. Una corrección no justifica borrar registros originales ajenos al problema.
+
+En **Movimientos**, los registros nuevos confirmados muestran **Nuevo** durante siete días desde su importación. Sus filas responden al ratón y al foco del teclado como los demás movimientos. Usa la × junto a la marca para retirarla antes; el movimiento y sus etiquetas se conservan. Las marcas son privadas de tu usuario y cartera, permanecen al recargar y solo se guardan en este navegador: no se sincronizan ni se incluyen en copias. No se marcan duplicados, reparaciones ni adopciones de origen antiguo. En carteras enlazadas, consulta las marcas en la cartera donde importaste.
+
+Elige **Estado de importación → Solo nuevos** junto al filtro de etiquetas para encontrar los registros marcados. Esta opción se combina con la búsqueda y los filtros de fecha, tipo, activo y etiquetas: ajusta el periodo si una importación contiene movimientos antiguos.
+
+En pantallas estrechas, los filtros y las herramientas para etiquetar varios movimientos se colocan uno debajo de otro.
+
+Si una importación alojada falla tras guardar algunos lotes, se marcan los lotes confirmados; una respuesta incierta puede haber guardado movimientos sin marca. Si falla el guardado de las marcas, Brújula avisa por separado y los movimientos importados siguen guardados. Revisa la cartera antes de reintentar.
 
 **Relacionado:** [Carteras y orígenes](Carteras) · [Etiquetas](Etiquetas) · [Ayuda](Ayuda)

@@ -26,9 +26,15 @@ Lee su explicación antes de interpretar el total. Comprueba costes ausentes, di
 
 Los avisos importantes en la pantalla utilizan un recuadro coherente. Lee el mensaje y las acciones sugeridas: el texto, no solo el color, explica si la información es parcial, una operación está en curso o un error requiere atención.
 
+Los mensajes flotantes con el mismo texto y presentación se muestran una sola vez mientras permanecen visibles. Los mensajes de éxito repetidos indican cuántas veces se confirmó la acción. Los mensajes diferentes y los avisos con acciones distintas siguen apareciendo por separado; un mensaje puede volver a aparecer después de cerrarlo o de que caduque.
+
+Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
+
 ## ¿Qué se conserva al recargar?
 
 En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. Elige **Todo el historial** en Movimientos para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
+
+Cuando Brújula detecta un formulario sin terminar, una importación pendiente o una operación compatible en curso, el navegador puede avisar antes de recargar o salir. Elige permanecer en la página y guarda o termina la operación. El navegador decide el texto y puede no mostrar el aviso, especialmente en móviles o ante un cierre brusco; el aviso no guarda los cambios. No se detectan todas las selecciones temporales de pantalla, así que guarda el trabajo importante antes de salir.
 
 ## La lista de movimientos no cabe en la pantalla
 

@@ -54,6 +54,10 @@ The file is processed locally in your browser. The concept is retained as the tr
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
 
+Matching is scoped to the portfolio, account origin, provider and account reference; it does not identify the same operation across different sources. On browser storage, a matching identity with conflicting data stops the import rather than replacing the saved record. Review the original and saved transactions before retrying.
+
+For ING and Openbank, a row with the same date, description, type and amount as a saved transaction in the same account, but a different source fingerprint, is presented for review before saving. Select only rows you want to import; the others are skipped without changing existing transactions or labels. Exact identity matches are still skipped automatically: a partial statement can hide a genuinely separate operation. If there are more than 500 possible matches, split the statement for review. If you skip any, expected-cash reconciliation cannot run for that import; review the statement or leave the target empty.
+
 ## Reconcile expected cash · optional
 
 The same cash section is available for every provider and backup import.
@@ -84,5 +88,13 @@ Transactions may already have been saved even if the cash close failed, or a los
 ## After importing
 
 Check transaction counts and account activity. When you provided expected cash, look for **Expected cash verified**: the saved, deduplicated history must reach the target to the cent. Review the calculated close and any voided records in the cash log. Apply private labels and retain the import report. If the origin already has an active closing and the history already reaches your expected cash, Brújula creates no new closing and voids none; the report says the cash already matched. A correction does not justify deleting unrelated original records.
+
+In **Transactions**, confirmed new records show **New** for seven days after import. Their rows respond to pointer and keyboard focus like other transactions. Use the × beside a record's mark to remove it earlier; the transaction and its labels remain unchanged. Marks are private to your user and portfolio, survive reloads and stay in this browser: they are not synced or included in backups. Duplicates, repairs and legacy source claims are not marked. For linked portfolios, check the portfolio where the import took place.
+
+Choose **Import status → New only** next to the label filter to find marked records. This combines with search and date, type, asset and label filters: adjust the period if an import contains older transactions.
+
+On narrow screens, the filters and bulk labelling tools stack vertically.
+
+If a hosted import fails after some batches were saved, confirmed batches are marked; an uncertain response may have saved transactions without a mark. If saving marks fails, Brújula warns separately and the imported transactions remain saved. Check the portfolio before retrying.
 
 **Related:** [Portfolios and origins](Portfolios) · [Labels](Labels) · [Help](Help)

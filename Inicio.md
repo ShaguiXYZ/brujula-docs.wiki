@@ -19,6 +19,7 @@ Reúne tus registros, comprende qué significa cada cifra y mantén el control d
 | Quiero… | Consultar |
 | --- | --- |
 | Crear, combinar o compartir carteras | [Carteras](Carteras) |
+| Consultar activos, deudas y patrimonio neto | [Patrimonio](Patrimonio) |
 | Organizar movimientos y futuras importaciones | [Etiquetas](Etiquetas) |
 | Entender efectivo, consumo y presupuestos | [Finanzas personales](Finanzas-personales) |
 | Interpretar valoraciones y utilizar el asistente | [Mercado y asistente](Mercado-y-asistente) |

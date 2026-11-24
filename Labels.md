@@ -10,32 +10,33 @@
 
 Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
 
-In **Catalog**, type part of a label to see suggestions and choose one with the arrow keys and Enter, or click it. The list filters to the chosen label; you can also keep typing to search.
+In **Catalog**, type part of a label to search or select a suggestion. You can also filter by economic class. Each card shows the label's visual identity, class, transaction and portfolio usage, and a contextual planner-settings group. Choose **Edit** to change its name or class, or delete it.
+
+The information buttons next to **Exclude from planner?** and **Group its monthly payments?** explain the effect before you change the switch. Open them with a mouse or keyboard. Exclusion affects only the planner; grouping keeps every transaction in calculations while presenting one monthly total or historical average.
 
 In **Automation**, search by movement name, asset name, ISIN or label. Separate terms with commas to show matches for any term; a single term works as before.
 
 Use the **Catalog** and **Automation** tabs to switch between the two spaces. With a tab focused, the arrow keys, Home and End also change the selection.
 
-![Catalog tab with fictional labels and separate creation and search controls](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-catalog-en.png)
-
-*Demonstration catalog. Counts describe your assignments, not everyone else's.*
+Counts describe your assignments, not everyone else's, and include retained annotations for portfolios you can no longer access.
 
 ## Create a rule without losing your draft
 
 1. Create a label in **Catalog**, entering its name without the display prefix `#`.
 2. Open **Automation → Create or configure a rule**.
-3. Choose movement name or asset; provide its matching identity.
-4. Select up to five existing labels, then save.
+3. Choose movement name or asset; provide its identity. For a name, choose exact, contains, starts with, ends with or advanced regular expression.
+4. Add up to five existing labels using suggestions or by entering the full name and choosing **Add**. Remove them individually if needed.
+5. Use **Preview** to simulate the result on the active portfolio's loaded data, then save the rule.
 
 You can switch to Catalog to create a missing label and return: the rule draft stays intact and the new label is immediately available.
 
-![Automatic-rule editor showing an exact-name rule with a fictional label](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/labels-automation-en.png)
+Exact matching ignores case, accents and repeated spaces. Other modes ignore case but distinguish accents. Under **Advanced regular expression**, use JavaScript patterns without `/.../` delimiters: `dividend|interest` means **OR** and `^(?=.*dividend)(?=.*interest)` means **AND**. Without `^` or `$`, a pattern can match within the name. Simple modes are stored in the existing regular-expression format without changing previous rules.
 
-*Rules label new transactions automatically. They change existing history only when you choose Apply to existing.*
-
-For movement-name rules, select **Interpret as a regular expression** to use case-insensitive JavaScript patterns without `/.../` delimiters. Use `dividend|interest` for **OR** (either term) or `^(?=.*dividend)(?=.*interest)` for **AND** (both terms, in any order). Without `^` or `$`, a pattern can match within the name.
+The preview shows matches, potential changes, labels exceeding the five-label limit and possible class conflicts. Manual exceptions may resolve those conflicts. It displays up to five names, does not change transactions and uses loaded data, which may change. Name rules only change history through **Apply to existing**; asset links apply only to new transactions. For a link, choose an identity loaded in the active portfolio or enter one manually. A link without an ISIN matches only transactions without an ISIN and with the same name; when an ISIN exists, it is matched by ISIN.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
+
+With Gemini Nano prepared in a compatible browser, enable **Authorize AI for this session** in **Preferences → Assistant**; this shared permission also enables chat and resets on portfolio change or reload. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
 
 ## Label existing transactions with a rule
 
@@ -45,7 +46,7 @@ In the rule list, select **Apply to existing** next to a movement-name rule. Br�
 
 In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 20 MB and ask for confirmation before saving.
 
-The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain transaction label assignments, transactions or other financial records. To transfer assignments and portfolio data, use the portfolio backup instead.
+The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain economic classes, transaction label assignments, transactions or other financial records. To transfer classes, assignments and portfolio data, use a compatible portfolio backup instead.
 
 Import merges into the current user's existing settings: new labels, rules and asset links are added, while an existing label, normalized rule name or asset key is kept when there is a duplicate. The operation does not relabel transaction history.
 
@@ -55,7 +56,7 @@ In **Transactions**, use **+ Label** and select an existing label. Search one or
 
 Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 
-Selected transactions appear first in the filtered list; deselecting one restores its original position. In the label editor, labels assigned to every selected transaction appear first, followed by partially assigned labels and then unassigned labels. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
+Selecting transactions does not reorder the table. In the label editor, labels assigned to all or some of the selection appear first, with catalog order within each group. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
 
 Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
 
@@ -65,21 +66,21 @@ In **Transactions**, use **Filter by labels** to add one or more labels. The lis
 
 The navigation count shows transactions matching the active search and filters, including the selected period. It is separate from the count of checked rows used for bulk actions.
 
-Under **Filters → Period**, choose **Year to date** for 1 January through today, or choose an interval up to 5 years. Month-based intervals include the current calendar month. Preset periods advance with the calendar; you can also select **All history** or edit the dates for a fixed custom range.
+Open **Filters** beside the transaction search to choose movement types and dates. Under **Period**, choose **Year to date** for 1 January through today, or choose an interval up to 5 years. Month-based intervals include the current calendar month. Preset periods advance with the calendar; you can also select **All history** or edit the dates for a fixed custom range.
 
 In **Period analysis**, expand **View monthly activity and breakdowns** to sort assets by transaction count (the default) or name. Under **View label breakdown**, sort by volume, absolute net flow, transaction count or name. These controls change the order, not the filters or amounts.
 
 ## Give each label an economic class
 
-In **Catalog**, each label has an **Economic class** selector: consumption, income, investment, investment income, own transfer or **No class**. The change is saved immediately and applies to every transaction with that label, in all your portfolios. Personal finances uses it for the personal analysis and spending limits; cash direction still comes from each transaction.
+In **Catalog**, choose **Edit** and select an **Economic class**: consumption, income, investment, investment income, own transfer or **No class**. The change is saved on selection and requires confirmation if transactions are assigned. It affects all your portfolios; manual exceptions take precedence. Personal finances uses it for the personal analysis and spending limits; cash direction still comes from each transaction. An unclassified outgoing payment can also count towards a label limit.
 
 Give a class to labels that describe a purpose (*groceries*, *salary*) and leave descriptive labels (*holiday*, *shared*) without one. If a transaction has labels with different classes, it is in conflict and does not count until you resolve it under **Personal finances → Exceptions**. See [Personal finances](Personal-finances).
 
-Renaming a label keeps its class; merging into an existing label keeps the destination's class; deleting a label removes its class. Classes are private to your user and are not part of the labels-and-rules transfer file; Brújula JSON version 12 backups include them.
+Renaming a label keeps its class; when merging, the destination's class takes precedence if present, otherwise the source class is retained. Deleting a label removes its class. Classes are private to your user and are not part of the labels-and-rules transfer file; Brújula JSON version 12 backups include them.
 
 ## Rename and delete safely
 
-Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. Confirm the scope shown on screen. Deleting a label does not delete transactions. Renaming to an existing label merges without duplicate assignments.
+Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. The confirmation shows affected transactions, rules and links and the resulting class. Current and future limits may also change; their count is unavailable, and past history is retained. A rule or link left without labels is deleted. Deleting a label does not delete transactions. Renaming to an existing label merges without duplicate assignments.
 
 Labels are private per user, including shared portfolios; the vocabulary is reusable across your portfolios. If a batch partially succeeds, saved changes remain and **Retry remaining changes** continues the unfinished work.
 

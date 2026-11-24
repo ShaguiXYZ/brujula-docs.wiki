@@ -8,6 +8,7 @@
 
 **Your workspace**
 - [Portfolios](Portfolios)
+- [Net worth](Wealth)
 - [Labels & rules](Labels)
 - [Personal finances](Personal-finances)
 - [Market & assistant](Market-and-assistant)
@@ -22,6 +23,7 @@
 - [Primeros pasos](Primeros-pasos)
 - [Importaciones](Importaciones)
 - [Carteras](Carteras)
+- [Patrimonio](Patrimonio)
 - [Etiquetas y reglas](Etiquetas)
 - [Finanzas personales](Finanzas-personales)
 - [Mercado y asistente](Mercado-y-asistente)

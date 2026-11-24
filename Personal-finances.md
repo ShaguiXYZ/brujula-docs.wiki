@@ -2,17 +2,27 @@
 
 [Home](Home) · **English** · [Español](Finanzas-personales)
 
-## Read account activity first
+## Read account activity and cash outlook
 
-The dashboard's **Personal finances** tab starts with cash inflows, cash outflows and net cash flow for the selected period.
+The dashboard's **Personal finances** tab starts with an outlook for planned receipts and payments, followed by recorded cash inflows, outflows and net cash flow for the selected period. For assets, debts and the broader balance, see [Net worth](Wealth).
 
-Switch between **Overview**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
+Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
+
+Add a planned payment or receipt in **Upcoming commitments** to see estimated cash after those items over 30 and 90 days. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
 ## Plan month by month
 
 The **Monthly planner** tab shows a 12-month calendar for the year you choose. Each month card shows average spending, average investment and average income, the three labels where most money goes, the expected margin (income − spending − net investment) and a bar comparing its spending with the heaviest month of the year. Months already lived also show what actually happened, how it compares with the average, where most was spent and the largest outflows; future months show the largest outflows of the same month in earlier years. Income includes dividends, which are shown separately. If a month has no classified movements, it is estimated from unclassified cash inflows and outflows and marked with ~; giving your labels an economic class makes the figures exact.
 
-Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years): three years is recommended because it smooths one-off events without mixing in outdated habits. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.
+Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years; also 5 or 10 years when the complete available history allows it): three years is recommended because it smooths one-off events without mixing in outdated habits. The 5- and 10-year options stay hidden when complete months are missing. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.
+
+In **Preferences → Labels**, each label can enable **Exclude from the monthly planner**. Transactions carrying that label are omitted from the planner's historical and actual figures. The label and transactions remain available throughout the rest of the app; the exclusion affects only this planner and can be reversed at any time.
+
+For recurring expenses that should appear only once in a summary—for example, a monthly mortgage—enable **One outflow per summary** on the same row. **Estimated recurring outflows** shows each label separately: it sums its payments within each month, calculates the historical average and uses the latest transaction description. The value is marked `≈` to make clear that it is an estimate, not an exact future payment. Other transactions appear separately under **Historical reference outflows**. An actual month shows the complete monthly total. If a month contains several matches for the same label, Brújula shows a review warning for possible duplicate payments or exceptional charges; every transaction remains included in averages and totals.
+
+New labels are repeatable by default. Brújula does not enable this option from the label name because even a mortgage can have an adjustment, correction or exceptional charge that must be retained. Enable **One outflow per summary** explicitly only for concepts you want treated that way in the planner.
+
+Exclusion and one-outflow settings are private to the user and portfolio in this browser. When you rename or merge labels, both options follow the resulting label; during a merge an option is kept if either label had it. Deleting a label removes its options here. Other browsers or devices do not synchronize these preferences, so review them separately. If a label change is interrupted, use **Retry remaining changes**; already saved changes are retained.
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 

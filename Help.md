@@ -26,9 +26,15 @@ Read the nearby explanation before interpreting a total. Check missing costs, ca
 
 Important inline notices use a consistent bordered panel. Read the message and any suggested action: the text, not color alone, explains whether information is partial, an operation is in progress or an error needs attention.
 
+Floating messages with the same text and presentation are shown once while they remain visible. Repeated success messages show how many times the action was confirmed. Different messages and notices with different actions still appear separately; a message can appear again after it is dismissed or expires.
+
+Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
+
 ## What survives a refresh?
 
 Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. Date-period controls default to **Year to date** (1 January through today), unless a saved choice is restored. Choose **All history** in Transactions to include earlier records; around New Year, a longer period can give a more useful view.
+
+When Brújula detects an unfinished form, a pending import or a supported operation in progress, the browser may warn before reloading or leaving. Choose to stay and save or finish the operation. The browser controls the wording and may not show the warning, especially on mobile or when the app is closed abruptly; it does not save work for you. Not all transient screen selections are detected, so save important work before leaving.
 
 ## The transaction list does not fit the screen
 

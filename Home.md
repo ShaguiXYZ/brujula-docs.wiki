@@ -19,6 +19,7 @@ Bring your records together, understand what each figure means, and keep control
 | I want to… | Read |
 | --- | --- |
 | Create, combine or share portfolios | [Portfolios](Portfolios) |
+| Review household assets, debts and net worth | [Net worth](Wealth) |
 | Organize transactions and future imports | [Labels](Labels) |
 | Understand cash, spending and budgets | [Personal finances](Personal-finances) |
 | Interpret valuations and use the assistant | [Market & assistant](Market-and-assistant) |
