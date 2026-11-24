@@ -26,11 +26,23 @@ Preset periods advance with the calendar, including after a reload; edit either 
 
 In **Transactions** and **Summary → Recent transactions**, **Cash amount** shows `+` for money in and `−` for money out, accounting for fees and taxes according to the account's gross or net convention. Zero has no sign, and `—` means the cash impact is unknown.
 
+## Add or edit a transaction
+
+In **Transactions**, choose **Add** to enter a movement as shown on your statement. Amounts are recorded in euros; review or complete details before saving. To change an existing record, choose **Edit** on its row. The account origin and transaction identity cannot be changed in that form.
+
+The form opens in a focused dialog. Cancel, Close or Escape returns to the list; if you changed the form, Brújula asks before discarding those changes.
+
 ## Open transactions for an asset
 
 In **Transactions → Period analysis**, expand **View monthly activity and breakdowns** and select the operation count on an asset card. The transaction list opens for that group, retaining your current search, dates, types and label filter. Remove the **Asset** chip to see the broader filtered list again.
 
 Groups use the ISIN when available, otherwise the asset name. The temporary filter does not change your records.
+
+## Reconcile a position
+
+In **Portfolio → Position adjustments**, choose **Record opening balance or adjustment**. Select an existing asset or enter its name, then record the statement date and actual units. Choose whether it is an opening balance or a later reconciliation. If the remaining acquisition cost is unknown, leave it unknown rather than estimating it.
+
+The saved balance replaces the calculated position for that asset at the selected date; transactions on or before that date remain for reference and are not added again. It does not create transactions or invent gains. Review the confirmation before saving. To correct a saved balance, void it and create a replacement.
 
 ## Create a linked portfolio
 

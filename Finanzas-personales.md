@@ -10,6 +10,8 @@ Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y
 
 Añade un pago o cobro previsto en **Compromisos previstos** para estimar el efectivo a 30 y 90 días. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
+El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la previsión; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
+
 ## Planifica mes a mes
 
 La pestaña **Planificador mensual** muestra un calendario de 12 meses del año que elijas. Cada mes indica el gasto medio, la inversión media y los ingresos medios, las tres etiquetas donde más dinero se va, el margen previsto (ingresos − gasto − inversión neta) y una barra que compara su gasto con el del mes más caro del año. Los meses ya vividos muestran además lo que ocurrió, cómo se compara con la media, en qué se gastó más y sus mayores salidas de dinero; los meses futuros muestran las mayores salidas del mismo mes en años anteriores. Los ingresos incluyen los dividendos, que se indican aparte. Si un mes no tiene movimientos clasificados, se estima con las entradas y salidas de efectivo sin clasificar y se marca con ~; asignar una clase económica a las etiquetas da cifras exactas.
@@ -45,6 +47,8 @@ Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por
 Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
 
 Guardar un importe distinto registra un cierre de hoy que incluye los movimientos hasta hoy. Conserva la convención de importes brutos o netos de esa cuenta (brutos por defecto), no modifica movimientos y mantiene los cierres anteriores en el registro. Usa **Conciliar efectivo** para elegir una fecha anterior o cambiar la convención. Si no se puede confirmar el guardado, recarga el efectivo y revisa el registro antes de reintentar.
+
+**Conciliar efectivo** abre un diálogo donde indicas el saldo del extracto, la fecha y la convención bruta o neta. Revisa la confirmación antes de guardar; Cancelar, Cerrar o Escape pregunta antes de descartar un formulario modificado.
 
 ## Clasifica con etiquetas
 

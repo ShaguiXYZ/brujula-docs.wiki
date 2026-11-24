@@ -26,11 +26,23 @@ Los periodos predefinidos avanzan con el calendario, también al recargar; modif
 
 En **Movimientos** y en **Resumen → Últimos movimientos**, **Efectivo** muestra `+` para las entradas y `−` para las salidas, con las comisiones e impuestos según el criterio bruto o neto de la cuenta. El cero no lleva signo y `—` indica que no se conoce el efecto en efectivo.
 
+## Añade o edita un movimiento
+
+En **Movimientos**, pulsa **Añadir** para registrar una operación como aparece en el extracto. Los importes se anotan en euros; revisa o completa los datos antes de guardar. Para cambiar un registro existente, pulsa **Editar** en su fila. El origen de la cuenta y la identidad del movimiento no se pueden cambiar en ese formulario.
+
+El formulario se abre en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la lista; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
+
 ## Abre los movimientos de un activo
 
 En **Movimientos → Análisis del periodo**, despliega **Ver actividad mensual y desgloses** y pulsa el número de operaciones de una tarjeta. Se abre la lista del grupo conservando la búsqueda y los filtros de fechas, tipos y etiqueta. Quita el indicador **Activo** para volver a la lista filtrada más amplia.
 
 Los grupos usan el ISIN si está disponible y, en caso contrario, el nombre del activo. El filtro temporal no modifica los registros.
+
+## Regulariza una posición
+
+En **Cartera → Regularizar posiciones**, pulsa **Registrar saldo o regularización**. Selecciona un activo existente o introduce su nombre y registra la fecha del extracto y las unidades reales. Indica si es un saldo inicial o una regularización posterior. Si desconoces el coste de adquisición pendiente, déjalo como desconocido en vez de estimarlo.
+
+El saldo guardado sustituye la posición calculada de ese activo en la fecha elegida; los movimientos de ese día y anteriores quedan como referencia y no se suman otra vez. No crea movimientos ni inventa ganancias. Revisa la confirmación antes de guardar. Para corregir un saldo, anúlalo y crea uno nuevo.
 
 ## Crea una cartera linkada
 

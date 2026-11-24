@@ -10,6 +10,8 @@ Switch between **Overview**, **Net worth**, **Market**, **Personal finances** an
 
 Add a planned payment or receipt in **Upcoming commitments** to see estimated cash after those items over 30 and 90 days. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
+Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
+
 ## Plan month by month
 
 The **Monthly planner** tab shows a 12-month calendar for the year you choose. Each month card shows average spending, average investment and average income, the three labels where most money goes, the expected margin (income − spending − net investment) and a bar comparing its spending with the heaviest month of the year. Months already lived also show what actually happened, how it compares with the average, where most was spent and the largest outflows; future months show the largest outflows of the same month in earlier years. Income includes dividends, which are shown separately. If a month has no classified movements, it is estimated from unclassified cash inflows and outflows and marked with ~; giving your labels an economic class makes the figures exact.
@@ -45,6 +47,8 @@ A transaction with multiple labels appears under each matching label, so do not 
 Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in EUR and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record.
 
 Saving a changed amount records a close for today, including transactions through today. It keeps that account's existing gross/net amount convention (gross by default), leaves transactions untouched and preserves earlier closes in the cash log. Use **Reconcile cash** for an earlier closing date or to change the convention. If a save cannot be confirmed, reload cash and check the log before retrying.
+
+**Reconcile cash** opens a focused dialog where you enter the statement balance, date and gross/net convention. Review the confirmation before saving; Cancel, Close or Escape asks before discarding a changed form.
 
 ## Classify with labels
 
