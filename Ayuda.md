@@ -69,6 +69,16 @@ En pantallas amplias, la lista conserva sus columnas y permite que los detalles 
 
 Nunca envíes contraseñas, extractos originales ni copias en un informe público. No presupongas que el reporte automático capturó todos los fallos.
 
+### Elige qué copiar de un aviso de error
+
+En **Mensajes → Errores de la aplicación**, cada aviso ofrece **Copiar resumen seguro** para una primera consulta. Solo contiene la categoría del evento, la clase de error, la pantalla y la hora, además de categorías acotadas de importación cuando corresponda.
+
+Los nuevos avisos guardados localmente también pueden ofrecer **Diagnóstico técnico local**, cerrado inicialmente. Ábrelo para revisar la versión, la familia del navegador, el entorno, la sección de Preferencias cuando corresponda y las posiciones disponibles en el código generado de la aplicación. Hasta cinco clics, cambios o envíos de formulario genéricos de los dos minutos anteriores aportan contexto, no una prueba de la causa. No se registran valores de campos ni interacciones con contraseñas.
+
+Elige **Copiar diagnóstico técnico** solo si quieres compartir ese contexto adicional. Se captura al producirse el fallo, no al leer o copiar el aviso, y permanece en este navegador; no se envía automáticamente a administradores ni se incluye en las copias financieras. Ninguna copia contiene el texto original del error, la traza completa, URLs, rutas locales, credenciales, datos financieros ni identidades.
+
+Los avisos antiguos no pueden recuperar detalles ausentes. Las posiciones del código pueden no estar disponibles y se conservan el límite de 20 avisos locales y los límites de frecuencia existentes; el reporte automático no es un historial completo de actividad. El diagnóstico técnico puede ayudar a investigar sin pasos de reproducción, pero no garantiza identificar la causa.
+
 ## La captura de la guía no coincide con mi pantalla
 
 Los ejemplos son ficticios. Las capturas pueden estar en inglés y la guía adelantarse a tu versión publicada. Sigue los controles y avisos que realmente muestre tu instalación.

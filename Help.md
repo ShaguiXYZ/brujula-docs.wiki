@@ -69,6 +69,16 @@ The Transactions list keeps its columns on wider screens and lets long asset det
 
 Never send passwords, raw statements or backups in a public report. Do not promise that automatic reporting captured every problem.
 
+### Choose what to copy from an error notice
+
+In **Messages → Application errors**, each notice offers **Copy safe summary** for an initial enquiry. It contains only the event category, error class, screen and time, plus bounded import categories when applicable.
+
+New locally saved notices can also offer **Local technical diagnostic**, initially collapsed. Open it to review the captured app version, browser family, runtime, Settings section when relevant, and available positions in the generated application bundle. Up to five generic clicks, changes or form submissions from the preceding two minutes provide context, not proof of the cause. No field values or password interactions are recorded.
+
+Choose **Copy technical diagnostic** only if you want to share that extra context. It is captured when the failure occurs, not when you read or copy the notice, and stays in this browser; it is not automatically sent to administrators or included in financial backups. Neither copy includes the original error text, raw stack, URLs, local paths, credentials, financial data or user identity.
+
+Older notices cannot recover missing details. Source positions may be unavailable, and capture remains bounded to 20 local notices with the existing reporting rate limits; automatic reporting is not a complete activity history. A technical diagnostic may help investigation without reproduction steps, but cannot guarantee a diagnosis.
+
 ## A guide screenshot looks different
 
 Examples use fictional data. Screenshots may be in English and the guide may be ahead of your deployed version. Start with the controls and warnings actually shown in your installation.
