@@ -50,6 +50,14 @@ El Resumen muestra la pestaña Mercado cuando la cartera activa tiene posiciones
 
 Si todas las posiciones están cerradas, el Resumen conserva una vista histórica de Mercado y un acceso a Movimientos, pero oculta la composición y la rentabilidad actuales. La evolución histórica y la comparación aparecen solo si sus datos ya están cargados; el Resumen no consulta ni actualiza cotizaciones solo para completar esta vista.
 
+### Explora la composición de tu cartera
+
+Pasa el ratón por una posición de la lista de composición para destacar su sector del anillo: el sector aumenta suavemente de grosor, los demás se atenúan y la fila correspondiente muestra un acento de color. Al recorrer un sector del anillo se destaca su posición y la lista se desplaza suavemente para mostrarla, sin mover la página.
+
+El centro muestra temporalmente el porcentaje y el importe de esa posición. Cuando tanto el ratón como el foco del teclado salen del gráfico, vuelve el total. Usa **Tab** para recorrer sectores y posiciones sin ratón; el desplazamiento bajo un puntero inmóvil no sustituye la selección del teclado.
+
+Este resaltado no modifica posiciones ni valoraciones. Si tu dispositivo solicita reducir el movimiento, el énfasis y el desplazamiento de la lista se aplican sin animación.
+
 ### Compara tu cartera con el mercado
 
 1. En **Mercado**, enlaza las cotizaciones de tus posiciones abiertas, selecciona los activos de referencia y actualiza la comparación.

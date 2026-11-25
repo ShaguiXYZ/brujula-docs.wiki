@@ -50,6 +50,14 @@ The Summary shows its Market tab when the active portfolio has an open position 
 
 When all positions are closed, the Summary keeps a historical Market view and a link to Transactions, but hides current composition and performance. Historical evolution and comparison appear only when their data is already loaded; the Summary does not fetch or update quotes just to fill this view.
 
+### Explore portfolio composition
+
+Move the pointer over a position in a composition list to emphasize its ring segment: the segment gently thickens, the remaining segments soften and the matching row gains a colour accent. Moving over a ring segment highlights its position in return and smoothly brings the row into view inside the list, without moving the page.
+
+The centre temporarily shows that position's percentage and amount. When both the pointer and keyboard focus leave the chart, the total returns. Use **Tab** to inspect segments and positions without a mouse; scrolling beneath a stationary pointer does not override keyboard selection.
+
+These highlights do not change holdings or valuations. If your device requests reduced motion, emphasis and list scrolling happen without animation.
+
 ### Compare your portfolio with the market
 
 1. In **Market**, link the listings for your open positions, select the reference assets and refresh the comparison.
