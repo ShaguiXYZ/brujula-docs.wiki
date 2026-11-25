@@ -12,6 +12,7 @@
 - Transaction labels and assignments remain private per user.
 - Reading this public wiki neither signs you in nor grants portfolio access.
 - The app's own privacy policy is published at `brujulaxyz.web.app/privacy.html`.
+- Firebase Hosting receives technical connection data when serving public/app files, not the browser's financial database. The optional Gemini Nano assistant processes questions on-device; requested external research sends search terms to the selected sources. Do not include confidential information in those queries.
 
 Do not post statements, account identifiers, screenshots with real identities, credentials or backups in public documentation.
 
