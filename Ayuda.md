@@ -26,7 +26,7 @@ Lee su explicación antes de interpretar el total. Comprueba costes ausentes, di
 
 Los avisos importantes en la pantalla utilizan un recuadro coherente. Lee el mensaje y las acciones sugeridas: el texto, no solo el color, explica si la información es parcial, una operación está en curso o un error requiere atención.
 
-Los mensajes flotantes con el mismo texto y presentación se muestran una sola vez mientras permanecen visibles. Los mensajes de éxito repetidos indican cuántas veces se confirmó la acción. Los mensajes diferentes y los avisos con acciones distintas siguen apareciendo por separado; un mensaje puede volver a aparecer después de cerrarlo o de que caduque.
+Los avisos flotantes usan un fondo ligeramente translúcido cuando es compatible; mantienen un fondo sólido si se solicita reducir la transparencia. Los mensajes con el mismo texto y presentación se muestran una sola vez mientras permanecen visibles. Los mensajes de éxito repetidos indican cuántas veces se confirmó la acción. Los mensajes diferentes y los avisos con acciones distintas siguen apareciendo por separado; un mensaje puede volver a aparecer después de cerrarlo o de que caduque.
 
 Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
 

@@ -26,7 +26,7 @@ Read the nearby explanation before interpreting a total. Check missing costs, ca
 
 Important inline notices use a consistent bordered panel. Read the message and any suggested action: the text, not color alone, explains whether information is partial, an operation is in progress or an error needs attention.
 
-Floating messages with the same text and presentation are shown once while they remain visible. Repeated success messages show how many times the action was confirmed. Different messages and notices with different actions still appear separately; a message can appear again after it is dismissed or expires.
+Floating notices use a subtle translucent background where supported; they remain solid when reduced transparency is requested. Messages with the same text and presentation are shown once while they remain visible. Repeated success messages show how many times the action was confirmed. Different messages and notices with different actions still appear separately; a message can appear again after it is dismissed or expires.
 
 Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
 
