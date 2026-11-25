@@ -20,7 +20,7 @@ Use the **same origin, provider and account reference** when reimporting the sam
 
 The app does not currently offer automatic undo by file. If you import a statement into the wrong portfolio, review its transactions and any cash reconciliation before correcting them manually; do not delete unrelated existing records.
 
-If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions among rows read; these are not necessarily file row numbers. Overlong ISINs and source identifiers are rejected, not truncated.
+If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions: universal imports use original file rows; dedicated importers may use positions among rows read. Overlong ISINs and source identifiers are rejected, not truncated.
 
 In **Messages**, open the report and select **Edit adjusted transactions** to review each saved transaction that can be linked to an adjusted row. The link opens its editor; deleted or unlinked transactions require a manual statement review.
 
@@ -32,24 +32,41 @@ If an import fails unexpectedly, check **Messages → Application errors** and s
 
 When no dedicated provider recognizes a file, Brújula opens **Universal import**. Existing bank importers and Brújula backups keep their own workflow. File preparation shows the work in progress and what follows; it does not invent a completion percentage.
 
-1. **Connect columns.** Check the suggested date, operation type, asset/description and amount. Expand **Investment details** for units, unit price, ISIN/ticker and fees. Use **Sheet and header row** when an Excel workbook contains several sheets or introductory text. Header positions count non-empty rows. **Example CSV** downloads a small fictional starting template: replace its rows, do not import the examples as your own history.
+1. **Connect columns.** Check the suggested date, operation type, asset/description and amount. Expand **Investment details** for units, unit price, ISIN/ticker and fees. Use **Sheet and header row** when an Excel workbook contains several sheets or introductory text. Enter the actual Excel row number, including blank rows: a header on row 9 is **9**, not its position among non-empty rows. CSV uses the original line where each record starts, including quoted multiline records. Review issues use the same source references. **Example CSV** downloads a small fictional starting template: replace its rows, do not import the examples as your own history.
 2. **Give them meaning.** Choose the exact date and decimal formats, then assign each operation type. Unknown values are not silently imported as “Other”; choose a meaning or explicitly exclude them. Cash-only files can use a signed amount or separate positive income/outgoing columns. Those modes create income/withdrawals, not security purchases or sales. Confirm that amounts are in EUR; select a currency column when present so non-EUR rows are rejected rather than converted.
 3. **Review & import.** Compare the interpreted sample with the original. Check valid/excluded counts, identity matches, the destination, account origin and a stable source-account nickname. Excluded rows need explicit acknowledgement before valid rows can be imported. Optional cash reconciliation remains under its own expandable heading. The existing storage checks run on confirmation, then the import report explains the result.
 
-**Back** preserves choices within the open assistant. Closing requires confirmation and discards this session's choices, not the original file or saved formats. A browser reload does not restore the open file. If a save was interrupted, review transactions before retrying.
+**Back** preserves the format within the open assistant. Returning through interpretation requires reviewing safety confirmations and reading a cell-derived balance again. Closing requires confirmation and discards this session's choices, not the original file or saved formats. A browser reload does not restore the open file. If a save was interrupted, review transactions before retrying.
+
+### Read an optional balance cell
+
+For a universal `.xlsx` import, open **Cash reconciliation · optional** in the final step. Enter a reference such as **C5** in **Balance cell in this sheet**, then choose **Read balance cell**. The reference belongs to the selected worksheet and uses the original Excel coordinates, including cells above the headers. The source sheet, cell and interpreted EUR amount appear beside the populated **Expected cash after import** field. You can edit or clear that field; reading a cell does not save transactions or create a cash close.
+
+Check that this is the **current cash total of the entire selected account origin**, including existing transactions, not the file's movement total or a historical running balance. A provider/account nickname does not create an independent cash account. Normal reconciliation validation and confirmation still apply before any adjustment; see the reconciliation section below.
+
+Reconciliation still requires **no excluded rows**, even when an exclusion is a footer total. Remove non-transaction footer rows from a working copy or correct invalid records, then reload it. Alternatively leave expected cash blank and import valid movements without reconciliation. Accepting exclusions does not override this financial safeguard.
+
+Text uses the number format chosen in step 2. Zero and negative balances are supported, with up to two decimal places. Blank cells, currency-labelled non-EUR text, invalid references, and formulas without a saved result are rejected visibly. Formulas are never calculated; even a cached result can be outdated, so verify it against the original. Numeric cells do not establish their currency: EUR remains your explicit confirmation. Changing the sheet, interpretation or destination account origin clears a cell-derived target. Manual entry remains available for CSV and all other import flows. Neither the cell reference nor its balance is saved in reusable formats.
+
+### Review identical movements
+
+When valid rows have identical movement details, review their additional-occurrence count. By default they remain duplicates. Select **These are separate movements: keep every occurrence in this file** only when they represent distinct real movements. This choice applies to the current import and is not saved with a format.
+
+With that choice, complete-file reimports using the same account origin retain occurrence identities and add no extra copies. The first occurrence remains compatible with older imports; importing a complete confirmed file can recover its previously omitted extra occurrences. These counters are not bank IDs: partial or overlapping exports can still hide a different identical payment. Keep the original, prefer complete exports, and do not alter dates or amounts to evade duplicate checks.
 
 ### Reuse a format next time
 
 In the final step, expand **Keep this format for next time**, name it and choose **Save format**. The saved format includes the header structure and position, column associations, date/number conventions and operation-type rules. It does not contain transaction rows, the source-account nickname or a cash target.
 
 - A later file with exactly the same headers, order and header position automatically receives the configuration when exactly one saved format and sheet match. A visible notice names the applied format; review the new file before importing.
+- New formats store original header-row numbers. Existing formats keep their previous non-empty-row interpretation for compatibility and show the actual source row when matched.
 - If several formats or sheets match, Brújula does not guess. Choose the sheet and a saved format in the first step. Changed headers can also require manual adjustments.
 - Formats belong to your user in this browser only: they are not synced to another device or included in portfolio backups. Save up to 20; saving the same name replaces that format. **Remove saved formats** clears this user's formats from this browser after confirmation.
 - Column names and source type labels are part of the configuration. Do not put personal data in format names or type rules.
 
 **Supported scope:** UTF-8 CSV with comma, semicolon or tab separators, and `.xlsx` workbooks; up to 20 MB, 50,000 non-empty rows and 128 columns per sheet, subject to Excel decompression safety limits. Generic legacy `.xls` files must first be saved as `.xlsx` or UTF-8 CSV. Excel serial dates support the 1900/1904 calendars. Formulas are not executed; verify any cached values in the source workbook.
 
-Amounts are imported in EUR only. Purchases/sales need units and an amount, or units and a unit price from which to calculate the amount. This assistant maps the listed fields, not arbitrary broker-specific taxes, corporate actions or source IDs. Without source IDs, identical movements may be indistinguishable and skipped as duplicates; prefer complete exports and check the report. It is not a promise to interpret every spreadsheet automatically.
+Amounts are imported in EUR only. Purchases/sales need units and an amount, or units and a unit price from which to calculate the amount. This assistant maps the listed fields, not arbitrary broker-specific taxes, corporate actions or source IDs. Confirm identical occurrences only after reviewing their meaning; partial-file identity ambiguity remains. It is not a promise to interpret every spreadsheet automatically.
 
 ## ING account statements · binary XLS
 
