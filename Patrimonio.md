@@ -45,7 +45,7 @@ En modo manual, indica el saldo ahorrado y la fecha a la que corresponde. En mod
 
 Al actualizar desde una versión anterior, revisa los objetivos automáticos con varias etiquetas: antes bastaba con una coincidencia, por lo que su saldo calculado y su progreso pueden cambiar. La actualización no modifica las etiquetas ni los movimientos guardados. Actualiza todos los dispositivos que uses para consultar estos objetivos: las versiones anteriores seguirán aplicando el criterio antiguo.
 
-El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver al balance; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
+El alta y la edición se realizan en un diálogo. La página permanece en su sitio mientras está abierto; si es necesario, desplázate dentro del diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver al balance; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
 El escenario cuenta aportaciones mensuales en el día elegido, desde la próxima fecha disponible hasta la fecha objetivo, incluida si coincide; en los meses más cortos usa su último día. El importe mensual necesario divide lo que falta entre esas fechas y se redondea al céntimo superior. El importe proyectado solo usa el saldo ahorrado y esas aportaciones: no supone intereses, rentabilidad de inversiones, inflación ni impuestos, y no es una predicción ni asesoramiento de inversión. Si el plazo ya pasó o no queda ninguna fecha de aportación, actualiza el objetivo; no interpretes el resultado como una previsión.
 

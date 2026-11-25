@@ -45,7 +45,7 @@ In manual mode, enter the saved balance and its date. In automatic mode, choose 
 
 After updating from an earlier version, review automatic goals with multiple labels: previously any one label matched, so their calculated balances and progress may change. The update does not modify saved labels or transactions. Update every device used to view these goals: older versions continue to use the previous rule.
 
-Create or edit a goal in its focused dialog. Cancel, Close or Escape returns to the balance sheet; if you changed the form, Brújula asks before discarding those changes.
+Create or edit a goal in its focused dialog. The page stays in place while the dialog is open; scroll inside the dialog if needed. Cancel, Close or Escape returns to the balance sheet; if you changed the form, Brújula asks before discarding those changes.
 
 The scenario counts monthly contributions on the selected day, starting with the next available date and ending on or before the target date. In shorter months, the contribution falls on the last day of the month. The required monthly amount divides what remains by those dates and rounds up to the nearest cent. The projected amount uses only the saved balance and those contributions; it assumes no interest, investment growth, inflation or tax and is not a forecast or investment advice. If the date has passed or no contribution date remains, update the goal rather than treating the result as a prediction.
 
