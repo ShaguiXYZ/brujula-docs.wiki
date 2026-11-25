@@ -34,6 +34,30 @@ Creating a label does not change existing assignments. In a linked portfolio, re
 
 Exact matching ignores case, accents and repeated spaces. Other modes ignore case but distinguish accents. Under **Advanced regular expression**, use JavaScript patterns without `/.../` delimiters: `dividend|interest` means **OR** and `^(?=.*dividend)(?=.*interest)` means **AND**. Without `^` or `$`, a pattern can match within the name. Simple modes are stored in the existing regular-expression format without changing previous rules.
 
+### Work in the advanced editor
+
+> **Next version:** this editor is not deployed yet. Your installation may still show the previous text field.
+
+**Exact name** keeps a simple field. **Contains**, **Starts with**, **Ends with** and **Advanced regular expression** show an editor with undo/redo, a character count and live syntax feedback. Asset links keep their simple fields.
+
+- In the three literal modes, punctuation such as `(A)+` remains literal text. **Effective pattern** reveals the escaped pattern Brújula will use; changing the interface does not change matching or existing rules.
+- In regular-expression mode, colours distinguish syntax, matching brackets are highlighted, and typing an opening parenthesis, bracket or brace can insert its closing partner. Escaped opening brackets and literal brackets inside character classes are not automatically paired.
+- Choose **Suggestions** or press **Ctrl+Space**. Regular-expression mode offers syntax with brief explanations; literal modes offer up to twenty matching names from the active portfolio's loaded transactions. Choose with arrows and Enter, or click. **Escape** closes the list; **Tab** leaves the editor.
+- Use one line, up to 200 characters. The effective stored pattern, including literal escaping and anchors, must also fit 200 characters.
+
+Valid syntax does **not** certify correct matches or good performance. Keep patterns simple and use **Preview** before saving. The editor loads on demand; if it cannot load, an explicit warning restores the text field. Offline use of the installed web app requires the editor to have been cached previously.
+
+### Create, explain or correct a rule with AI
+
+Prepare Gemini Nano in a compatible browser and authorize AI in **Preferences → Assistant**. The editor remains usable without AI.
+
+1. Select a non-exact movement-name mode and expand **Create or review the rule with AI**.
+2. Describe what should match, ask for a correction, or request an explanation of the current rule. You can include examples in the instruction.
+3. Choose **Suggest rule**. Review the proposed **mode**, **text** and explanation; the model may recommend a simpler literal mode instead of a regular expression.
+4. Choose **Use in draft** only if appropriate. This replaces the draft's text and match mode, not its labels. Then review **Preview** and save separately.
+
+Only your instruction (up to 600 characters) and the current text and mode reach the local model. No transactions, catalog or external sources are supplied to this action. Output is checked for its structure, supported mode, length and syntax; its meaning, accuracy and performance are not verified. Nothing is saved, matched against transactions or applied automatically. Cancel, edit the request or rule, or revoke permission to invalidate a pending proposal. Generation may take several minutes.
+
 The preview shows matches, potential changes, labels exceeding the five-label limit and possible class conflicts. Manual exceptions may resolve those conflicts. It displays up to five names, does not change transactions and uses loaded data, which may change. Name rules only change history through **Apply to existing**; asset links apply only to new transactions. For a link, choose an identity loaded in the active portfolio or enter one manually. A link without an ISIN matches only transactions without an ISIN and with the same name; when an ISIN exists, it is matched by ISIN.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.

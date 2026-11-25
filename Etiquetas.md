@@ -34,6 +34,30 @@ Crear una etiqueta no cambia las asignaciones existentes. En una cartera linkada
 
 La coincidencia exacta ignora mayúsculas, acentos y espacios repetidos. Los otros modos ignoran mayúsculas pero distinguen acentos. En **Expresión regular avanzada**, usa patrones JavaScript sin barras `/.../`: `dividendo|interés` significa **OR** y `^(?=.*dividendo)(?=.*interés)` significa **AND**. Sin `^` o `$`, el patrón puede coincidir dentro del nombre. Los modos sencillos se guardan en el formato de expresiones existente, sin cambiar las reglas anteriores.
 
+### Trabaja en el editor avanzado
+
+> **Próxima versión:** este editor todavía no está desplegado. Tu instalación puede seguir mostrando el campo anterior.
+
+**Nombre exacto** conserva un campo sencillo. **Contiene**, **Empieza por**, **Termina en** y **Expresión regular avanzada** muestran un editor con deshacer/rehacer, contador de caracteres y validación de sintaxis en vivo. Los vínculos a activos conservan sus campos sencillos.
+
+- En los tres modos literales, signos como `(A)+` siguen siendo texto literal. **Patrón utilizado** muestra la expresión escapada que utilizará Brújula; el cambio de interfaz no altera las coincidencias ni las reglas existentes.
+- En modo de expresión regular, los colores distinguen la sintaxis, se resaltan las parejas de delimitadores y escribir un paréntesis, corchete o llave de apertura puede insertar su cierre. No se emparejan automáticamente las aperturas escapadas ni los delimitadores literales dentro de clases de caracteres.
+- Pulsa **Sugerencias** o **Ctrl+Espacio**. El modo regular ofrece sintaxis con explicaciones breves; los modos literales ofrecen hasta veinte nombres coincidentes de los movimientos cargados en la cartera activa. Elige con flechas y Enter, o pulsa una opción. **Escape** cierra la lista; **Tab** sale del editor.
+- Usa una sola línea de hasta 200 caracteres. El patrón guardado, incluidos los escapes y anclajes de los modos literales, también debe caber en 200 caracteres.
+
+La sintaxis válida **no** certifica coincidencias correctas ni buen rendimiento. Mantén patrones sencillos y revisa **Vista previa** antes de guardar. El editor se carga cuando se necesita; si falla, un aviso explícito recupera el campo de texto. Para usarlo sin conexión en la aplicación web instalada, el editor debe haberse almacenado previamente en caché.
+
+### Crea, explica o corrige una regla con IA
+
+Prepara Gemini Nano en un navegador compatible y autoriza la IA en **Preferencias → Asistente**. El editor también funciona sin IA.
+
+1. Selecciona un modo por nombre de movimiento distinto de exacto y abre **Crear o revisar la regla con IA**.
+2. Describe qué debe coincidir, pide una corrección o solicita una explicación de la regla actual. Puedes incluir ejemplos en la instrucción.
+3. Pulsa **Proponer regla**. Revisa el **modo**, el **texto** y la explicación propuestos; el modelo puede recomendar un modo literal más sencillo en lugar de una expresión regular.
+4. Pulsa **Usar en el borrador** solo si procede. Sustituye el texto y el modo del borrador, no sus etiquetas. Después revisa **Vista previa** y guarda por separado.
+
+Solo la instrucción (hasta 600 caracteres), el texto actual y su modo llegan al modelo local. Esta acción no recibe movimientos, catálogo ni fuentes externas. Se comprueban la estructura, el modo admitido, la longitud y la sintaxis de la respuesta; no se verifican su significado, exactitud ni rendimiento. No se guarda nada, no se buscan coincidencias en movimientos ni se aplica nada automáticamente. Cancelar, editar la petición o la regla, o revocar el permiso invalida una propuesta pendiente. La generación puede tardar varios minutos.
+
 La vista previa indica coincidencias, posibles cambios, etiquetas que superarían el máximo y posibles conflictos entre clases. Las excepciones manuales pueden resolver esos conflictos. Muestra hasta cinco nombres, no modifica movimientos y utiliza los datos cargados, que pueden cambiar. Las reglas por nombre solo cambian el historial con **Aplicar a existentes**; los vínculos a activos solo afectan a nuevos movimientos. Para un vínculo puedes elegir una identidad cargada en la cartera activa o introducirla manualmente. Un vínculo sin ISIN solo coincide con movimientos sin ISIN del mismo nombre; si existe ISIN, se compara por ISIN.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
