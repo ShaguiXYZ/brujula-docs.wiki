@@ -6,8 +6,6 @@
 
 Reúne tus registros, comprende qué significa cada cifra y mantén el control de tu información.
 
-La nueva portada pública de [brujulaxyz.web.app](https://brujulaxyz.web.app/) presenta Brújula sin abrir tus registros financieros. Pulsa **Abrir Brújula** para entrar en la app. Esta navegación está preparada para el próximo despliegue en producción; la versión actual puede seguir abriendo directamente la aplicación.
-
 > **Empieza con confianza.** Brújula ayuda a revisar información registrada. No sustituye a tus extractos, no ofrece asesoramiento de inversión ni ejecuta pagos.
 
 ## Tus tres primeros pasos

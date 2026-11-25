@@ -12,7 +12,6 @@
 - Las etiquetas y asignaciones siguen privadas por usuario.
 - Leer esta wiki pública no inicia sesión ni concede acceso a carteras.
 - La política de privacidad de la aplicación está publicada en `brujulaxyz.web.app/privacy.html`.
-- Firebase Hosting recibe datos técnicos de conexión al servir los archivos públicos y de la app, no la base financiera del navegador. El asistente opcional Gemini Nano procesa las preguntas en el dispositivo; una investigación externa solicitada envía los términos a las fuentes seleccionadas. No incluyas información confidencial en esas consultas.
 
 No publiques extractos, identificadores de cuenta, capturas con identidades reales, credenciales ni copias de seguridad.
 

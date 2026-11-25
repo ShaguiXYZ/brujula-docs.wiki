@@ -4,12 +4,10 @@
 
 ## 1. Open the same application on every device
 
-Brújula is a public beta. Verify important figures against the original statements and keep independent backups; it is not investment advice or the only place to keep financial records.
-
 Open [brujulaxyz.web.app](https://brujulaxyz.web.app/) in Chrome, Edge or Safari. Brújula keeps the active database in that browser and device; the address serves the application files, not your financial records.
 
-1. Open the address over HTTPS. With the new public presentation, choose **Open Brújula** to enter `/app/`; until that deployment reaches production, the address opens the app directly. The public presentation is available in English and Spanish and does not load financial records.
-2. From inside the application, choose **Install Brújula** in the browser when it is offered.
+1. Open the address over HTTPS.
+2. Choose **Install Brújula** in the browser when it is offered.
 3. On Android, use the browser menu and choose **Install app**.
 4. On iPhone or iPad, open Safari's **Share** menu and choose **Add to Home Screen**.
 5. On Windows or macOS, install it from the browser address bar or menu.
@@ -17,8 +15,6 @@ Open [brujulaxyz.web.app](https://brujulaxyz.web.app/) in Chrome, Edge or Safari
 After the first complete load, the installed application opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local database.
 
 When a new version is available, Brújula can offer **Update** or **Later**. Save unfinished work before updating. An older installation affected by a missing update notice may need one manual reload after the fix is published; do not clear site data.
-
-The new `/app/` entry stays on the same website: keep using the same browser and device to retain access to its local records. Existing installed web apps keep their identity and open the application rather than the presentation. Only the public presentation is intended for search engines; exclusion from search is not a substitute for permissions or device security. Search results can take time to appear and are not guaranteed.
 
 ## 2. Keep each device synchronized privately
 
