@@ -30,6 +30,8 @@ Floating notices use a subtle translucent background where supported; they remai
 
 Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
 
+Some nonessential informational messages offer **Don't show again**. This currently applies to the message shown after dismissing the installation prompt. The choice applies only to that message, your user and this browser; it is not synchronized or included in backups. To show hidden messages again, choose **Settings → General → Restore messages**. Messages explaining why an action cannot proceed remain visible.
+
 ## What survives a refresh?
 
 Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. Date-period controls default to **Year to date** (1 January through today), unless a saved choice is restored. Choose **All history** in Transactions to include earlier records; around New Year, a longer period can give a more useful view.

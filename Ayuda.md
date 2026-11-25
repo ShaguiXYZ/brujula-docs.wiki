@@ -30,6 +30,8 @@ Los avisos flotantes usan un fondo ligeramente translúcido cuando es compatible
 
 Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
 
+Algunos mensajes informativos prescindibles ofrecen **No volver a mostrar**. Actualmente se aplica al mensaje que aparece al cancelar la instalación. La elección afecta solo a ese mensaje, a tu usuario y a este navegador; no se sincroniza ni se incluye en las copias. Para recuperar los mensajes ocultos, elige **Preferencias → General → Restablecer mensajes**. Las explicaciones de por qué no se puede completar una acción siguen mostrándose.
+
 ## ¿Qué se conserva al recargar?
 
 En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. Elige **Todo el historial** en Movimientos para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
