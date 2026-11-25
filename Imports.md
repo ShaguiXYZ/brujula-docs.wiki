@@ -20,7 +20,7 @@ Use the **same origin, provider and account reference** when reimporting the sam
 
 The app does not currently offer automatic undo by file. If you import a statement into the wrong portfolio, review its transactions and any cash reconciliation before correcting them manually; do not delete unrelated existing records.
 
-If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions: universal imports use original file rows; dedicated importers may use positions among rows read. Overlong ISINs and source identifiers are rejected, not truncated.
+If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions among rows read; these are not necessarily file row numbers. Overlong ISINs and source identifiers are rejected, not truncated.
 
 In **Messages**, open the report and select **Edit adjusted transactions** to review each saved transaction that can be linked to an adjusted row. The link opens its editor; deleted or unlinked transactions require a manual statement review.
 
