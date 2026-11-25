@@ -44,7 +44,7 @@ For a universal `.xlsx` import, open **Cash reconciliation · optional** in the 
 
 Check that this is the **current cash total of the entire selected account origin**, including existing transactions, not the file's movement total or a historical running balance. A provider/account nickname does not create an independent cash account. Normal reconciliation validation and confirmation still apply before any adjustment; see the reconciliation section below.
 
-Reconciliation still requires **no excluded rows**, even when an exclusion is a footer total. Remove non-transaction footer rows from a working copy or correct invalid records, then reload it. Alternatively leave expected cash blank and import valid movements without reconciliation. Accepting exclusions does not override this financial safeguard.
+In a configured universal import, you can reconcile **after explicitly accepting excluded rows**, including an invalid movement or a footer total. Review their original row numbers and reasons. The single final confirmation lists up to 30 exclusions (with a count of any remaining ones), the expected cash, the calculated close preview and any closes being replaced. Only valid movements are imported: **matching the balance does not recover excluded movements or guarantee a complete history**. Leave expected cash blank to import without reconciliation. Other dedicated importers retain their exclusion safeguards.
 
 Text uses the number format chosen in step 2. Zero and negative balances are supported, with up to two decimal places. Blank cells, currency-labelled non-EUR text, invalid references, and formulas without a saved result are rejected visibly. Formulas are never calculated; even a cached result can be outdated, so verify it against the original. Numeric cells do not establish their currency: EUR remains your explicit confirmation. Changing the sheet, interpretation or destination account origin clears a cell-derived target. Manual entry remains available for CSV and all other import flows. Neither the cell reference nor its balance is saved in reusable formats.
 
@@ -111,7 +111,7 @@ The same cash section is available for every provider and backup import.
 1. **Check the scope.** Enter the current cash of the entire selected account origin, including transactions already saved through today. Without separate origins, this is the whole portfolio. The provider/account nickname identifies imports; it does not create a separate cash ledger.
 2. **Enter or review the target.** A supported document-level EUR balance prefills the field, for example an Openbank header balance. Without it, or for another currency, the field stays blank. Check its date and coverage, then correct or clear it. A row's running balance is not used. Blank skips reconciliation; **zero is a valid target**.
 3. **Choose gross or net amounts.** Gross deducts fees and taxes separately; net assumes they are already included. This also affects purchase costs and reported results. Follow the document's convention, not a guess.
-4. **Review and confirm.** Brújula lists active closes on or after the earliest imported date in this origin. Continuing voids those reviewed closes and saves the calculated replacement; cancelling makes no financial changes. Other origins and earlier closes are preserved.
+4. **Review and confirm.** Brújula lists active closes on or after the earliest imported date in this origin. In a configured universal import, the same confirmation includes accepted exclusions and the calculated close preview, without counting existing identities twice. Any position-balance overlap warning is included in that confirmation too. Continuing voids those reviewed closes and saves the calculated replacement; cancelling makes no financial changes. Other origins and earlier closes are preserved.
 
 ### Why the closing amount can differ from your target
 
@@ -121,7 +121,7 @@ The closing date is the **earliest imported day**, including duplicate rows. The
 
 For example, with a EUR 69.10 target and a later EUR 30.90 withdrawal, the earliest-day close is EUR 100.00. Adding that later withdrawal reaches EUR 69.10 without counting first-day activity twice.
 
-This works in an existing portfolio too. It is a calculated reconciliation, not a bank-certified historical balance. Invalid or skipped rows and unknown later cash flows prevent reconciliation rather than silently producing a plausible total. Do not edit the account during review and saving.
+This works in an existing portfolio too. It is a calculated reconciliation, not a bank-certified historical balance. Configured universal imports allow explicitly accepted exclusions with the warning above; other importers still block invalid or skipped rows. Unknown later cash flows, invalid or future imported dates and unsafe closing replacements still prevent reconciliation. The close is recalculated from saved, deduplicated transactions and final cash is checked against the target. Do not edit the account during review and saving.
 
 ## If cash verification fails
 
