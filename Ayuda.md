@@ -30,7 +30,7 @@ Los avisos flotantes usan un fondo ligeramente translúcido cuando es compatible
 
 Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
 
-Los recordatorios flotantes opcionales ofrecen una acción discreta **No volver a mostrar**: la invitación a Google Drive, los recordatorios de reconexión/desbloqueo y los de comprobación de actualizaciones no disponible. Ocultar un recordatorio de Drive no oculta conflictos ni errores de sincronización; el indicador de cuenta y las preferencias siguen mostrando su estado. **Ahora no** descarta la invitación hasta que recargues.
+Los recordatorios flotantes opcionales ofrecen una acción discreta **No volver a mostrar** en un pie separado, debajo de los botones principales: la invitación a Google Drive, los recordatorios de reconexión/desbloqueo y los de comprobación de actualizaciones no disponible. Ocultar un recordatorio de Drive no oculta conflictos ni errores de sincronización; el indicador de cuenta y las preferencias siguen mostrando su estado. **Ahora no** descarta la invitación hasta que recargues.
 
 Los avisos de nuevas versiones ofrecen **No recordar esta versión**, de modo que una versión posterior pueda anunciarse. Los resultados temporales de operaciones, las explicaciones de acciones bloqueadas, los conflictos/errores de sincronización y el progreso de actualización/reinicio no permiten ocultarse permanentemente.
 

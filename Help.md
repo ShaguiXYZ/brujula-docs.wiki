@@ -30,7 +30,7 @@ Floating notices use a subtle translucent background where supported; they remai
 
 Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
 
-Optional floating reminders offer a discreet **Don't show again** action: the Google Drive invitation, reconnect/unlock reminders and unavailable update-check reminders. Hiding a Drive reminder does not hide synchronization conflicts or errors; the account badge and settings still show its state. **Not now** dismisses the invitation until you reload.
+Optional floating reminders offer a discreet **Don't show again** action in a separate footer below the main buttons: the Google Drive invitation, reconnect/unlock reminders and unavailable update-check reminders. Hiding a Drive reminder does not hide synchronization conflicts or errors; the account badge and settings still show its state. **Not now** dismisses the invitation until you reload.
 
 Available-update notices offer **Don't remind for this version**, so a later release can still be announced. Temporary operation results, explanations of blocked actions, synchronization conflicts/errors and update/restart progress do not offer permanent hiding.
 
