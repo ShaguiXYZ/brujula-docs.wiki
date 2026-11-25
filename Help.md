@@ -30,7 +30,24 @@ Floating notices use a subtle translucent background where supported; they remai
 
 Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
 
-Some nonessential informational messages offer **Don't show again**. This currently applies to the message shown after dismissing the installation prompt. The choice applies only to that message, your user and this browser; it is not synchronized or included in backups. To show hidden messages again, choose **Settings → General → Restore messages**. Messages explaining why an action cannot proceed remain visible.
+Optional floating reminders offer a discreet **Don't show again** action: the Google Drive invitation, reconnect/unlock reminders and unavailable update-check reminders. Hiding a Drive reminder does not hide synchronization conflicts or errors; the account badge and settings still show its state. **Not now** dismisses the invitation until you reload.
+
+Available-update notices offer **Don't remind for this version**, so a later release can still be announced. Temporary operation results, explanations of blocked actions, synchronization conflicts/errors and update/restart progress do not offer permanent hiding.
+
+Choices apply to your user in this browser; they are not synchronized or included in backups. To recover hidden reminders, choose **Settings → General → Restore messages** and reload to reset any session-only postponements. You can still connect Drive or check its state from Settings.
+
+## Inspect performance locally
+
+A hidden, optional analyzer helps investigate slow screens without adding artificial delays.
+
+1. Click or tap the **Brújula logo in the sidebar five times quickly**, or press **Alt+Shift+P**.
+2. Leave it enabled and reload to capture startup operations. Use the app normally to collect screen-render and request timings.
+3. Minimize it to keep a compact last-render indicator, or choose **Reset samples** to start a fresh measurement window.
+4. Close it, press the shortcut again, or repeat the logo gesture to stop capture and clear the samples. Escape also closes it while focus is inside the panel.
+
+The translucent panel keeps at most 120 samples in memory and shows the 12 slowest. Only technical categories and timings are retained: no URLs, portfolio identifiers, financial values or request bodies. Measurements are not uploaded or backed up. Only the enabled/disabled preference survives reloads in the same tab; samples start afresh. With the panel closed, no analyzer observers, sampling timers or captures run.
+
+**Interpret the figures carefully:** document loading excludes asynchronous portfolio data; request spans finish at the Response, before JSON parsing; screen-render spans exclude later layout and paint. Hosted Firebase requests appear as generic network resources, not named portfolio operations. Browser support, caching, hidden-tab throttling and the small cost of measurement affect the results. Tasks over 50 ms indicate main-thread work, not necessarily a specific widget; this is a diagnostic aid, not a complete page-load score.
 
 ## What survives a refresh?
 

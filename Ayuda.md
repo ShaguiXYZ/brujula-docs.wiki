@@ -30,7 +30,24 @@ Los avisos flotantes usan un fondo ligeramente translúcido cuando es compatible
 
 Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
 
-Algunos mensajes informativos prescindibles ofrecen **No volver a mostrar**. Actualmente se aplica al mensaje que aparece al cancelar la instalación. La elección afecta solo a ese mensaje, a tu usuario y a este navegador; no se sincroniza ni se incluye en las copias. Para recuperar los mensajes ocultos, elige **Preferencias → General → Restablecer mensajes**. Las explicaciones de por qué no se puede completar una acción siguen mostrándose.
+Los recordatorios flotantes opcionales ofrecen una acción discreta **No volver a mostrar**: la invitación a Google Drive, los recordatorios de reconexión/desbloqueo y los de comprobación de actualizaciones no disponible. Ocultar un recordatorio de Drive no oculta conflictos ni errores de sincronización; el indicador de cuenta y las preferencias siguen mostrando su estado. **Ahora no** descarta la invitación hasta que recargues.
+
+Los avisos de nuevas versiones ofrecen **No recordar esta versión**, de modo que una versión posterior pueda anunciarse. Los resultados temporales de operaciones, las explicaciones de acciones bloqueadas, los conflictos/errores de sincronización y el progreso de actualización/reinicio no permiten ocultarse permanentemente.
+
+Las decisiones afectan a tu usuario en este navegador; no se sincronizan ni se incluyen en las copias. Para recuperar los recordatorios, elige **Preferencias → General → Restablecer mensajes** y recarga para reiniciar también los aplazamientos de sesión. Puedes seguir conectando Drive o comprobando su estado desde Preferencias.
+
+## Analizar el rendimiento localmente
+
+Un analizador oculto y opcional permite investigar pantallas lentas sin añadir retardos artificiales.
+
+1. Pulsa **cinco veces seguidas y rápidamente el logotipo Brújula del menú lateral**, o utiliza **Alt+Mayús+P**.
+2. Déjalo activo y recarga para medir las operaciones del arranque. Utiliza la aplicación para recoger tiempos de renderizado y peticiones.
+3. Minimízalo para conservar un indicador compacto del último renderizado, o elige **Reiniciar muestras** para empezar una nueva ventana de medición.
+4. Ciérralo, repite el atajo o los cinco toques para detener la captura y borrar las muestras. Escape también lo cierra si el foco está dentro del panel.
+
+El panel translúcido conserva hasta 120 muestras en memoria y muestra las 12 más lentas. Solo retiene categorías técnicas y tiempos: no guarda URL, identificadores de cartera, cifras financieras ni cuerpos de peticiones. No envía ni incluye las medidas en copias. Únicamente la preferencia de activación sobrevive a las recargas en la misma pestaña; las muestras empiezan de nuevo. Cerrado el panel, no funcionan observadores, temporizadores de muestreo ni capturas del analizador.
+
+**Interpreta las cifras con cautela:** la carga del documento no incluye los datos asíncronos de la cartera; las peticiones se miden hasta Response, antes de leer el JSON; el renderizado no incluye la disposición ni el pintado posteriores. Las peticiones alojadas de Firebase aparecen como recursos de red genéricos, no como operaciones de cartera identificadas. La compatibilidad del navegador, la caché, la ralentización de pestañas ocultas y el pequeño coste de medir afectan al resultado. Las tareas de más de 50 ms indican trabajo del hilo principal, no necesariamente de un widget concreto; es una ayuda diagnóstica, no una puntuación completa de carga.
 
 ## ¿Qué se conserva al recargar?
 
