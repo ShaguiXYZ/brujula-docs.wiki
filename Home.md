@@ -6,6 +6,8 @@
 
 Bring your records together, understand what each figure means, and keep control of your information.
 
+The new public presentation at [brujulaxyz.web.app](https://brujulaxyz.web.app/) explains Brújula without opening your financial records. Choose **Open Brújula** to enter the app. This navigation is prepared for the next production deployment; the current version may still open the app directly.
+
 > **Start with confidence.** Brújula helps you review recorded information. It does not replace your bank statements, provide investment advice or execute payments.
 
 ## Your first three steps

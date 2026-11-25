@@ -6,8 +6,8 @@
 
 Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari. Brújula mantiene la base activa en ese navegador y dispositivo; la dirección sirve los archivos de la aplicación, no tus datos financieros.
 
-1. Abre la dirección con HTTPS.
-2. Elige **Instalar Brújula** cuando lo ofrezca el navegador.
+1. Abre la dirección con HTTPS. Con la nueva portada pública, pulsa **Abrir Brújula** para entrar en `/app/`; hasta que ese despliegue llegue a producción, la dirección abre directamente la app. La portada está disponible en inglés y español y no carga datos financieros.
+2. Desde dentro de la aplicación, elige **Instalar Brújula** cuando lo ofrezca el navegador.
 3. En Android, abre el menú del navegador y selecciona **Instalar aplicación**.
 4. En iPhone o iPad, abre **Compartir** en Safari y elige **Añadir a pantalla de inicio**.
 5. En Windows o macOS, instálala desde la barra de direcciones o el menú del navegador.
@@ -15,6 +15,8 @@ Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari.
 Tras la primera carga completa, la aplicación instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina la base local de ese dispositivo.
 
 Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
+
+La nueva entrada `/app/` mantiene el mismo sitio web: utiliza el mismo navegador y dispositivo para conservar el acceso a sus registros locales. Las aplicaciones web ya instaladas mantienen su identidad y abren la aplicación, no la presentación. Solo la portada pública está pensada para buscadores; excluir una página de sus resultados no sustituye los permisos ni la seguridad del dispositivo. La aparición en resultados puede tardar y no está garantizada.
 
 ## 2. Sincroniza cada dispositivo de forma privada
 
