@@ -45,3 +45,29 @@ In data lists, a subtle highlight follows the mouse or keyboard focus. It does n
 On charts with point details, hover a bar or point—or move keyboard focus to it—to inspect its date or period and value. Legends and nearby notes explain what each series represents; missing data is not filled in.
 
 When Gemini Nano is available, authorize AI in **Preferences → Assistant** to show the optional AI actions. Choose **Ask about this summary** beneath the portfolio figures or **Ask about this activity** under account activity. Brújula prepares an editable question using only the visible figures and their stated limitations. Review it, then select **Send**; no answer is generated until you send. This local explanation does not use your profile, conversation history or external sources.
+
+## 6. Use the phone view
+
+The next version introduces a simpler view automatically on phone-sized screens. Tablets and desktop retain the complete application. This is the same application and database, not another account or a separate copy of your records.
+
+| At the bottom | What you can do |
+| --- | --- |
+| **Home** | Check calculated cash, this month's recorded inflows/outflows and the five latest transactions. |
+| **Transactions** | Search, choose a period and open a record's details to edit or delete it. Records load progressively. |
+| **Add** | Enter an expense/withdrawal or income/deposit using amount, description and date. Choose the account origin when there are several. |
+| **More** | Open the cost-based portfolio summary, messages, theme, backups or the full application. |
+
+![Phone Home with fictional cash figures and fixed Home, Transactions, Add and More navigation](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/phone-home-en.png)
+
+*Phone view in English, with fictional demonstration data. Calculated cash is not a live bank balance.*
+
+Use **More → Open full view** for statement imports, investment entry, classification, reconciliation and advanced analysis. On a phone, **Phone view** in the complete view's header returns to the simpler layout. This choice is remembered in the current browser, not synchronized to other devices.
+
+Important details:
+
+- Inflows and outflows include transfers and investment operations: they are not automatically salary, household spending or savings.
+- Without a confirmed closing balance, cash starts from an estimated zero. Unknown flows and incomplete summaries remain clearly identified.
+- Enter a positive EUR amount. Include charges in the quick-entry total; this form does not add a separate fee. An expense is stored as a withdrawal, not automatically classified as consumption.
+- Existing advanced filters still apply in Transactions. A notice identifies them; **Reset search and filters** clears them and restores the default date range.
+- Read-only and linked portfolios do not offer quick creation or direct record mutations in this simplified view.
+- The layout does not itself connect devices. Use the existing encrypted Drive-copy workflow or a verified JSON backup, and retain an independent copy.

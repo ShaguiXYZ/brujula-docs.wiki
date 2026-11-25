@@ -20,6 +20,7 @@ The new public presentation at [brujulaxyz.web.app](https://brujulaxyz.web.app/)
 
 | I want to… | Read |
 | --- | --- |
+| Keep everyday records on a phone | [Phone view](Getting-started#6-use-the-phone-view) |
 | Create, combine or share portfolios | [Portfolios](Portfolios) |
 | Review household assets, debts and net worth | [Net worth](Wealth) |
 | Organize transactions and future imports | [Labels](Labels) |

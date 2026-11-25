@@ -20,6 +20,7 @@ La nueva portada pública de [brujulaxyz.web.app](https://brujulaxyz.web.app/) p
 
 | Quiero… | Consultar |
 | --- | --- |
+| Llevar mis registros diarios desde un teléfono | [Vista de teléfono](Primeros-pasos#6-utiliza-la-vista-de-teléfono) |
 | Crear, combinar o compartir carteras | [Carteras](Carteras) |
 | Consultar activos, deudas y patrimonio neto | [Patrimonio](Patrimonio) |
 | Organizar movimientos y futuras importaciones | [Etiquetas](Etiquetas) |

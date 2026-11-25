@@ -45,3 +45,29 @@ En las listas de datos, un resaltado discreto sigue al ratón o al foco del tecl
 En los gráficos que ofrecen detalles, pasa el ratón por una barra o punto —o desplaza el foco del teclado hasta él— para consultar su fecha o periodo y valor. Las leyendas y notas cercanas explican cada serie; los datos ausentes no se completan.
 
 Si Gemini Nano está disponible, autoriza la IA en **Preferencias → Asistente** para mostrar las acciones opcionales de IA. Elige **Preguntar sobre el resumen** debajo de las cifras de cartera o **Preguntar sobre esta actividad** en la actividad de la cuenta. Brújula prepara una pregunta editable usando solo las cifras visibles y sus limitaciones indicadas. Revísala y pulsa **Enviar**; no se genera una respuesta hasta que la envíes. Esta explicación local no utiliza tu perfil, el historial de conversación ni fuentes externas.
+
+## 6. Utiliza la vista de teléfono
+
+La próxima versión incorpora automáticamente una vista más sencilla en pantallas de teléfono. Tablet y ordenador conservan la aplicación completa. Es la misma aplicación y base de datos, no otra cuenta ni una copia separada de tus registros.
+
+| En la barra inferior | Qué puedes hacer |
+| --- | --- |
+| **Inicio** | Consultar el efectivo calculado, las entradas/salidas registradas del mes y los cinco últimos movimientos. |
+| **Movimientos** | Buscar, elegir un periodo y abrir los detalles de un registro para editarlo o eliminarlo. La lista se carga progresivamente. |
+| **Añadir** | Registrar un gasto/retirada o ingreso/entrada con importe, concepto y fecha. Elegir el origen de la cuenta cuando haya varios. |
+| **Más** | Abrir la cartera resumida a coste, los mensajes, el tema, las copias o la aplicación completa. |
+
+![Inicio para teléfono con cifras ficticias de efectivo y navegación fija Inicio, Movimientos, Añadir y Más](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/phone-home-en.png)
+
+*Vista de teléfono en inglés, con datos ficticios de demostración. El efectivo calculado no es una consulta al saldo bancario.*
+
+Entra en **Más → Abrir vista completa** para importar extractos, registrar inversiones, clasificar, conciliar y utilizar análisis avanzados. En un teléfono, el botón **Vista móvil** de la cabecera completa recupera el diseño sencillo. La elección se recuerda en el navegador actual, sin sincronizarla con otros dispositivos.
+
+Detalles importantes:
+
+- Las entradas y salidas incluyen transferencias y operaciones de inversión: no equivalen automáticamente a salario, consumo o ahorro.
+- Sin un cierre confirmado, el efectivo parte de cero estimados. Los flujos desconocidos y los resúmenes incompletos se identifican expresamente.
+- Introduce un importe positivo en EUR. Incluye los cargos en el total rápido; este formulario no añade una comisión aparte. El gasto se registra como retirada, sin clasificarlo automáticamente como consumo.
+- Movimientos conserva los filtros avanzados existentes y muestra un aviso cuando se aplican. **Restablecer búsqueda y filtros** los elimina y recupera el periodo predeterminado.
+- Las carteras de solo lectura y las enlazadas no ofrecen creación rápida ni modificación directa de registros en esta vista sencilla.
+- El diseño no conecta dispositivos por sí solo. Utiliza el flujo existente de copias cifradas en Drive o una copia JSON verificada, y conserva otra copia independiente.
