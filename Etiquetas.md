@@ -47,18 +47,43 @@ La coincidencia exacta ignora mayúsculas, acentos y espacios repetidos. Los otr
 
 La sintaxis válida **no** certifica coincidencias correctas ni buen rendimiento. Mantén patrones sencillos y revisa **Vista previa** antes de guardar. El editor se carga cuando se necesita; si falla, un aviso explícito recupera el campo de texto. Para usarlo sin conexión en la aplicación web instalada, el editor debe haberse almacenado previamente en caché.
 
+### Construye una regla sin escribir regex
+
+Usa el constructor visual para combinar términos literales:
+
+- **Cualquiera**: debe aparecer al menos uno de estos términos.
+- **Todos**: deben aparecer todos.
+- **Ninguno**: no debe aparecer ninguno.
+
+Los grupos se combinan. Por ejemplo, cualquiera de `supermercado` o `alimentación`, todos los términos `tarjeta`, y ninguno de `devolución` selecciona esos pagos con tarjeta y excluye las devoluciones. Los signos se interpretan literalmente, se ignoran mayúsculas y se distinguen acentos. La expresión generada debe caber en 200 caracteres.
+
+Las condiciones opcionales acotan por tipo de movimiento, cuenta de origen, fechas o importes con límites inclusivos. Deben cumplirse todas las condiciones configuradas. Cada cuenta pertenece a un proveedor y libro concretos, no solo a un nombre. El importe es el **efecto absoluto registrado en efectivo bruto, en euros**, incluidas comisiones e impuestos, no el precio unitario; los movimientos de dirección de efectivo desconocida no cumplen una condición de importe. Las fechas usan el día del movimiento, no el de importación.
+
+### Prueba antes de aplicar
+
+Añade ejemplos positivos que deban coincidir y negativos que no deban hacerlo: hasta diez casos, con nombres de hasta 60 caracteres y textos de ejemplo de hasta 200. Ejecuta las pruebas expresamente y compara el resultado real con lo esperado. El resaltado identifica la parte realmente coincidente; una expresión formada solo por anticipaciones puede coincidir sin consumir caracteres. Es un espacio de pruebas del borrador, no una batería guardada por regla.
+
+Los ejemplos comprueban **solo la expresión del nombre**. Ignoran deliberadamente la pausa y las condiciones del movimiento; usa **Vista previa** para comprobar la regla completa con los datos cargados.
+
+Brújula busca coincidencias en un trabajador de segundo plano desechable. Por defecto, cancela cada petición tras 2,5 segundos para evitar que una expresión patológica bloquee la interfaz. Un tiempo agotado o un trabajador no disponible produce un error explícito y ninguna evaluación parcial; simplifica la expresión o acota los datos y reintenta. La protección también cubre la aplicación automática y la planificación sobre el historial, no solo el editor.
+
+Antes de depender de las reglas sin conexión en la aplicación web instalada, ejecuta una evaluación con conexión para que su trabajador de coincidencias pueda guardarse en caché. Si no está almacenado, no puede funcionar sin conexión: vuelve a conectarte y reintenta. Cargar solo el editor no garantiza que el trabajador esté en caché.
+
 ### Crea, explica o corrige una regla con IA
 
 Prepara Gemini Nano en un navegador compatible y autoriza la IA en **Preferencias → Asistente**. El editor también funciona sin IA.
 
 1. Selecciona un modo por nombre de movimiento distinto de exacto y abre **Crear o revisar la regla con IA**.
 2. Describe qué debe coincidir, pide una corrección o solicita una explicación de la regla actual. Puedes incluir ejemplos en la instrucción.
-3. Pulsa **Proponer regla**. Revisa el **modo**, el **texto** y la explicación propuestos; el modelo puede recomendar un modo literal más sencillo en lugar de una expresión regular.
-4. Pulsa **Usar en el borrador** solo si procede. Sustituye el texto y el modo del borrador, no sus etiquetas. Después revisa **Vista previa** y guarda por separado.
+3. Pulsa **Proponer regla**. Compara el original con el **modo**, el **texto** y la explicación propuestos; el modelo puede recomendar un modo literal más sencillo en lugar de una expresión regular.
+4. Revisa los ejemplos positivos y negativos del modelo. Pulsa **Ejecutar pruebas** para que Brújula calcule las coincidencias reales. Lo que espera el modelo es una sugerencia, no una prueba de que la regla funcione; un fallo puede revelar un patrón incorrecto o una expectativa equivocada.
+5. Pulsa **Usar en el borrador** solo si procede. Sustituye el texto y el modo del borrador, no sus etiquetas. Después revisa **Vista previa** y guarda por separado.
 
 Solo la instrucción (hasta 600 caracteres), el texto actual y su modo llegan al modelo local. Esta acción no recibe movimientos, catálogo ni fuentes externas. Se comprueban la estructura, el modo admitido, la longitud y la sintaxis de la respuesta; no se verifican su significado, exactitud ni rendimiento. No se guarda nada, no se buscan coincidencias en movimientos ni se aplica nada automáticamente. Cancelar, editar la petición o la regla, o revocar el permiso invalida una propuesta pendiente. La generación puede tardar varios minutos.
 
 La vista previa indica coincidencias, posibles cambios, etiquetas que superarían el máximo y posibles conflictos entre clases. Las excepciones manuales pueden resolver esos conflictos. Muestra hasta cinco nombres, no modifica movimientos y utiliza los datos cargados, que pueden cambiar. Las reglas por nombre solo cambian el historial con **Aplicar a existentes**; los vínculos a activos solo afectan a nuevos movimientos. Para un vínculo puedes elegir una identidad cargada en la cartera activa o introducirla manualmente. Un vínculo sin ISIN solo coincide con movimientos sin ISIN del mismo nombre; si existe ISIN, se compara por ISIN.
+
+Cada ejemplo indica las etiquetas actuales, las incorporaciones, las omisiones, las reglas guardadas que se solapan y el posible conflicto de clases. Si el borrador está pausado, la vista previa explica qué pasaría al reanudarlo; no lo reanuda ni lo aplica.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
 
@@ -68,13 +93,29 @@ Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Prefer
 
 En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre de movimiento. Brújula busca los movimientos de la cartera activa que la cumplen, indica cuántos coinciden y a cuántos les falta alguna de sus etiquetas, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las etiquetas se guardan en las carteras de origen. Si la operación se interrumpe, vuelve a aplicar la regla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
 
+Pulsa **Pausar** para detener una regla por nombre sin borrar su expresión, condiciones o etiquetas. Las asignaciones existentes no cambian. Pulsa **Reanudar** para volver a usarla en las coincidencias automáticas futuras; no reetiqueta el historial.
+
+### Deshaz la última aplicación manual
+
+> **Próxima versión:** el deshacer persistente todavía no está desplegado.
+
+Pulsa **Deshacer última aplicación** y revisa la única confirmación. Brújula conserva la última aplicación manual para tu cuenta y cartera activa, incluso al recargar. Iniciar otra aplicación sustituye ese punto de deshacer, también si el nuevo intento se interrumpe.
+
+Se restauran las etiquetas previas exactas solo si la asignación no ha cambiado después. Se omiten las ediciones posteriores, incluso quitar y volver a añadir las mismas etiquetas o renombrar/eliminar una etiqueta, los movimientos desaparecidos y las fuentes no disponibles. Nunca se descartan etiquetas existentes para forzar la restauración. En carteras linkadas se cuentan las asignaciones de origen: un movimiento visible puede representar varias.
+
+Revisa los recuentos restaurados, omitidos y pendientes. Si queda trabajo, vuelve a pulsar deshacer para procesar el siguiente lote; los fallos no revierten los lotes confirmados. Cada lote admite hasta 10.000 asignaciones en local o 100 en la versión con cuentas alojada por cuenta propia. Una vez iniciado el deshacer, un reintento antiguo no puede volver a aplicar esa ejecución.
+
+El historial de deshacer es información operativa privada, no una copia portable. Las importaciones de carteras/configuración no lo trasladan; restaurar una copia de Drive del navegador elimina el punto de deshacer local.
+
 ## Traslada etiquetas y reglas entre instalaciones
 
 En **Preferencias → Etiquetas → Catálogo**, pulsa **Exportar configuración** para descargar un JSON versionado o **Importar configuración** para seleccionar uno. Solo se aceptan archivos de configuración de etiquetas de Brújula de hasta 20 MB; antes de guardar se pide confirmación.
 
 El archivo contiene tu catálogo privado, las reglas automáticas por nombre y los vínculos a activos. Estos vínculos pueden incluir nombres de activos e ISIN; guarda el archivo de forma segura. **No** contiene clases económicas, asignaciones a movimientos, movimientos ni otros datos financieros. Para trasladar clases, asignaciones y datos de una cartera, usa la copia de seguridad compatible de la cartera.
 
-La importación combina la configuración con la cuenta activa: añade etiquetas, reglas y vínculos nuevos; si ya existe una etiqueta, un nombre de regla normalizado o una clave de activo, conserva la entrada existente. No reetiqueta el historial.
+La importación combina la configuración con la cuenta activa: añade etiquetas, reglas y vínculos nuevos y conserva las identidades existentes. Las reglas con identificador estable usan ese identificador, por lo que dos reglas distintas pueden compartir expresión; las antiguas conservan su identidad por nombre normalizado. Los vínculos usan la clave del activo. No reetiqueta el historial.
+
+Actualiza todas las instalaciones participantes antes de trasladar reglas con pausa, constructor o condiciones del movimiento. Las exportaciones y copias compatibles conservan estos ajustes; los clientes antiguos pueden rechazar los campos adicionales.
 
 ## Etiqueta movimientos existentes
 

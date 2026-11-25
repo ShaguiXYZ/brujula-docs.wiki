@@ -47,18 +47,43 @@ Exact matching ignores case, accents and repeated spaces. Other modes ignore cas
 
 Valid syntax does **not** certify correct matches or good performance. Keep patterns simple and use **Preview** before saving. The editor loads on demand; if it cannot load, an explicit warning restores the text field. Offline use of the installed web app requires the editor to have been cached previously.
 
+### Build a rule without writing regex
+
+Use the visual constructor to combine literal terms:
+
+- **Any**: at least one of these terms must appear.
+- **All**: every term must appear.
+- **None**: none of these terms may appear.
+
+The groups work together. For example, any of `supermarket` or `grocery`, all of `card`, and none of `refund` selects card purchases at those merchants while excluding refunds. Punctuation is literal, case is ignored and accents remain significant. The generated expression must still fit 200 characters.
+
+Optional conditions refine the name match by movement type, source account, inclusive dates or inclusive amount bounds. All configured conditions must pass. Accounts belong to a specific provider and ledger, not just an account nickname. Amount means the **absolute recorded gross cash effect in euros**, including fees and taxes, not unit price; movements with an unknown cash direction do not pass an amount condition. Dates use the transaction day, not the import date.
+
+### Test before applying
+
+Add positive examples that should match and negative examples that should not: up to ten cases, with names of up to 60 characters and example texts of up to 200 characters. Run the tests explicitly and compare the actual results with your expectations. Highlighting identifies the actual matched substring; a lookahead-only expression may match without consuming any characters. This is a draft testing workspace, not a saved per-rule test suite.
+
+These examples check the **name expression only**. They deliberately ignore pause and transaction conditions; use transaction **Preview** to check the complete rule with real loaded data.
+
+Brújula runs matching in a disposable background worker. Requests are cancelled after 2.5 seconds by default, rather than allowing a pathological expression to freeze the interface. A timeout or unavailable worker produces an explicit error and no partial evaluation; simplify the expression or narrow the data and retry. This protection also covers automatic application and history planning, not just the editor.
+
+Before relying on rules offline in the installed web app, run an evaluation while online so its matching worker can be cached. An uncached worker cannot run offline; reconnect and retry. Loading the editor alone does not ensure the matching worker is cached.
+
 ### Create, explain or correct a rule with AI
 
 Prepare Gemini Nano in a compatible browser and authorize AI in **Preferences → Assistant**. The editor remains usable without AI.
 
 1. Select a non-exact movement-name mode and expand **Create or review the rule with AI**.
 2. Describe what should match, ask for a correction, or request an explanation of the current rule. You can include examples in the instruction.
-3. Choose **Suggest rule**. Review the proposed **mode**, **text** and explanation; the model may recommend a simpler literal mode instead of a regular expression.
-4. Choose **Use in draft** only if appropriate. This replaces the draft's text and match mode, not its labels. Then review **Preview** and save separately.
+3. Choose **Suggest rule**. Compare the original with the proposed **mode**, **text** and explanation; the model may recommend a simpler literal mode instead of a regular expression.
+4. Review the model's positive and negative examples. Choose **Run tests** to let Brújula calculate the real matches. The model's expected results are suggestions, not evidence that the rule works; a failed example can reveal a wrong pattern or a wrong expectation.
+5. Choose **Use in draft** only if appropriate. This replaces the draft's text and match mode, not its labels. Then review **Preview** and save separately.
 
 Only your instruction (up to 600 characters) and the current text and mode reach the local model. No transactions, catalog or external sources are supplied to this action. Output is checked for its structure, supported mode, length and syntax; its meaning, accuracy and performance are not verified. Nothing is saved, matched against transactions or applied automatically. Cancel, edit the request or rule, or revoke permission to invalidate a pending proposal. Generation may take several minutes.
 
 The preview shows matches, potential changes, labels exceeding the five-label limit and possible class conflicts. Manual exceptions may resolve those conflicts. It displays up to five names, does not change transactions and uses loaded data, which may change. Name rules only change history through **Apply to existing**; asset links apply only to new transactions. For a link, choose an identity loaded in the active portfolio or enter one manually. A link without an ISIN matches only transactions without an ISIN and with the same name; when an ISIN exists, it is matched by ISIN.
+
+Each preview example identifies its current labels, additions, omissions, overlapping saved rules and possible class conflict. Previewing a paused draft explains what would happen if it were resumed; it does not resume or apply it.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
 
@@ -68,13 +93,29 @@ With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences
 
 In the rule list, select **Apply to existing** next to a movement-name rule. Brújula finds matching transactions in the active portfolio, shows how many match and how many are missing any of the rule's labels, and asks for confirmation. It only adds missing labels: existing labels are kept. If a transaction already has five labels, the extra labels are skipped and reported. In a linked portfolio, labels are saved in the source portfolios. If the operation is interrupted, apply the rule again: transactions already labelled are not changed twice. Asset links are not included in this action.
 
+Choose **Pause** to stop a name rule without deleting its expression, conditions or labels. Existing assignments remain unchanged. Choose **Resume** to use it again for future automatic matching; this does not relabel history.
+
+### Undo the last manual application
+
+> **Next version:** persistent undo is not deployed yet.
+
+Choose **Undo last application** and review the single confirmation. Brújula remembers the last manual application for your account and active portfolio, even after reloading. Starting another application replaces that undo point, including if the new attempt stops early.
+
+Undo restores the exact previous labels only where no later assignment change occurred. It skips subsequent edits, including removing and re-adding the same labels or renaming/deleting a label, missing transactions and unavailable sources. Existing labels are never discarded to force an undo. In linked portfolios, the count refers to source assignments: one displayed transaction can represent several.
+
+Review the restored, skipped and remaining counts. If work remains, choose undo again to process the next batch; failures leave confirmed batches saved. Each batch handles up to 10,000 assignments locally or 100 in the self-hosted account version. Once undo begins, a stale application retry cannot reapply that run.
+
+Undo history is private operational data, not a portable backup. Portfolio/settings imports do not transfer it; restoring a browser Drive copy clears the local undo point.
+
 ## Move labels and rules between installations
 
 In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 20 MB and ask for confirmation before saving.
 
 The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain economic classes, transaction label assignments, transactions or other financial records. To transfer classes, assignments and portfolio data, use a compatible portfolio backup instead.
 
-Import merges into the current user's existing settings: new labels, rules and asset links are added, while an existing label, normalized rule name or asset key is kept when there is a duplicate. The operation does not relabel transaction history.
+Import merges into the current user's existing settings: new labels, rules and asset links are added, while existing identities are kept. Rules with a stable ID use that ID, so two distinct rules can share an expression; older rules retain their normalized-name identity. Asset links use their asset key. The operation does not relabel transaction history.
+
+Keep all participating installations updated before transferring rules with pause, constructor or transaction conditions. These settings are preserved by compatible exports and backups; older clients may reject the additional fields.
 
 ## Assign labels to existing transactions
 
