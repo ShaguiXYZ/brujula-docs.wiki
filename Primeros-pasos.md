@@ -4,6 +4,8 @@
 
 ## 1. Abre la misma aplicación en todos tus dispositivos
 
+Brújula es una beta pública. Contrasta las cifras importantes con los extractos originales y conserva copias independientes; no es asesoramiento de inversión ni debe ser el único lugar donde guardes tus registros financieros.
+
 Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari. Brújula mantiene la base activa en ese navegador y dispositivo; la dirección sirve los archivos de la aplicación, no tus datos financieros.
 
 1. Abre la dirección con HTTPS. Con la nueva portada pública, pulsa **Abrir Brújula** para entrar en `/app/`; hasta que ese despliegue llegue a producción, la dirección abre directamente la app. La portada está disponible en inglés y español y no carga datos financieros.

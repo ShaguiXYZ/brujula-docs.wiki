@@ -4,6 +4,8 @@
 
 ## 1. Open the same application on every device
 
+Brújula is a public beta. Verify important figures against the original statements and keep independent backups; it is not investment advice or the only place to keep financial records.
+
 Open [brujulaxyz.web.app](https://brujulaxyz.web.app/) in Chrome, Edge or Safari. Brújula keeps the active database in that browser and device; the address serves the application files, not your financial records.
 
 1. Open the address over HTTPS. With the new public presentation, choose **Open Brújula** to enter `/app/`; until that deployment reaches production, the address opens the app directly. The public presentation is available in English and Spanish and does not load financial records.
