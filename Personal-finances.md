@@ -4,11 +4,11 @@
 
 ## Read account activity and cash outlook
 
-The dashboard's **Personal finances** tab starts with an outlook for planned receipts and payments, followed by recorded cash inflows, outflows and net cash flow for the selected period. For assets, debts and the broader balance, see [Net worth](Wealth).
+The dashboard's **Personal finances** tab starts with recorded cash inflows, outflows and net cash flow for the selected period. Below it, expandable sections are ordered by practical priority: **Spending limits by label**, **Cash outlook · Upcoming commitments**, **View transactions by label**, then optional **Personal analysis** and **Exceptions**. Expand a heading to open its section. For assets, debts and the broader balance, see [Net worth](Wealth).
 
 Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
 
-Add a planned payment or receipt in **Upcoming commitments** to see estimated cash after those items over 30 and 90 days. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
+Expand **Cash outlook · Upcoming commitments** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
 Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
 

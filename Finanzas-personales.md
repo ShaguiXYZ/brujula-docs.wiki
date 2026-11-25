@@ -4,11 +4,11 @@
 
 ## Consulta la actividad de la cuenta y la previsión de efectivo
 
-La pestaña **Finanzas personales** del resumen muestra primero la previsión de cobros y pagos que registres, seguida de las entradas, salidas y el flujo neto de efectivo del periodo. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
+La pestaña **Finanzas personales** del resumen empieza con las entradas, salidas y el flujo neto de efectivo del periodo. Debajo, las secciones plegables se ordenan por prioridad práctica: **Límites de gasto por etiqueta**, **Previsión de efectivo · Compromisos previstos**, **Ver movimientos por etiqueta** y, después, **Análisis personal** y **Excepciones**. Expande un encabezado para abrir su sección. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
 
 Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
 
-Añade un pago o cobro previsto en **Compromisos previstos** para estimar el efectivo a 30 y 90 días. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
+Despliega **Previsión de efectivo · Compromisos previstos** y añade un pago o cobro previsto para estimar el efectivo a 30 y 90 días. Incluye todos los conceptos previstos de la cartera activa y no depende del periodo de actividad ni de los filtros de etiquetas. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
 El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la previsión; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
