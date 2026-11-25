@@ -28,6 +28,29 @@ Si una carga falla de forma inesperada, revisa **Mensajes → Errores de la apli
 
 > Brújula no solicita credenciales del bróker ni se conecta extraoficialmente a tu banco para completar registros.
 
+## Importación guiada · tu propio CSV o Excel
+
+Cuando ningún proveedor específico reconoce un archivo, Brújula abre **Importación universal**. Los importadores bancarios y las copias de Brújula mantienen su propio flujo. Durante la preparación se muestra lo que se está haciendo y qué viene después, sin inventar porcentajes de avance.
+
+1. **Conecta columnas.** Revisa las sugerencias de fecha, tipo de operación, activo/concepto e importe. Despliega **Detalles de inversión** para unidades, precio, ISIN/símbolo y comisiones. Utiliza **Hoja y fila de cabeceras** si el libro tiene varias hojas o texto introductorio. Las posiciones cuentan filas no vacías. **CSV de ejemplo** descarga una pequeña plantilla ficticia: sustituye sus filas, no importes los ejemplos como historial propio.
+2. **Dales sentido.** Elige los formatos exactos de fechas y números y asigna cada tipo de operación. Los valores desconocidos no se importan como «Otros» sin avisar: elige un significado o exclúyelos expresamente. Los archivos de efectivo pueden usar un importe con signo o columnas separadas de entradas/salidas positivas. Esos modos crean ingresos/reintegros, no compras ni ventas de valores. Confirma que los importes están en EUR y selecciona la columna de moneda, si existe, para rechazar otras divisas sin convertirlas.
+3. **Revisa e importa.** Contrasta la muestra interpretada con el original. Comprueba los recuentos, las coincidencias de identidad, el destino, el origen y un apodo estable de cuenta. Si hay filas excluidas, debes aceptarlo expresamente antes de importar las válidas. La conciliación opcional tiene su propio apartado plegable. Al confirmar se ejecutan las comprobaciones de guardado y después se muestra el informe.
+
+**Atrás** conserva las elecciones dentro del asistente abierto. Cerrar requiere confirmación y descarta las elecciones de esta sesión, no el archivo original ni los formatos guardados. Recargar el navegador no restaura el archivo abierto. Si se interrumpió un guardado, revisa los movimientos antes de reintentar.
+
+### Reutiliza un formato la próxima vez
+
+En el último paso, despliega **Guardar este formato para la próxima vez**, ponle nombre y pulsa **Guardar formato**. Se guardan la estructura y posición de cabeceras, las asociaciones de columnas, los formatos de fechas/números y las reglas de tipos. No se guardan las filas de movimientos, el apodo de cuenta ni un objetivo de efectivo.
+
+- Un archivo posterior con las mismas cabeceras, orden y posición recibe automáticamente la configuración si coincide exactamente un formato guardado y una hoja. Un aviso identifica el formato aplicado; revisa el nuevo archivo antes de importar.
+- Si coinciden varios formatos u hojas, Brújula no adivina. Elige la hoja y un formato guardado en el primer paso. Las cabeceras cambiadas también pueden requerir ajustes manuales.
+- Los formatos pertenecen a tu usuario en este navegador: no se sincronizan entre dispositivos ni se incluyen en las copias de cartera. Puedes guardar hasta 20; el mismo nombre sustituye ese formato. **Eliminar formatos guardados** borra los de este usuario en este navegador, tras confirmación.
+- Los nombres de columnas y las etiquetas de tipos del archivo forman parte de la configuración. No incluyas datos personales en nombres ni reglas de tipo.
+
+**Alcance admitido:** CSV UTF-8 separado por comas, punto y coma o tabuladores, y libros `.xlsx`; hasta 20 MB, 50.000 filas no vacías y 128 columnas por hoja, con límites adicionales de descompresión de Excel. Convierte los `.xls` genéricos a `.xlsx` o CSV UTF-8 antes de cargarlos. Las fechas numéricas de Excel admiten los calendarios 1900/1904. No se ejecutan fórmulas: comprueba sus valores guardados en el libro original.
+
+Solo se importan importes en EUR. Las compras/ventas necesitan unidades e importe, o unidades y precio para calcularlo. El asistente asocia los campos indicados, no impuestos, acciones corporativas ni IDs específicos de cualquier bróker. Sin IDs de origen, los movimientos idénticos pueden ser indistinguibles y omitirse como duplicados: prefiere archivos completos y revisa el informe. No se garantiza interpretar automáticamente cualquier hoja de cálculo.
+
 ## Extractos de ING · XLS binario
 
 Selecciona el `.xls` original de ING; renombrar otro formato no lo convierte. Brújula reconoce una sola hoja de movimientos tras sus filas introductorias, con **F. VALOR, CATEGORÍA, SUBCATEGORÍA, DESCRIPCIÓN, COMENTARIO, IMPORTE (€) y SALDO (€)**. También admite unidades EUR explícitas. El límite es de 20 MB, 50.000 filas físicas y 32 columnas; se rechazan filas inválidas, otras divisas y varias hojas.

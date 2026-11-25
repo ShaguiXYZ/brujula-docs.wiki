@@ -28,6 +28,29 @@ If an import fails unexpectedly, check **Messages → Application errors** and s
 
 > Brújula does not ask for broker credentials or connect unofficially to your bank to complete missing records.
 
+## Guided import · your own CSV or Excel
+
+When no dedicated provider recognizes a file, Brújula opens **Universal import**. Existing bank importers and Brújula backups keep their own workflow. File preparation shows the work in progress and what follows; it does not invent a completion percentage.
+
+1. **Connect columns.** Check the suggested date, operation type, asset/description and amount. Expand **Investment details** for units, unit price, ISIN/ticker and fees. Use **Sheet and header row** when an Excel workbook contains several sheets or introductory text. Header positions count non-empty rows. **Example CSV** downloads a small fictional starting template: replace its rows, do not import the examples as your own history.
+2. **Give them meaning.** Choose the exact date and decimal formats, then assign each operation type. Unknown values are not silently imported as “Other”; choose a meaning or explicitly exclude them. Cash-only files can use a signed amount or separate positive income/outgoing columns. Those modes create income/withdrawals, not security purchases or sales. Confirm that amounts are in EUR; select a currency column when present so non-EUR rows are rejected rather than converted.
+3. **Review & import.** Compare the interpreted sample with the original. Check valid/excluded counts, identity matches, the destination, account origin and a stable source-account nickname. Excluded rows need explicit acknowledgement before valid rows can be imported. Optional cash reconciliation remains under its own expandable heading. The existing storage checks run on confirmation, then the import report explains the result.
+
+**Back** preserves choices within the open assistant. Closing requires confirmation and discards this session's choices, not the original file or saved formats. A browser reload does not restore the open file. If a save was interrupted, review transactions before retrying.
+
+### Reuse a format next time
+
+In the final step, expand **Keep this format for next time**, name it and choose **Save format**. The saved format includes the header structure and position, column associations, date/number conventions and operation-type rules. It does not contain transaction rows, the source-account nickname or a cash target.
+
+- A later file with exactly the same headers, order and header position automatically receives the configuration when exactly one saved format and sheet match. A visible notice names the applied format; review the new file before importing.
+- If several formats or sheets match, Brújula does not guess. Choose the sheet and a saved format in the first step. Changed headers can also require manual adjustments.
+- Formats belong to your user in this browser only: they are not synced to another device or included in portfolio backups. Save up to 20; saving the same name replaces that format. **Remove saved formats** clears this user's formats from this browser after confirmation.
+- Column names and source type labels are part of the configuration. Do not put personal data in format names or type rules.
+
+**Supported scope:** UTF-8 CSV with comma, semicolon or tab separators, and `.xlsx` workbooks; up to 20 MB, 50,000 non-empty rows and 128 columns per sheet, subject to Excel decompression safety limits. Generic legacy `.xls` files must first be saved as `.xlsx` or UTF-8 CSV. Excel serial dates support the 1900/1904 calendars. Formulas are not executed; verify any cached values in the source workbook.
+
+Amounts are imported in EUR only. Purchases/sales need units and an amount, or units and a unit price from which to calculate the amount. This assistant maps the listed fields, not arbitrary broker-specific taxes, corporate actions or source IDs. Without source IDs, identical movements may be indistinguishable and skipped as duplicates; prefer complete exports and check the report. It is not a promise to interpret every spreadsheet automatically.
+
 ## ING account statements · binary XLS
 
 Choose ING's original `.xls` export; renaming another format does not convert it. Brújula recognizes a single transaction sheet after its introductory rows, with **F. VALOR, CATEGORÍA, SUBCATEGORÍA, DESCRIPCIÓN, COMENTARIO, IMPORTE (€) and SALDO (€)**. Explicit EUR units are also accepted. Files are limited to 20 MB, 50,000 physical rows and 32 columns; invalid rows, other currencies and multiple sheets are rejected.
