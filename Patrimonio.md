@@ -8,6 +8,8 @@ La pestaña **Resumen** muestra una tarjeta compacta con el **Patrimonio neto re
 
 La cifra suma la cartera activa y los activos externos que registres, y resta las deudas pendientes que registres. Si todavía no has añadido saldos externos, muestra solo la cartera activa. Es una fotografía en EUR con fecha, no una rentabilidad ni un balance completo de la economía doméstica; las valoraciones externas pueden ser de fechas distintas.
 
+Consulta las notas junto al balance y al histórico para conocer fechas de valoración, estimaciones y límites de cada cifra.
+
 ## Añade activos y deudas
 
 1. En **Patrimonio**, elige **Añadir un activo externo** para registrar una vivienda, ahorro, plan de pensiones, vehículo u otro activo que no esté ya representado en la cartera activa.
@@ -27,7 +29,7 @@ Si la cartera activa es linkada, los datos de sus fuentes ya están incluidos; n
 ## Consulta la evolución del patrimonio
 
 1. En **Patrimonio**, pulsa **Guardar fotografía de hoy** cuando quieras conservar el balance actual. Se guarda como máximo una fotografía por fecha; sustituir la de hoy requiere confirmación.
-2. Consulta el gráfico y la lista fechada para comparar el patrimonio neto, la cartera activa, los activos externos y las deudas pendientes. El histórico empieza con la primera fotografía guardada; Brújula no reconstruye valores anteriores.
+2. Consulta el gráfico y la última fotografía para comparar el patrimonio neto, la cartera activa, los activos externos y las deudas pendientes. Pasa el ratón por un punto o desplaza el foco del teclado hasta él para consultar la fecha y el patrimonio registrado. Pulsa **Fotografías anteriores** para consultar todas las anteriores en un diálogo. El histórico empieza con la primera fotografía guardada; Brújula no reconstruye valores anteriores.
 3. Usa **Exportar patrimonio, histórico y previsiones** para incluir las fotografías en tu copia JSON privada.
 
 Las fotografías solo se guardan en este navegador. Registran el valor calculado de la cartera y sus componentes de efectivo e inversiones, además de los totales de activos y deudas externos y la fecha más antigua introducida para cada grupo. El histórico identifica el efectivo inicial estimado, las posiciones valoradas por coste conocido en vez de por precio de mercado, los precios ausentes y las cotizaciones antiguas cuando corresponde. Si hay posiciones sin valor de mercado utilizable ni coste conocido, no se puede guardar una fotografía completa de la cartera.
@@ -36,10 +38,12 @@ El cambio entre fotografías es una variación absoluta del patrimonio registrad
 
 ## Planifica objetivos financieros
 
-1. En **Patrimonio**, elige **Añadir un objetivo financiero**. Introduce el nombre, el importe objetivo, la aportación mensual, el día del mes y la fecha objetivo. Elige **Manual** para actualizar tú el saldo, o **Seguir una etiqueta** para calcularlo a partir de movimientos etiquetados.
+1. En **Patrimonio**, elige **Añadir un objetivo financiero**. Introduce el nombre, el importe objetivo, la aportación mensual, el día del mes y la fecha objetivo. Elige **Manual** para actualizar tú el saldo, o **Seguir etiquetas** para calcularlo a partir de movimientos etiquetados.
 2. Consulta la tarjeta de progreso. Muestra cuánto falta, la aportación mensual necesaria para alcanzar la meta y el resultado del plan que has indicado. Edita el objetivo si cambian el saldo, las aportaciones o las fechas; elimínalo cuando ya no lo necesites.
 
-En modo manual, indica el saldo ahorrado y la fecha a la que corresponde. En modo automático, selecciona una etiqueta exclusiva, introduce el saldo inicial y su fecha. Brújula suma al objetivo los movimientos de efectivo que salen de la cartera y resta los que entran, siempre que tengan esa etiqueta y una fecha posterior a la fecha inicial. Usa los importes netos registrados en EUR: no cuenta tasas, impuestos, comisiones, movimientos «Otros» ni recepciones gratuitas. No verifica que el dinero haya llegado a una cuenta de ahorro; revisa los movimientos relacionados. Una etiqueta no puede calcular más de un objetivo automático. Si las entradas superan el saldo inicial, el saldo mostrado se limita a cero y aparece un aviso para revisar los datos. Al cambiar de automático a manual, se copia el saldo calculado actual como saldo manual de hoy.
+En modo manual, indica el saldo ahorrado y la fecha a la que corresponde. En modo automático, selecciona una o varias etiquetas e introduce el saldo inicial y su fecha. Solo coinciden los movimientos que tienen **todas** las etiquetas del objetivo; cada movimiento admite hasta cinco etiquetas. Brújula suma los movimientos de efectivo coincidentes que salen de la cartera y resta los que entran, siempre que sean posteriores a la fecha inicial. Cada movimiento se cuenta una sola vez por objetivo. Usa importes netos registrados en EUR: no cuenta tasas, impuestos, comisiones, movimientos «Otros» ni recepciones gratuitas. No verifica que el dinero haya llegado a una cuenta de ahorro; revisa los movimientos relacionados. Si un movimiento admitido también contribuye a otro objetivo automático, ambos muestran un aviso: evita contar dos veces el mismo ahorro. Si las entradas superan el saldo inicial, el saldo se limita a cero y aparece un aviso. Al cambiar de automático a manual, se copia el saldo calculado actual como saldo manual de hoy.
+
+Al actualizar desde una versión anterior, revisa los objetivos automáticos con varias etiquetas: antes bastaba con una coincidencia, por lo que su saldo calculado y su progreso pueden cambiar. La actualización no modifica las etiquetas ni los movimientos guardados. Actualiza todos los dispositivos que uses para consultar estos objetivos: las versiones anteriores seguirán aplicando el criterio antiguo.
 
 El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver al balance; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
@@ -49,15 +53,15 @@ Los saldos de los objetivos se introducen por separado, no se vinculan a los sal
 
 ### Relaciona movimientos con un objetivo
 
-1. Asigna una etiqueta personal a los movimientos pertinentes en **Movimientos**. En modo manual, esa etiqueta solo muestra movimientos relacionados; en modo automático, determina el saldo calculado.
-2. Despliega **Movimientos relacionados** en el objetivo para revisar las coincidencias de la cartera activa. La lista muestra los importes registrados; carga más si lo necesitas.
-3. Edita el objetivo para cambiar o quitar la etiqueta. Si renombras, fusionas o eliminas la etiqueta, selecciona tú la actual correspondiente; el objetivo avisa si falta la anterior.
+1. Asigna etiquetas personales a los movimientos pertinentes en **Movimientos**. En el formulario del objetivo, busca etiquetas existentes y elige una sugerencia o escribe la etiqueta completa y pulsa **Añadir**; para quitar una selección, pulsa su etiqueta. Los movimientos relacionados deben tener todas las etiquetas seleccionadas. En modo manual solo se muestran como contexto; en automático determinan el saldo calculado.
+2. Pulsa **Ver movimientos** en el objetivo para revisar las coincidencias en un diálogo sin expandir la tarjeta. La lista muestra los importes registrados, también de movimientos fuera del periodo de cálculo; carga más si lo necesitas. Cierra el diálogo o pulsa Escape para volver al objetivo.
+3. Edita el objetivo para cambiar o quitar etiquetas. Si renombras, fusionas o eliminas alguna, selecciona tú la actual correspondiente; el objetivo avisa si falta alguna.
 
-La asociación usa el nombre de la etiqueta: si la eliminas y vuelves a crear otra con el mismo nombre, coincidirá de nuevo. Las etiquetas y asignaciones son privadas para ti, también en carteras compartidas. En modo automático, usa una etiqueta dedicada y comprueba que las coincidencias sean correctas: carteras linkadas pueden contener registros solapados y un importe etiquetado no demuestra que sea ahorro disponible. Si las etiquetas o los datos de la cartera no están disponibles, el saldo automático aparece como no disponible en lugar de sustituirse por el saldo inicial.
+La asociación usa el nombre de cada etiqueta: si la eliminas y vuelves a crear otra con el mismo nombre, coincidirá de nuevo. Las etiquetas y asignaciones son privadas para ti, también en carteras compartidas. Comprueba las coincidencias: las carteras linkadas pueden contener registros solapados y un importe etiquetado no demuestra que sea ahorro disponible. Si falta alguna etiqueta seleccionada o los datos de la cartera no están disponibles, el saldo automático aparece como no disponible en lugar de mostrar un resultado parcial o el saldo inicial.
 
 ## Define una asignación objetivo
 
-1. Abre **Resumen → Mercado** y busca **Asignación objetivo**. Introduce el porcentaje que quieres para cada clase de activo. La suma debe ser del 100 %; puedes dejar todos los valores en cero hasta que tengas un plan.
+1. Abre **Resumen → Mercado** y despliega **Asignación objetivo**, que aparece plegada por defecto. Introduce el porcentaje que quieres para cada clase de activo. La suma debe ser del 100 %; puedes dejar todos los valores en cero hasta que tengas un plan.
 2. Despliega **Clasificar posiciones abiertas** y asigna manualmente una clase a cada posición. Brújula no deduce la exposición subyacente de fondos o valores. Pulsa **Guardar asignación objetivo** para conservar los porcentajes y las clasificaciones en esta cartera y usuario.
 3. Compara el porcentaje actual, el objetivo y la diferencia en puntos porcentuales de cada clase. Los porcentajes actuales se normalizan entre las posiciones clasificadas que tienen un cierre de mercado compatible ya cargado; no representan toda la cartera. El indicador de cobertura muestra qué parte del valor cotizado se incluye.
 
@@ -66,5 +70,7 @@ Se excluyen el efectivo y las posiciones sin un cierre compatible cargado; no se
 ## Guarda una copia privada
 
 Los activos externos, las deudas, las fotografías, los objetivos financieros y sus modos de seguimiento, las asignaciones objetivo y las previsiones de efectivo son privados para tu usuario y cartera activa. Se guardan localmente y se incluyen en la copia cifrada opcional de Google Drive cuando se sincroniza. Usa **Exportar patrimonio privado, objetivos, asignación y previsiones** para crear un JSON independiente o trasladar los datos manualmente; al importarlo, solo sustituye esos registros privados, no los movimientos, las etiquetas ni los saldos de la cartera. Los JSON de patrimonio antiguos siguen siendo importables, pero no incluyen objetivos ni asignación objetivo; al importarlos, esos datos actuales se sustituyen por una lista de objetivos vacía y una asignación sin configurar. Los objetivos antiguos con etiqueta siguen en modo manual. Guarda ambos archivos de forma segura.
+
+Los objetivos con una sola etiqueta se migran automáticamente. Las versiones anteriores de Brújula no pueden leer el nuevo formato de patrimonio; actualiza todos los dispositivos antes de restaurar o sincronizar una copia que lo contenga.
 
 **Relacionado:** [Finanzas personales](Finanzas-personales) · [Carteras](Carteras) · [Privacidad y copias](Privacidad-y-copias)

@@ -10,13 +10,15 @@ Keep the original export and make a backup before a substantial import. Use a fo
 
 1. Select the destination portfolio.
 2. Open the import action and choose your export.
-3. Confirm its source/provider and a stable account reference.
+3. In the preview, check the highlighted **destination portfolio**, provider and a stable account reference.
 4. In a combined portfolio, select the correct original account origin.
 5. Review dates, amounts, cash direction, duplicates and rejected rows.
 6. Optionally enter expected cash and review its amount convention, as explained below.
 7. Save only after the preview agrees with the source, then review the import result.
 
 Use the **same origin, provider and account reference** when reimporting the same account. Another real account needs its own identity.
+
+The app does not currently offer automatic undo by file. If you import a statement into the wrong portfolio, review its transactions and any cash reconciliation before correcting them manually; do not delete unrelated existing records.
 
 If an asset name or transaction description exceeds 200 characters, Brújula shortens it and adds a stable fingerprint to distinguish long names. If a source identifier is missing, it generates one to recognize that transaction on reimport, including after an edit. The ending is not saved, so keep the original statement. The import report counts adjusted processed rows, including skipped matches, and shows up to 20 positions among rows read; these are not necessarily file row numbers. Overlong ISINs and source identifiers are rejected, not truncated.
 

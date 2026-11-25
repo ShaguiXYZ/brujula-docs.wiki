@@ -10,13 +10,15 @@ Conserva el extracto original y realiza una copia antes de una importación impo
 
 1. Selecciona la cartera de destino.
 2. Abre la importación y elige el archivo.
-3. Confirma su fuente/proveedor y una referencia de cuenta estable.
+3. En la vista previa, comprueba la **cartera de destino** destacada, el proveedor y una referencia de cuenta estable.
 4. En una cartera combinada, selecciona el origen de la cuenta original.
 5. Revisa fechas, importes, dirección del efectivo, duplicados y filas rechazadas.
 6. Si lo necesitas, indica el efectivo esperado y revisa la convención de importes explicada abajo.
 7. Guarda solo si la vista previa coincide con el extracto y comprueba el resultado.
 
 Reutiliza el **mismo origen, proveedor y referencia de cuenta** al importar de nuevo esa cuenta. Otra cuenta real necesita una identidad distinta.
+
+La aplicación no dispone actualmente de una anulación automática por archivo. Si cargas un extracto en la cartera equivocada, revisa los movimientos y cualquier conciliación de efectivo antes de corregirlos manualmente; no borres registros anteriores ajenos a la carga.
 
 Si un nombre de activo o una descripción supera los 200 caracteres, Brújula lo acorta y añade una huella estable para distinguir textos largos. Si falta un identificador de origen, genera uno para reconocer ese movimiento al volver a importar, incluso después de editarlo. La parte final no se guarda: conserva el extracto original. El informe de importación indica cuántas filas procesadas se modificaron, incluidas las coincidencias omitidas, y muestra hasta 20 posiciones entre los movimientos leídos; no son necesariamente las filas del archivo. Los ISIN y los identificadores de origen demasiado largos se rechazan, no se recortan.
 

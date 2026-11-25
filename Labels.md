@@ -10,7 +10,7 @@
 
 Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
 
-In **Catalog**, type part of a label to search or select a suggestion. You can also filter by economic class. Each card shows the label's visual identity, class, transaction and portfolio usage, and a contextual planner-settings group. Choose **Edit** to change its name or class, or delete it.
+In **Catalog**, type part of a label to search or select a suggestion. You can also filter by economic class. Each card shows the label's class and transaction and portfolio counts beneath its name, alongside contextual planner settings. Choose **Edit** to change its name or class, or delete it.
 
 The information buttons next to **Exclude from planner?** and **Group its monthly payments?** explain the effect before you change the switch. Open them with a mouse or keyboard. Exclusion affects only the planner; grouping keeps every transaction in calculations while presenting one monthly total or historical average.
 
@@ -30,13 +30,15 @@ Counts describe your assignments, not everyone else's, and include retained anno
 
 You can switch to Catalog to create a missing label and return: the rule draft stays intact and the new label is immediately available.
 
+Creating a label does not change existing assignments. In a linked portfolio, returning to Transactions retains labels from its source portfolios without reloading the page. Renaming or deleting a label updates assignments according to the confirmed action.
+
 Exact matching ignores case, accents and repeated spaces. Other modes ignore case but distinguish accents. Under **Advanced regular expression**, use JavaScript patterns without `/.../` delimiters: `dividend|interest` means **OR** and `^(?=.*dividend)(?=.*interest)` means **AND**. Without `^` or `$`, a pattern can match within the name. Simple modes are stored in the existing regular-expression format without changing previous rules.
 
 The preview shows matches, potential changes, labels exceeding the five-label limit and possible class conflicts. Manual exceptions may resolve those conflicts. It displays up to five names, does not change transactions and uses loaded data, which may change. Name rules only change history through **Apply to existing**; asset links apply only to new transactions. For a link, choose an identity loaded in the active portfolio or enter one manually. A link without an ISIN matches only transactions without an ISIN and with the same name; when an ISIN exists, it is matched by ISIN.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
 
-With Gemini Nano prepared in a compatible browser, enable **Authorize AI for this session** in **Preferences → Assistant**; this shared permission also enables chat and resets on portfolio change or reload. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
+With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences → Assistant**; this shared permission also enables chat. Without a linked Google account it resets on portfolio change or reload; see [Market and assistant](Market-and-assistant) for account authorization and its synchronization limits. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
 
 ## Label existing transactions with a rule
 
@@ -54,7 +56,7 @@ Import merges into the current user's existing settings: new labels, rules and a
 
 In **Transactions**, use **+ Label** and select an existing label. Search one or more labels by separating terms with commas; matches for any term remain available to select. To create a missing label, search for its name without a comma and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels.
 
-Use row checkboxes or **Select filtered** to select up to **10,000 transactions locally** or **200 in the hosted web app**. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
+In the transactions list, use row checkboxes or **Select filtered** in the selection bar to select up to **10,000 transactions locally** or **200 in the hosted web app**. The bar shows the selected count; choose **Label selection** to edit labels or **Clear selection** to deselect. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 
 Selecting transactions does not reorder the table. In the label editor, labels assigned to all or some of the selection appear first, with catalog order within each group. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
 
@@ -62,7 +64,7 @@ Asset-breakdown cards allow larger sets, with confirmation when the batch size i
 
 ## Filter transactions by labels
 
-In **Transactions**, use **Filter by labels** to add one or more labels. The list and **Period analysis** include transactions matching any selected label, once per transaction. Add **Unlabelled** to include transactions without labels. Selected labels appear only in **Active filters**: remove individual filters with **×**, or choose **Clear labels** on the right of that row to keep your other filters unchanged.
+In **Transactions**, use **Filter by labels** to add one or more labels. The list and **Period analysis** include only transactions with all selected labels, once per transaction. To see transactions without labels, choose **Unlabelled**: it replaces the selected labels, and choosing a label turns it off. Selected labels appear only in **Active filters**: remove individual filters with **×**, or choose **Clear labels** on the right of that row to keep your other filters unchanged.
 
 The navigation count shows transactions matching the active search and filters, including the selected period. It is separate from the count of checked rows used for bulk actions.
 

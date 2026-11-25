@@ -10,7 +10,7 @@
 
 Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas de diez resultados. Automatización permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
 
-En **Catálogo**, escribe parte del nombre para buscar o selecciona una sugerencia. También puedes filtrar por clase económica. Cada ficha muestra la identidad visual de la etiqueta, su clase, los movimientos y carteras donde se usa, y un grupo contextual de opciones para el planificador. Pulsa **Editar** para cambiar su nombre o clase, o para eliminarla.
+En **Catálogo**, escribe parte del nombre para buscar o selecciona una sugerencia. También puedes filtrar por clase económica. Cada ficha muestra la clase y los recuentos de movimientos y carteras debajo del nombre, junto a opciones contextuales para el planificador. Pulsa **Editar** para cambiar su nombre o clase, o para eliminarla.
 
 Los botones de información junto a **¿Excluir del planificador?** y **¿Agrupar sus pagos mensualmente?** explican el efecto antes de cambiar el interruptor. Puedes abrirlos con el ratón o el teclado. Excluir afecta solo al planificador; agrupar conserva todos los movimientos en los cálculos y presenta un único total mensual o una media histórica.
 
@@ -30,13 +30,15 @@ Los recuentos corresponden a tus asignaciones, no a las de otros usuarios; inclu
 
 Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se conserva y la nueva etiqueta aparece inmediatamente al regresar.
 
+Crear una etiqueta no cambia las asignaciones existentes. En una cartera linkada, al volver a Movimientos se conservan las etiquetas de sus carteras de origen, sin necesidad de recargar la página. Renombrar o eliminar una etiqueta actualiza las asignaciones según la acción confirmada.
+
 La coincidencia exacta ignora mayúsculas, acentos y espacios repetidos. Los otros modos ignoran mayúsculas pero distinguen acentos. En **Expresión regular avanzada**, usa patrones JavaScript sin barras `/.../`: `dividendo|interés` significa **OR** y `^(?=.*dividendo)(?=.*interés)` significa **AND**. Sin `^` o `$`, el patrón puede coincidir dentro del nombre. Los modos sencillos se guardan en el formato de expresiones existente, sin cambiar las reglas anteriores.
 
 La vista previa indica coincidencias, posibles cambios, etiquetas que superarían el máximo y posibles conflictos entre clases. Las excepciones manuales pueden resolver esos conflictos. Muestra hasta cinco nombres, no modifica movimientos y utiliza los datos cargados, que pueden cambiar. Las reglas por nombre solo cambian el historial con **Aplicar a existentes**; los vínculos a activos solo afectan a nuevos movimientos. Para un vínculo puedes elegir una identidad cargada en la cartera activa o introducirla manualmente. Un vínculo sin ISIN solo coincide con movimientos sin ISIN del mismo nombre; si existe ISIN, se compara por ISIN.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
 
-Con Gemini Nano preparado en un navegador compatible, activa **Autorizar IA durante esta sesión** en **Preferencias → Asistente**; este permiso compartido también activa el chat y se desactiva al cambiar de cartera o recargar. Abre **Sugerir etiquetas con IA** e introduce el nombre de la regla o del activo para solicitar una propuesta local opcional. El modelo solo recibe ese nombre y las primeras 50 etiquetas disponibles y no seleccionadas del catálogo; puede proponer hasta tres. Elige una propuesta para añadirla al borrador y revisa la vista previa resultante antes de guardar. Las sugerencias pueden ser incorrectas, no crean etiquetas ni guardan reglas y no modifican movimientos. No se consultan fuentes externas; cancelar o revocar el permiso detiene la solicitud de Brújula y la generación puede tardar varios minutos.
+Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Preferencias → Asistente**; este permiso compartido también activa el chat. Sin una cuenta de Google vinculada se desactiva al cambiar de cartera o recargar; consulta [Mercado y asistente](Mercado-y-asistente) para conocer la autorización por cuenta y los límites de sincronización. Abre **Sugerir etiquetas con IA** e introduce el nombre de la regla o del activo para solicitar una propuesta local opcional. El modelo solo recibe ese nombre y las primeras 50 etiquetas disponibles y no seleccionadas del catálogo; puede proponer hasta tres. Elige una propuesta para añadirla al borrador y revisa la vista previa resultante antes de guardar. Las sugerencias pueden ser incorrectas, no crean etiquetas ni guardan reglas y no modifican movimientos. No se consultan fuentes externas; cancelar o revocar el permiso detiene la solicitud de Brújula y la generación puede tardar varios minutos.
 
 ## Etiqueta movimientos existentes con una regla
 
@@ -54,7 +56,7 @@ La importación combina la configuración con la cuenta activa: añade etiquetas
 
 En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Busca una o varias separando los términos con comas; se muestran las coincidencias de cualquiera de ellos para que puedas seleccionarlas. Para crear una etiqueta que falte, busca su nombre sin comas y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas.
 
-Usa las casillas de las filas o **Seleccionar filtrados** para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
+En la lista de movimientos, usa las casillas de las filas o **Seleccionar filtrados** en la barra de selección para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La barra muestra cuántos has seleccionado; pulsa **Etiquetar selección** para editar sus etiquetas o **Limpiar selección** para desmarcarlos. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
 
 Seleccionar movimientos no altera el orden de la tabla. En el editor aparecen primero las etiquetas asignadas a todos o a algunos de los movimientos seleccionados, respetando el orden del catálogo dentro de cada grupo. Una casilla marcada indica que todos tienen la etiqueta; un guion indica que solo algunos. Al desmarcarla, se quita únicamente donde ya estaba asignada. Al marcar una etiqueta no asignada, se aplica a todos los movimientos seleccionados: puedes combinar altas y bajas en un mismo guardado. **Guardar + vincular** también aplica las etiquetas nuevas elegidas en esta edición a futuros movimientos del activo.
 
@@ -62,7 +64,7 @@ Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirma
 
 ## Filtra movimientos por etiquetas
 
-En **Movimientos**, usa **Filtrar por etiquetas** para añadir una o varias. Tanto la lista como **Análisis del periodo** incluyen los movimientos que coincidan con cualquiera de ellas, una sola vez por movimiento. Añade **Sin etiqueta** para incluir los movimientos sin asignación. Las etiquetas elegidas aparecen solo en **Filtros activos**: quita cada una con **×** o pulsa **Limpiar etiquetas**, a la derecha de esa fila, sin cambiar los demás filtros.
+En **Movimientos**, usa **Filtrar por etiquetas** para añadir una o varias. Tanto la lista como **Análisis del periodo** incluyen únicamente los movimientos que tienen todas las etiquetas seleccionadas, una sola vez por movimiento. Para ver movimientos sin asignación, elige **Sin etiqueta**: sustituye las etiquetas seleccionadas y, al elegir una etiqueta, se desactiva. Las etiquetas elegidas aparecen solo en **Filtros activos**: quita cada una con **×** o pulsa **Limpiar etiquetas**, a la derecha de esa fila, sin cambiar los demás filtros.
 
 El número del menú cuenta los movimientos que coinciden con la búsqueda y los filtros activos, incluido el periodo elegido. Es independiente del número de filas marcadas para acciones masivas.
 
