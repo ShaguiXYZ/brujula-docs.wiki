@@ -60,6 +60,8 @@ The comparison uses fine continuous lines, a clearly marked zero baseline and a 
 
 Move the pointer across the plot to compare one date: a vertical guide snaps to the nearest observed date and a shared card shows each series' colour, name, close in the display currency and normalized percentage change. A missing close is labelled **No observation**; it is not interpolated or replaced with another date's close. Focus the chart or a point and use **Left/Right** to move between observations, **Home/End** for the first/last date and **Escape** to dismiss the details. On narrow screens the plot scrolls horizontally to keep axes readable; keyboard inspection also brings the selected date into view.
 
+The card glides to the opposite side to leave the selected date clear, without oscillating near the centre. Values update immediately; if your device requests reduced motion, the card changes sides without animation.
+
 The portfolio line applies **today's quantities to historical closes**. It excludes cash and does not reconstruct past trades, deposits or withdrawals: it compares the current investment mix with references, not your actual historical return. Positions without compatible links are excluded and partial coverage is stated. Historical comparison requires at least two shared closing dates within the chosen period for every compatible linked position, with the necessary exchange rates. If those data are missing, the portfolio line is not drawn and the Summary explains what is needed. Live portfolio comparison retains its EUR-linked-position limitation.
 
 ### Follow invested cost and market value over time
