@@ -8,11 +8,17 @@
 | --- | --- |
 | Crea, encuentra, renombra o elimina tu vocabulario. | Define reglas por nombre o vínculos a activos para futuros movimientos. |
 
-Abre **Preferencias → Etiquetas**. Ambas listas ofrecen búsqueda y páginas de diez resultados. Automatización permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
+Abre **Preferencias → Etiquetas**. El catálogo ofrece búsqueda y páginas de veinte resultados; Automatización muestra diez resultados, permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
 
-En **Catálogo**, escribe parte del nombre para buscar o selecciona una sugerencia. También puedes filtrar por clase económica. Cada ficha muestra la clase y los recuentos de movimientos y carteras debajo del nombre, junto a opciones contextuales para el planificador. Pulsa **Editar** para cambiar su nombre o clase, o para eliminarla.
+> **Próxima versión:** estas mejoras de mantenimiento del catálogo aún no están desplegadas. Tu instalación puede seguir mostrando el catálogo anterior.
 
-Los botones de información junto a **¿Excluir del planificador?** y **¿Agrupar sus pagos mensualmente?** explican el efecto antes de cambiar el interruptor. Puedes abrirlos con el ratón o el teclado. Excluir afecta solo al planificador; agrupar conserva todos los movimientos en los cálculos y presenta un único total mensual o una media histórica.
+En **Catálogo**, busca o filtra por clase económica, etiquetas sin movimientos, etiquetas sin clase o etiquetas vinculadas a reglas/activos. Ordena por nombre, número de movimientos o número de carteras. Cada fila compacta muestra su uso y permite cambiar directamente la clase económica. Las clases se aplican en todas tus carteras; **¿Excluir del planificador?** y **¿Agrupar sus pagos mensualmente?** solo afectan a la cartera activa.
+
+Despliega **Uso / planificador** para consultar el desglose por cartera y los controles del planificador. En una cartera disponible, pulsa **Ver movimientos** para abrir la lista filtrada. Las anotaciones conservadas de carteras a las que ya no tienes acceso aparecen solo como un total; no se muestran sus nombres.
+
+Selecciona etiquetas de la página actual o de varias páginas para aplicar juntas una clase y/o ajustes del planificador. Un único aviso resume el impacto de los cambios de clase y permite deshacerlos. También puedes deshacer los cambios del planificador, que siguen limitados a la cartera activa. Estas acciones masivas solo afectan a ajustes reversibles; eliminar y combinar etiquetas sigue siendo una operación individual.
+
+Los botones de información junto a **¿Excluir del planificador?** y **¿Agrupar sus pagos mensualmente?** explican el efecto antes de cambiar un interruptor. Puedes abrirlos con el ratón o el teclado. Excluir afecta solo al planificador; agrupar conserva todos los movimientos en los cálculos y presenta un único total mensual o una media histórica.
 
 En **Automatización**, busca por nombre de movimiento o activo, ISIN o etiqueta. Separa los términos con comas para mostrar coincidencias de cualquiera; un solo término sigue funcionando como hasta ahora.
 
@@ -139,7 +145,7 @@ En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** pa
 
 ## Asigna una clase económica a cada etiqueta
 
-En **Catálogo**, pulsa **Editar** y elige **Clase económica**: consumo, ingreso, inversión, renta de inversión, transferencia propia o **Sin clase**. El cambio se guarda al elegirlo y, si hay movimientos asignados, requiere confirmación. Afecta a todas tus carteras; las excepciones manuales prevalecen. Finanzas personales lo usa para el análisis personal y los límites de gasto; la dirección del efectivo sigue saliendo de cada movimiento. Un pago saliente sin clasificar también puede contar en un límite de su etiqueta.
+En **Catálogo**, usa el selector **Clase** de la fila para elegir consumo, ingreso, inversión, renta de inversión, transferencia propia o **Sin clase**. El cambio se guarda al elegirlo y, si hay movimientos asignados, requiere confirmación. Afecta a todas tus carteras; las excepciones manuales prevalecen. Finanzas personales lo usa para el análisis personal y los límites de gasto; la dirección del efectivo sigue saliendo de cada movimiento. Un pago saliente sin clasificar también puede contar en un límite de su etiqueta.
 
 Asigna clase a las etiquetas que describen una finalidad (*supermercado*, *nómina*) y deja sin clase las descriptivas (*vacaciones*, *compartido*). Si un movimiento tiene etiquetas con clases distintas, queda en conflicto y no cuenta hasta que lo resuelvas en **Finanzas personales → Excepciones**. Consulta [Finanzas personales](Finanzas-personales).
 
@@ -147,7 +153,7 @@ Renombrar una etiqueta conserva su clase; al fusionar, prevalece la clase de des
 
 ## Renombra y elimina con seguridad
 
-Renombrar/eliminar desde Catálogo afecta a tus asignaciones en todas las carteras, aunque la búsqueda esté filtrada. La confirmación indica movimientos, reglas y vínculos afectados, así como la clase resultante. También pueden cambiar los límites actuales y futuros, cuyo recuento no está disponible; el historial pasado se conserva. Una regla o vínculo que quede sin etiquetas se elimina. Eliminar una etiqueta nunca borra movimientos; renombrarla como otra existente las fusiona sin duplicados.
+Renombrar/eliminar desde Catálogo afecta a tus asignaciones en todas las carteras, aunque la búsqueda esté filtrada. Elige **Combinar** y selecciona una etiqueta de destino; escribir un nombre existente al renombrar no combina automáticamente. Antes de combinar o eliminar, revisa en la confirmación los movimientos y carteras afectados, las reglas y vínculos a activos, los límites actuales, las referencias de planes actuales/futuros y la clase resultante. Si una regla o vínculo se queda sin etiquetas, se elimina. En una combinación prevalecen las clases y los límites del destino cuando existen; el historial pasado se conserva. Eliminar una etiqueta no elimina movimientos.
 
 Las etiquetas son privadas por usuario, también en carteras compartidas; el vocabulario se reutiliza entre tus carteras. Si una operación termina parcialmente, lo guardado se conserva y **Reintentar lo pendiente** continúa lo que falta.
 

@@ -8,11 +8,17 @@
 | --- | --- |
 | Create, find, rename or delete your vocabulary. | Define name rules or asset links for future transactions. |
 
-Open **Preferences → Labels**. Both lists have search and ten-result pages. Automation also filters by movement name or asset and searches names, labels and ISINs.
+Open **Preferences → Labels**. The catalog has search and twenty-result pages; Automation has ten-result pages, filters by movement name or asset, and searches names, labels and ISINs.
 
-In **Catalog**, type part of a label to search or select a suggestion. You can also filter by economic class. Each card shows the label's class and transaction and portfolio counts beneath its name, alongside contextual planner settings. Choose **Edit** to change its name or class, or delete it.
+> **Next version:** these catalog maintenance improvements are not deployed yet. Your installation may still show the previous catalog.
 
-The information buttons next to **Exclude from planner?** and **Group its monthly payments?** explain the effect before you change the switch. Open them with a mouse or keyboard. Exclusion affects only the planner; grouping keeps every transaction in calculations while presenting one monthly total or historical average.
+In **Catalog**, search or filter by economic class, unused labels, labels without a class, or labels linked to rules/assets. Sort by name, transaction count or portfolio count. Each compact row shows its usage and lets you change its economic class directly. Classes apply across your portfolios; **Exclude from planner?** and **Group its monthly payments?** apply only to the active portfolio.
+
+Expand **Usage / planner** for the per-portfolio breakdown and planner switches. For an accessible portfolio, choose **View transactions** to open its filtered transaction list. Annotations retained for portfolios you can no longer access appear only as an aggregate; their portfolio names are not shown.
+
+Select labels on the current page or across pages to apply a class and/or planner settings together. A class change shows one combined impact confirmation and can be undone. Planner changes can also be undone, and remain scoped to the active portfolio. These bulk actions are reversible settings only; deletion and merging remain individual operations.
+
+The information buttons next to **Exclude from planner?** and **Group its monthly payments?** explain the effect before you change a switch. Open them with a mouse or keyboard. Exclusion affects only the planner; grouping keeps every transaction in calculations while presenting one monthly total or historical average.
 
 In **Automation**, search by movement name, asset name, ISIN or label. Separate terms with commas to show matches for any term; a single term works as before.
 
@@ -139,7 +145,7 @@ In **Period analysis**, expand **View monthly activity and breakdowns** to sort 
 
 ## Give each label an economic class
 
-In **Catalog**, choose **Edit** and select an **Economic class**: consumption, income, investment, investment income, own transfer or **No class**. The change is saved on selection and requires confirmation if transactions are assigned. It affects all your portfolios; manual exceptions take precedence. Personal finances uses it for the personal analysis and spending limits; cash direction still comes from each transaction. An unclassified outgoing payment can also count towards a label limit.
+In **Catalog**, use the row's **Class** selector to choose consumption, income, investment, investment income, own transfer or **No class**. The change is saved on selection and requires confirmation if transactions are assigned. It affects all your portfolios; manual exceptions take precedence. Personal finances uses it for personal analysis and spending limits; cash direction still comes from each transaction. An unclassified outgoing payment can also count towards a label limit.
 
 Give a class to labels that describe a purpose (*groceries*, *salary*) and leave descriptive labels (*holiday*, *shared*) without one. If a transaction has labels with different classes, it is in conflict and does not count until you resolve it under **Personal finances → Exceptions**. See [Personal finances](Personal-finances).
 
@@ -147,7 +153,7 @@ Renaming a label keeps its class; when merging, the destination's class takes pr
 
 ## Rename and delete safely
 
-Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. The confirmation shows affected transactions, rules and links and the resulting class. Current and future limits may also change; their count is unavailable, and past history is retained. A rule or link left without labels is deleted. Deleting a label does not delete transactions. Renaming to an existing label merges without duplicate assignments.
+Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. Choose **Merge** and select a destination to combine labels; renaming to an existing label is not an implicit merge. Before either merging or deleting, review the confirmation's transaction and portfolio counts, affected rules and asset links, current budgets, current/future plan references, and resulting class. A rule or link left without labels is deleted. Existing destination classes and limits take precedence on merge; past budget history is retained. Deleting a label does not delete transactions.
 
 Labels are private per user, including shared portfolios; the vocabulary is reusable across your portfolios. If a batch partially succeeds, saved changes remain and **Retry remaining changes** continues the unfinished work.
 
