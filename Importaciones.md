@@ -68,6 +68,8 @@ En el último paso, revisa la cuenta y los ajustes opcionales de efectivo, despl
 
 **Alcance admitido:** CSV UTF-8 separado por comas, punto y coma o tabuladores, y libros `.xlsx`; hasta 20 MB, 50.000 filas no vacías y 128 columnas por hoja, con límites adicionales de descompresión de Excel. Convierte los `.xls` genéricos a `.xlsx` o CSV UTF-8 antes de cargarlos. Las fechas numéricas de Excel admiten los calendarios 1900/1904. No se ejecutan fórmulas: comprueba sus valores guardados en el libro original.
 
+Los importadores bancarios comprueban primero la cabecera de su formato; sus límites y validaciones específicos se aplican tras reconocerlo. Los libros `.xlsx` no reconocidos continúan por la importación universal y sus propios límites.
+
 Solo se importan importes en EUR. Las compras/ventas necesitan unidades e importe, o unidades y precio para calcularlo. El asistente asocia los campos indicados, no impuestos, acciones corporativas ni IDs específicos de cualquier bróker. Confirma las apariciones idénticas tras revisar su significado; los archivos parciales mantienen la ambigüedad de identidad. No se garantiza interpretar automáticamente cualquier hoja de cálculo.
 
 ## Extractos de ING · XLS binario

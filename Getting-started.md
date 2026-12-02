@@ -16,6 +16,8 @@ After the first complete load, the installed application opens from its own icon
 
 When a new version is available, Brújula can offer **Update** or **Later**. Save unfinished work before updating. An older installation affected by a missing update notice may need one manual reload after the fix is published; do not clear site data.
 
+To identify the application currently open, select **Preferences → General → View information** under **About Brújula**. The dialog shows its version, edition and, when included in the build, a shortened build identifier. **Unavailable** means that identifier was not provided; it does not indicate an update failure. On a phone, first choose **More → Open full view**.
+
 ## 2. Keep each device synchronized privately
 
 Open **Settings → Data & backups**, choose a passphrase of at least 12 characters and connect your Google account; on a device without a link, a dismissible **Continue with Google** banner at the top takes you there. Brújula encrypts each copy on the device before saving it in the private app-data area of your Drive. With a remembered passphrase and valid Google access, synchronization runs automatically during the same page session. After a reload, reopening or expiry, use **Reconnect with Google** to resume. Brújula never opens Google's window in the background or merges different copies.
@@ -36,7 +38,7 @@ In data lists, a subtle highlight follows the mouse or keyboard focus. It does n
 
 ## 5. Read the Summary at a glance
 
-**Summary → Summary** is the start screen and has no collapsed sections. Under your total wealth it groups everything in two categories: **Market** (composition by market value or cost, open positions, historical evolution when loaded, and purchase activity; shown only when you have market activity) and **Transactions** (this month's cash inflows, outflows and net flow compared with the previous month, a six-month chart, the largest labelled outflows of the last three months and your latest records). A final **Data status** strip shows price coverage, labelled transactions and sales to review. Month figures are cash flows, not savings, and an empty block explains what is missing instead of showing zeros.
+**Summary → Summary** is the start screen and has no collapsed sections. Under your total wealth it groups everything in two categories: **Market** (composition by market value or cost, open positions, historical evolution when loaded, and purchase activity; shown only when you have market activity) and **Transactions** (this month's cash inflows, outflows and net flow compared with the same days of the previous month, a six-month chart, the labels with the most spending over the last three months —investment and own transfers excluded— and your latest records). A final **Data status** strip shows price coverage, labelled transactions and sales to review. Month figures are cash flows, not savings, and an empty block explains what is missing instead of showing zeros.
 
 On charts with point details, hover a bar or point—or move keyboard focus to it—to inspect its date or period and value. Legends and nearby notes explain what each series represents; missing data is not filled in.
 

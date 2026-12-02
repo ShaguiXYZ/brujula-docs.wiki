@@ -4,7 +4,7 @@
 
 ## Read account activity and cash outlook
 
-The dashboard's **Personal finances** tab starts with recorded cash inflows, outflows and net cash flow for the selected period. Below it, expandable sections are ordered by practical priority: **Spending limits by label**, **Cash outlook · Upcoming commitments**, **View transactions by label**, then optional **Personal analysis** and **Exceptions**. Expand a heading to open its section. For assets, debts and the broader balance, see [Net worth](Wealth).
+The dashboard's **Personal finances** tab starts with recorded cash inflows, outflows and net cash flow for the selected period. Below it, **Spending limits by label**, **Spending by label** and **Personal analysis**, including **Exceptions**, are grouped together. **Cash outlook · Upcoming commitments** follows independently of the filters. Expand a heading to open its section. For assets, debts and the broader balance, see [Net worth](Wealth).
 
 Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
 
@@ -42,9 +42,17 @@ Hover over or keyboard-focus an inflow/outflow bar or balance point to inspect i
 
 If labels cannot be loaded, filtered flows and the label breakdown are unavailable rather than shown as zero. Use **Retry in Transactions** to open the label-loading retry. Remove the selected filters to see unfiltered activity while resolving the label error. If cash data cannot be loaded, activity totals and charts remain unavailable; the selected period's dates still apply.
 
-Open **View transactions by label** to compare outflows, their shares and changes versus the previous period of equal length. Use **Sort by** to put the highest outflows first (the default), rank by transaction count or sort labels A–Z. The filter at the top also controls this breakdown and the spending-limit cards. Use **Clear labels** to restore all three views.
+Open **Spending by label** to see where the period's money goes. Its header summarises three figures:
 
-A transaction with multiple labels appears under each matching label, so do not add their subtotals. Percentages use the sum of shown groups, which can count a transaction more than once. Outflows include purchases, withdrawals and fees: they are not only consumer spending. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
+- **Period spending**: consumption net of refunds plus outflows that do not have an economic class yet. It matches **Recorded consumption** in the personal analysis when every outflow is classified.
+- **Investment and transfers**: security purchases and transfers between your own accounts. They are cash outflows, but not spending, and are listed separately in a collapsed block.
+- **Without economic class**: outflows that cannot be told apart yet and are cautiously counted as spending. Use **Classify labels** to open **Preferences → Labels** and assign them a class.
+
+Classification is the same as in the personal analysis: your exceptions first, then the labels' economic class and finally the transaction type. Each amount uses the transaction's cash, including fees and taxes under its account's gross or net convention. An inflow in a consumption label is treated as a refund and reduces its spending; unclassified inflows are never treated as refunds. A label with no net spending is not shown.
+
+The comparison uses the same calendar span of the previous period, not the same number of days: 1–26 November is compared with 1–26 October, a complete month with the complete previous month, and **Year to date** with the same span last year. **Rising the most** highlights up to three labels with the largest euro increase over that span. Use **Sort by** to show the highest spending first (the default), the largest increase, the most outflows or labels A–Z. The filter at the top also controls this breakdown and the spending-limit cards. Use **Clear labels** to restore all three views.
+
+A transaction with multiple labels appears under each matching label, so do not add label amounts together. Percentages use **Period spending**, which counts each transaction once. If economic classes are still loading or cannot be read, Brújula does not guess: it shows every outflow as **Unclassified outflows** and says so in a notice. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
 
 ## Correct available cash
 
@@ -92,6 +100,10 @@ The analysis also shows investment income and own transfers, and how many transa
 Limits cover only the final month in the selected period, through the displayed end date. Past months are read-only; following months inherit the current plan and fixed states until you change them.
 
 The overview counts the limits visible under the label filter. It separates confirmed overspending, limits within budget, partial spending and unavailable spending. Use **Sort by** to put exceeded limits first (the default, ordered by largest overspend), rank by percentage used or sort by label A–Z. Each card shows spending, the limit, the percentage used and how much remains or was exceeded. Partial spending is not treated as a confirmed outcome. **Unlabelled** has no spending-limit card.
+
+By default, **Hide zero spending** hides cards with confirmed zero spending. Turn it off to see or manage them; your choice is remembered for the session. Partial or unavailable spending remains visible. The card count reflects both filters, while the overview still includes limits for the selected labels, even when their cards are hidden.
+
+Changing this filter, sorting or paging updates only the limits section. If it takes longer, **Updating limits…** appears beside the controls; the previous cards remain visible until the results are ready.
 
 The filter changes which cards are visible, not the amounts. Limits count consumption and unclassified labelled payments; consumption refunds reduce spending. Investments, transfers, other explicit classes and unclassified incoming money are excluded. Conflicts are excluded until resolved. A payment with several labels can count toward several limits, so do not add the card amounts. Linked portfolios reuse source exceptions unless the linked portfolio has its own; source preferences are never changed.
 

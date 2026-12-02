@@ -26,15 +26,16 @@ Use the **Catalog** and **Automation** tabs to switch between the two spaces. Wi
 
 Counts describe your assignments, not everyone else's, and include retained annotations for portfolios you can no longer access.
 
-## Create a rule without losing your draft
+## Create an automatic rule
 
-1. Create a label in **Catalog**, entering its name without the display prefix `#`.
-2. Open **Automation → Create or configure a rule**.
-3. Choose movement name or asset; provide its identity. For a name, choose exact, contains, starts with, ends with or advanced regular expression.
-4. Add up to five existing labels using suggestions or by entering the full name and choosing **Add**. Remove them individually if needed.
-5. Use **Preview** to simulate the result on the active portfolio's loaded data, then save the rule.
+1. First create the labels you need in **Catalog**, entering each name without the display prefix `#`.
+2. In **Automation**, choose **New rule**. The rule is prepared in a dialog organised in tabs.
+3. In **Match**, choose movement name or asset and provide its identity. For a name, choose exact, contains, starts with, ends with or advanced regular expression.
+4. In **Labels**, choose suggestions or enter full names separated by commas, then choose **Add** to include them. You can add up to five existing labels and remove them individually. If a name does not exist, is duplicated or exceeds the limit, correct the text: none of that entry is added. Before saving or previewing, add or clear any pending text.
+5. If needed, narrow the rule in **Conditions** and check it against sample cases in **Tests**.
+6. Use **Preview** to simulate the result on the active portfolio's loaded data, then choose **Create rule**.
 
-You can switch to Catalog to create a missing label and return: the rule draft stays intact and the new label is immediately available.
+If a label is missing, close the dialog, create it in Catalog and open **New rule** again. Closing with unsaved changes asks for a single confirmation before discarding them.
 
 Creating a label does not change existing assignments. In a linked portfolio, returning to Transactions retains labels from its source portfolios without reloading the page. Renaming or deleting a label updates assignments according to the confirmed action.
 
@@ -63,11 +64,13 @@ Use the visual constructor to combine literal terms:
 
 The groups work together. For example, any of `supermarket` or `grocery`, all of `card`, and none of `refund` selects card purchases at those merchants while excluding refunds. Punctuation is literal, case is ignored and accents remain significant. The generated expression must still fit 200 characters.
 
-Optional conditions refine the name match by movement type, source account, inclusive dates or inclusive amount bounds. All configured conditions must pass. Accounts belong to a specific provider and ledger, not just an account nickname. Amount means the **absolute recorded gross cash effect in euros**, including fees and taxes, not unit price; movements with an unknown cash direction do not pass an amount condition. Dates use the transaction day, not the import date.
+Optional conditions refine the name match by movement type, source account, inclusive dates or inclusive amount bounds. All configured conditions must pass. Leaving types or accounts unselected adds no restriction. Accounts belong to a specific provider and ledger, not just an account nickname. Amount means the **absolute recorded gross cash effect in euros**, including fees and taxes, not unit price; movements with an unknown cash direction do not pass an amount condition. Dates use the transaction day, not the import date.
+
+In **Additional conditions**, open **Select types** to check the types to include and **Select accounts** to search and check one or more accounts. Selections remain visible when each selector is closed. Within each group, any selected option can match, but all configured groups and the name match must be satisfied. To include all types or accounts again, uncheck every option in that group. Explicitly selecting all current accounts does not automatically include accounts added later.
 
 ### Test before applying
 
-Add positive examples that should match and negative examples that should not: up to ten cases, with names of up to 60 characters and example texts of up to 200 characters. Run the tests explicitly and compare the actual results with your expectations. Highlighting identifies the actual matched substring; a lookahead-only expression may match without consuming any characters. This is a draft testing workspace, not a saved per-rule test suite.
+Add positive examples that should match and negative examples that should not: up to ten cases, with names of up to 60 characters and example texts of up to 200 characters. The case name only identifies the result; the sample text is what gets evaluated. Run the tests explicitly and compare the actual results with your expectations. Highlighting identifies the actual matched substring; a lookahead-only expression may match without consuming any characters. This is a draft testing workspace, not a saved per-rule test suite.
 
 These examples check the **name expression only**. They deliberately ignore pause and transaction conditions; use transaction **Preview** to check the complete rule with real loaded data.
 
@@ -93,9 +96,13 @@ Each preview example identifies its current labels, additions, omissions, overla
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.
 
-With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences → Assistant**; this shared permission also enables chat. Without a linked Google account it resets on portfolio change or reload; see [Market and assistant](Market-and-assistant) for account authorization and its synchronization limits. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
+With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences → Assistant**; this shared permission also enables chat. Without a linked Google account it remains for your user in this browser until you revoke it; see [Market and assistant](Market-and-assistant) for account authorization and its synchronization limits. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
 
 ## Label existing transactions with a rule
+
+> **Next version:** viewing transactions matching a rule is not deployed yet.
+
+Choose **View transactions** on a name rule to inspect all matching transactions in the active portfolio without applying labels or changing records. Brújula clears the previous transaction filters, searches all history and checks the name and every configured condition, including transactions already labelled. The removable **Rule snapshot** filter keeps the rule as it was when opened; open it again after editing the rule. For a paused rule, the list shows potential matches without resuming it.
 
 In the rule list, select **Apply to existing** next to a movement-name rule. Brújula finds matching transactions in the active portfolio, shows how many match and how many are missing any of the rule's labels, and asks for confirmation. It only adds missing labels: existing labels are kept. If a transaction already has five labels, the extra labels are skipped and reported. In a linked portfolio, labels are saved in the source portfolios. If the operation is interrupted, apply the rule again: transactions already labelled are not changed twice. Asset links are not included in this action.
 
@@ -135,13 +142,17 @@ Asset-breakdown cards allow larger sets, with confirmation when the batch size i
 
 ## Filter transactions by labels
 
-In **Transactions**, use **Filter by labels** to add one or more labels. The list and **Period analysis** include only transactions with all selected labels, once per transaction. To see transactions without labels, choose **Unlabelled**: it replaces the selected labels, and choosing a label turns it off. Selected labels appear only in **Active filters**: remove individual filters with **×**, or choose **Clear labels** on the right of that row to keep your other filters unchanged.
+> **Next version:** regular-expression search is not deployed yet.
+
+In **Transactions**, choose **Regular expression** beside the search field and enter a JavaScript pattern without `/.../` delimiters. It ignores case and checks the asset name, ISIN, translated type, provider, account, note and each label separately; anchors such as `^` and `$` apply to each field. For example, `^salary` matches a field beginning with “salary”. Empty search text applies no search filter. Invalid patterns, unavailable labels or a worker timeout show an explicit message instead of a partial result. Simplify a slow pattern and try again. The search runs locally in the same disposable worker described above.
+
+In **Transactions**, type in **Filter by labels** and choose a suggestion with the mouse or with the arrow keys and Enter. You can also type several existing names separated by commas and choose **Add** or press Enter. Suggestions come from labels used in the active portfolio. The list and **Period analysis** include only transactions with all selected labels, once per transaction. To see transactions without labels, select **Unlabelled**: it replaces the selected labels, and choosing a label turns it off. Selected labels appear in **Active filters**: remove individual filters with **×**, or choose **Clear labels** on the right of that row to keep your other filters unchanged.
 
 The navigation count shows transactions matching the active search and filters, including the selected period. It is separate from the count of checked rows used for bulk actions.
 
 Open **Filters** beside the transaction search to choose movement types and dates. Under **Period**, choose **Year to date** for 1 January through today, or choose an interval up to 5 years. Month-based intervals include the current calendar month. Preset periods advance with the calendar; you can also select **All history** or edit the dates for a fixed custom range.
 
-In **Period analysis**, expand **View monthly activity and breakdowns** to sort assets by transaction count (the default) or name. Under **View label breakdown**, sort by volume, absolute net flow, transaction count or name. These controls change the order, not the filters or amounts.
+In **Period analysis**, expand **View monthly activity and breakdowns** to sort assets by transaction count (the default) or name. Under **View label breakdown**, sort by volume, absolute net flow, transaction count or name. These controls change the order, not the filters or amounts. In each card, the bar shows the share of incoming (green) and outgoing (orange) cash within that label; compare sizes between labels using the amounts or the volume sort.
 
 ## Give each label an economic class
 

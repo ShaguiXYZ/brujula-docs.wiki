@@ -68,6 +68,8 @@ In the final step, review the account and optional cash settings, expand **Keep 
 
 **Supported scope:** UTF-8 CSV with comma, semicolon or tab separators, and `.xlsx` workbooks; up to 20 MB, 50,000 non-empty rows and 128 columns per sheet, subject to Excel decompression safety limits. Generic legacy `.xls` files must first be saved as `.xlsx` or UTF-8 CSV. Excel serial dates support the 1900/1904 calendars. Formulas are not executed; verify any cached values in the source workbook.
 
+Bank importers first check their format's header; their specific limits and validation apply after recognition. Unrecognized `.xlsx` workbooks continue through universal import and its own limits.
+
 Amounts are imported in EUR only. Purchases/sales need units and an amount, or units and a unit price from which to calculate the amount. This assistant maps the listed fields, not arbitrary broker-specific taxes, corporate actions or source IDs. Confirm identical occurrences only after reviewing their meaning; partial-file identity ambiguity remains. It is not a promise to interpret every spreadsheet automatically.
 
 ## ING account statements · binary XLS

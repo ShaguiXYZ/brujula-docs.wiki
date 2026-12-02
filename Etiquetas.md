@@ -26,15 +26,16 @@ Usa las pestañas **Catálogo** y **Automatización** para cambiar de espacio. C
 
 Los recuentos corresponden a tus asignaciones, no a las de otros usuarios; incluyen anotaciones conservadas aunque hayas perdido acceso a una cartera.
 
-## Crea una regla sin perder el borrador
+## Crea una regla automática
 
-1. Crea una etiqueta en **Catálogo**, sin escribir el prefijo visual `#`.
-2. Abre **Automatización → Crear o configurar una regla**.
-3. Elige nombre de movimiento o activo e indica su identidad. Para un nombre, elige coincidencia exacta, contiene, empieza por, termina en o expresión regular avanzada.
-4. Añade hasta cinco etiquetas existentes mediante las sugerencias o escribiendo el nombre completo y pulsando **Añadir**. Puedes quitarlas individualmente.
-5. Usa **Vista previa** para simular el resultado sobre los datos cargados de la cartera activa; después guarda la regla.
+1. Crea antes en **Catálogo** las etiquetas que vayas a usar, sin escribir el prefijo visual `#`.
+2. En **Automatización**, pulsa **Nueva regla**. La regla se prepara en un diálogo organizado en pestañas.
+3. En **Coincidencia**, elige nombre de movimiento o activo e indica su identidad. Para un nombre, elige coincidencia exacta, contiene, empieza por, termina en o expresión regular avanzada.
+4. En **Etiquetas**, elige sugerencias o escribe nombres completos separados por comas y pulsa **Añadir** para incorporarlos. Puedes añadir hasta cinco etiquetas existentes y quitarlas individualmente. Si algún nombre no existe, está repetido o supera el límite, corrige el texto: no se añade ninguna de esa entrada. Antes de guardar o previsualizar, añade o borra el texto pendiente.
+5. Si lo necesitas, limita la regla en **Condiciones** y compruébala con casos de ejemplo en **Pruebas**.
+6. Usa **Vista previa** para simular el resultado sobre los datos cargados de la cartera activa; después pulsa **Crear regla**.
 
-Puedes volver a Catálogo para crear una etiqueta que falte: el borrador se conserva y la nueva etiqueta aparece inmediatamente al regresar.
+Si falta una etiqueta, cierra el diálogo, créala en Catálogo y vuelve a abrir **Nueva regla**. Al cerrar con cambios sin guardar, Brújula pide una única confirmación antes de descartarlos.
 
 Crear una etiqueta no cambia las asignaciones existentes. En una cartera linkada, al volver a Movimientos se conservan las etiquetas de sus carteras de origen, sin necesidad de recargar la página. Renombrar o eliminar una etiqueta actualiza las asignaciones según la acción confirmada.
 
@@ -63,11 +64,13 @@ Usa el constructor visual para combinar términos literales:
 
 Los grupos se combinan. Por ejemplo, cualquiera de `supermercado` o `alimentación`, todos los términos `tarjeta`, y ninguno de `devolución` selecciona esos pagos con tarjeta y excluye las devoluciones. Los signos se interpretan literalmente, se ignoran mayúsculas y se distinguen acentos. La expresión generada debe caber en 200 caracteres.
 
-Las condiciones opcionales acotan por tipo de movimiento, cuenta de origen, fechas o importes con límites inclusivos. Deben cumplirse todas las condiciones configuradas. Cada cuenta pertenece a un proveedor y libro concretos, no solo a un nombre. El importe es el **efecto absoluto registrado en efectivo bruto, en euros**, incluidas comisiones e impuestos, no el precio unitario; los movimientos de dirección de efectivo desconocida no cumplen una condición de importe. Las fechas usan el día del movimiento, no el de importación.
+Las condiciones opcionales acotan por tipo de movimiento, cuenta de origen, fechas o importes con límites inclusivos. Deben cumplirse todas las condiciones configuradas. Dejar tipos o cuentas sin seleccionar no añade una restricción. Cada cuenta pertenece a un proveedor y libro concretos, no solo a un nombre. El importe es el **efecto absoluto registrado en efectivo bruto, en euros**, incluidas comisiones e impuestos, no el precio unitario; los movimientos de dirección de efectivo desconocida no cumplen una condición de importe. Las fechas usan el día del movimiento, no el de importación.
+
+En **Condiciones adicionales**, abre **Seleccionar tipos** para marcar los tipos que quieras incluir y **Seleccionar cuentas** para buscar y marcar una o varias cuentas. Las opciones elegidas siguen visibles al cerrar cada selector. Dentro de cada grupo basta con que coincida una opción, pero deben cumplirse todos los grupos configurados y la coincidencia del nombre. Para volver a incluir todos los tipos o cuentas, desmarca todas las opciones de ese grupo. Seleccionar explícitamente todas las cuentas actuales no incluye automáticamente cuentas que aparezcan más adelante.
 
 ### Prueba antes de aplicar
 
-Añade ejemplos positivos que deban coincidir y negativos que no deban hacerlo: hasta diez casos, con nombres de hasta 60 caracteres y textos de ejemplo de hasta 200. Ejecuta las pruebas expresamente y compara el resultado real con lo esperado. El resaltado identifica la parte realmente coincidente; una expresión formada solo por anticipaciones puede coincidir sin consumir caracteres. Es un espacio de pruebas del borrador, no una batería guardada por regla.
+Añade ejemplos positivos que deban coincidir y negativos que no deban hacerlo: hasta diez casos, con nombres de hasta 60 caracteres y textos de ejemplo de hasta 200. El nombre del caso solo identifica el resultado; el texto de ejemplo es lo que se evalúa. Ejecuta las pruebas expresamente y compara el resultado real con lo esperado. El resaltado identifica la parte realmente coincidente; una expresión formada solo por anticipaciones puede coincidir sin consumir caracteres. Es un espacio de pruebas del borrador, no una batería guardada por regla.
 
 Los ejemplos comprueban **solo la expresión del nombre**. Ignoran deliberadamente la pausa y las condiciones del movimiento; usa **Vista previa** para comprobar la regla completa con los datos cargados.
 
@@ -93,9 +96,13 @@ Cada ejemplo indica las etiquetas actuales, las incorporaciones, las omisiones, 
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.
 
-Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Preferencias → Asistente**; este permiso compartido también activa el chat. Sin una cuenta de Google vinculada se desactiva al cambiar de cartera o recargar; consulta [Mercado y asistente](Mercado-y-asistente) para conocer la autorización por cuenta y los límites de sincronización. Abre **Sugerir etiquetas con IA** e introduce el nombre de la regla o del activo para solicitar una propuesta local opcional. El modelo solo recibe ese nombre y las primeras 50 etiquetas disponibles y no seleccionadas del catálogo; puede proponer hasta tres. Elige una propuesta para añadirla al borrador y revisa la vista previa resultante antes de guardar. Las sugerencias pueden ser incorrectas, no crean etiquetas ni guardan reglas y no modifican movimientos. No se consultan fuentes externas; cancelar o revocar el permiso detiene la solicitud de Brújula y la generación puede tardar varios minutos.
+Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Preferencias → Asistente**; este permiso compartido también activa el chat. Sin una cuenta de Google vinculada se conserva para tu usuario en este navegador hasta que lo revoques; consulta [Mercado y asistente](Mercado-y-asistente) para conocer la autorización por cuenta y los límites de sincronización. Abre **Sugerir etiquetas con IA** e introduce el nombre de la regla o del activo para solicitar una propuesta local opcional. El modelo solo recibe ese nombre y las primeras 50 etiquetas disponibles y no seleccionadas del catálogo; puede proponer hasta tres. Elige una propuesta para añadirla al borrador y revisa la vista previa resultante antes de guardar. Las sugerencias pueden ser incorrectas, no crean etiquetas ni guardan reglas y no modifican movimientos. No se consultan fuentes externas; cancelar o revocar el permiso detiene la solicitud de Brújula y la generación puede tardar varios minutos.
 
 ## Etiqueta movimientos existentes con una regla
+
+> **Próxima versión:** la consulta de movimientos coincidentes con una regla aún no está desplegada.
+
+Pulsa **Ver movimientos** en una regla por nombre para consultar todos los movimientos coincidentes de la cartera activa sin aplicar etiquetas ni modificar registros. Brújula elimina los filtros anteriores de movimientos, busca en todo el historial y comprueba el nombre y todas las condiciones configuradas, incluidos los movimientos ya etiquetados. El filtro extraíble **Copia de la regla** conserva la regla tal como estaba al abrirla; vuelve a abrirla después de editarla. Si está pausada, la lista muestra coincidencias potenciales sin reanudarla.
 
 En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre de movimiento. Brújula busca los movimientos de la cartera activa que la cumplen, indica cuántos coinciden y a cuántos les falta alguna de sus etiquetas, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las etiquetas se guardan en las carteras de origen. Si la operación se interrumpe, vuelve a aplicar la regla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
 
@@ -135,13 +142,17 @@ Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirma
 
 ## Filtra movimientos por etiquetas
 
-En **Movimientos**, usa **Filtrar por etiquetas** para añadir una o varias. Tanto la lista como **Análisis del periodo** incluyen únicamente los movimientos que tienen todas las etiquetas seleccionadas, una sola vez por movimiento. Para ver movimientos sin asignación, elige **Sin etiqueta**: sustituye las etiquetas seleccionadas y, al elegir una etiqueta, se desactiva. Las etiquetas elegidas aparecen solo en **Filtros activos**: quita cada una con **×** o pulsa **Limpiar etiquetas**, a la derecha de esa fila, sin cambiar los demás filtros.
+> **Próxima versión:** la búsqueda por expresión regular aún no está desplegada.
+
+En **Movimientos**, elige **Expresión regular** junto al campo de búsqueda y escribe un patrón JavaScript sin barras `/.../`. No distingue mayúsculas y comprueba por separado el nombre del activo, ISIN, tipo traducido, proveedor, cuenta, nota y cada etiqueta; los anclajes `^` y `$` se aplican a cada campo. Por ejemplo, `^nómina` encuentra un campo que empieza por «nómina». Una búsqueda vacía no filtra por texto. Si el patrón no es válido, no se cargan las etiquetas o se agota el tiempo del trabajador, aparece un aviso explícito en lugar de resultados parciales. Simplifica los patrones lentos y vuelve a intentarlo. La búsqueda se ejecuta en local en el mismo trabajador desechable descrito antes.
+
+En **Movimientos**, escribe en **Filtrar por etiquetas** y elige una sugerencia con el ratón o con las flechas y Enter. También puedes escribir varios nombres existentes separados por comas y pulsar **Añadir** o Enter. Las sugerencias proceden de las etiquetas utilizadas en la cartera activa. Tanto la lista como **Análisis del periodo** incluyen únicamente los movimientos que tienen todas las etiquetas seleccionadas, una sola vez por movimiento. Para ver movimientos sin asignación, marca **Sin etiqueta**: sustituye las etiquetas seleccionadas y, al elegir una etiqueta, se desactiva. Las etiquetas elegidas aparecen en **Filtros activos**: quita cada una con **×** o pulsa **Limpiar etiquetas**, a la derecha de esa fila, sin cambiar los demás filtros.
 
 El número del menú cuenta los movimientos que coinciden con la búsqueda y los filtros activos, incluido el periodo elegido. Es independiente del número de filas marcadas para acciones masivas.
 
 Abre **Filtros**, junto al buscador de movimientos, para elegir los tipos y las fechas. En **Periodo**, elige **En lo que va de año** para incluir desde el 1 de enero hasta hoy, o selecciona entre los plazos disponibles de hasta 5 años. Los plazos por meses incluyen el mes natural actual. Los periodos predefinidos avanzan con el calendario; también puedes elegir **Todo el historial** o editar las fechas para fijar un intervalo personalizado.
 
-En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** para ordenar el desglose por activo por número de movimientos (opción inicial) o nombre. En **Ver desglose por etiqueta**, ordena por volumen, flujo neto absoluto, número de movimientos o nombre. Estos controles solo cambian el orden, no los filtros ni los importes.
+En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** para ordenar el desglose por activo por número de movimientos (opción inicial) o nombre. En **Ver desglose por etiqueta**, ordena por volumen, flujo neto absoluto, número de movimientos o nombre. Estos controles solo cambian el orden, no los filtros ni los importes. En cada tarjeta, la barra muestra qué parte del efectivo de esa etiqueta son entradas (verde) y salidas (naranja); para comparar el tamaño entre etiquetas, usa los importes o el orden por volumen.
 
 ## Asigna una clase económica a cada etiqueta
 

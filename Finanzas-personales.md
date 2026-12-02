@@ -4,7 +4,7 @@
 
 ## Consulta la actividad de la cuenta y la previsión de efectivo
 
-La pestaña **Finanzas personales** del resumen empieza con las entradas, salidas y el flujo neto de efectivo del periodo. Debajo, las secciones plegables se ordenan por prioridad práctica: **Límites de gasto por etiqueta**, **Previsión de efectivo · Compromisos previstos**, **Ver movimientos por etiqueta** y, después, **Análisis personal** y **Excepciones**. Expande un encabezado para abrir su sección. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
+La pestaña **Finanzas personales** del resumen empieza con las entradas, salidas y el flujo neto de efectivo del periodo. Debajo se agrupan **Límites de gasto por etiqueta**, **Gasto por etiqueta** y **Análisis personal**, que incluye **Excepciones**. Después aparece **Previsión de efectivo · Compromisos previstos**, independiente de los filtros. Expande un encabezado para abrir su sección. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
 
 Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
 
@@ -42,9 +42,17 @@ Pasa el ratón por una barra de entradas/salidas o enfoca un punto del saldo par
 
 Si no se pueden cargar las etiquetas, los flujos filtrados y el desglose no están disponibles, en lugar de mostrarse como cero. Usa **Reintentar en Movimientos** para abrir el reintento de carga de etiquetas. Quita los filtros seleccionados para ver la actividad sin filtro mientras resuelves el error. Si no se carga el efectivo, los totales de actividad y los gráficos quedan pendientes; las fechas del periodo seleccionado siguen siendo válidas.
 
-Abre **Ver movimientos por etiqueta** para comparar las salidas, su proporción y su variación frente al periodo anterior de igual duración. Usa **Ordenar por** para mostrar primero las mayores salidas (opción inicial), el mayor número de movimientos o las etiquetas de la A a la Z. El filtro de la cabecera también controla este desglose y las tarjetas de límites. Usa **Limpiar etiquetas** para recuperar las tres vistas completas.
+Abre **Gasto por etiqueta** para ver en qué se va el dinero del periodo. La cabecera resume tres cifras:
 
-Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por lo que sus subtotales no se deben sumar. El porcentaje se calcula sobre la suma de los grupos mostrados, que puede contar un movimiento varias veces. Las salidas incluyen compras, retiradas y comisiones: no equivalen solo a gasto de consumo. **Ver en Movimientos** abre la lista con ese periodo y etiqueta aplicados; en **Análisis del periodo** puedes ordenar el desglose por volumen, flujo neto absoluto, número de movimientos o nombre.
+- **Gasto del periodo**: el consumo neto de devoluciones más las salidas que aún no tienen clase económica. Coincide con el **Consumo registrado** del análisis personal cuando todas las salidas están clasificadas.
+- **Inversión y traspasos**: compras de valores y traspasos entre tus cuentas. Son salidas de efectivo, pero no gasto, y se listan aparte en un bloque plegado.
+- **Sin clase económica**: salidas que todavía no se pueden distinguir y que se cuentan como gasto por prudencia. Usa **Clasificar etiquetas** para ir a **Preferencias → Etiquetas** y asignarles una clase.
+
+La clasificación es la misma que la del análisis personal: primero tus excepciones, después la clase económica de las etiquetas y, por último, el tipo de movimiento. Cada importe usa el efectivo del movimiento, con comisiones e impuestos según la convención bruta o neta de su cuenta. Una entrada en una etiqueta de consumo se trata como devolución y resta su gasto; las entradas sin clase nunca se interpretan como devoluciones. Si una etiqueta queda sin gasto neto, no aparece.
+
+La comparación usa el mismo tramo del calendario del periodo anterior, no el mismo número de días: del 1 al 26 de noviembre se compara con el 1 al 26 de octubre, un mes completo con el mes completo anterior y **En lo que va de año** con el mismo tramo del año pasado. **Lo que más sube** destaca hasta tres etiquetas con mayor aumento en euros respecto a ese tramo. Usa **Ordenar por** para ver primero el mayor gasto (opción inicial), la mayor subida, el mayor número de salidas o las etiquetas de la A a la Z. El filtro de la cabecera también controla este desglose y las tarjetas de límites. Usa **Limpiar etiquetas** para recuperar las tres vistas completas.
+
+Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por lo que los importes por etiqueta no se deben sumar. El porcentaje se calcula sobre el **Gasto del periodo**, que cuenta cada movimiento una sola vez. Si las clases económicas todavía se están cargando o no se pueden leer, Brújula no adivina: muestra todas las salidas como **Salidas sin clasificar** y lo indica con un aviso. **Ver en Movimientos** abre la lista con ese periodo y etiqueta aplicados; en **Análisis del periodo** puedes ordenar el desglose por volumen, flujo neto absoluto, número de movimientos o nombre.
 
 ## Corrige el efectivo disponible
 
@@ -91,7 +99,11 @@ El análisis muestra también las rentas de inversión, las transferencias propi
 
 Los límites solo cubren el último mes del periodo seleccionado, hasta la fecha final visible. Los meses pasados son de solo lectura; los siguientes heredan el plan actual y sus límites fijados hasta que los cambies.
 
-El resumen cuenta los límites visibles según el filtro. Distingue los límites superados, los que siguen dentro del presupuesto y los gastos parciales o no disponibles. Usa **Ordenar por** para ver primero los superados (por defecto, del mayor al menor exceso), ordenar por porcentaje utilizado o por etiqueta de la A a la Z. Cada tarjeta muestra cuánto has gastado, el límite, el porcentaje utilizado y cuánto queda o se ha excedido. Un gasto parcial no se trata como un resultado confirmado. **Sin etiqueta** no tiene tarjeta de límite.
+El resumen cuenta los límites de las etiquetas seleccionadas. Distingue los límites superados, los que siguen dentro del presupuesto y los gastos parciales o no disponibles. Usa **Ordenar por** para ver primero los superados (por defecto, del mayor al menor exceso), ordenar por porcentaje utilizado o por etiqueta de la A a la Z. Cada tarjeta muestra cuánto has gastado, el límite, el porcentaje utilizado y cuánto queda o se ha excedido. Un gasto parcial no se trata como un resultado confirmado. **Sin etiqueta** no tiene tarjeta de límite.
+
+Por defecto, **Ocultar sin gasto** oculta las tarjetas cuyo gasto confirmado es cero. Desactívalo para verlas o gestionarlas; tu elección se recuerda durante la sesión. Los gastos parciales o no disponibles siguen visibles. El recuento de tarjetas refleja ambos filtros, mientras que el resumen sigue incluyendo los límites de las etiquetas seleccionadas, incluso si sus tarjetas están ocultas.
+
+Al cambiar este filtro, ordenar o paginar, la sección se actualiza sin bloquear el resto de la pantalla. Si tarda, muestra **Actualizando límites…** junto a los controles; las tarjetas anteriores permanecen visibles hasta que llegan los resultados.
 
 El filtro cambia las tarjetas visibles, no los importes. Cuentan el consumo y los pagos etiquetados sin clasificar; los reembolsos de consumo reducen el gasto. Se excluyen las inversiones, las transferencias, otras clases explícitas y los cobros sin clasificar. Los conflictos quedan fuera hasta que los resuelvas. Un pago con varias etiquetas puede contar en varios límites, así que no sumes los importes de las tarjetas. Las carteras vinculadas reutilizan las excepciones de origen salvo que tengan una propia; las preferencias de origen no cambian.
 

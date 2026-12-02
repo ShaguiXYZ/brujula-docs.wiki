@@ -59,6 +59,8 @@ When Brújula detects an unfinished form, a pending import or a supported operat
 
 The Transactions list keeps its columns on wider screens and lets long asset details wrap within the row. On narrow screens, each movement rearranges into a compact card so you can read the amount, date and type without horizontal scrolling.
 
+When you change pages in a paginated list, Brújula returns to the start of its results and focuses them with the current page identified. Lists with **Load more** append items without returning to the start.
+
 ## An operation failed
 
 1. Read the inline error and any saved-progress warning.

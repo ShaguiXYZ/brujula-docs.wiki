@@ -59,6 +59,8 @@ Cuando Brújula detecta un formulario sin terminar, una importación pendiente o
 
 En pantallas amplias, la lista conserva sus columnas y permite que los detalles largos del activo se ajusten dentro de la fila. En pantallas estrechas, cada movimiento se reorganiza como una tarjeta compacta para leer el importe, la fecha y el tipo sin desplazamiento horizontal.
 
+Al cambiar de página en una lista paginada, Brújula vuelve al inicio de sus resultados y sitúa el foco allí, indicando la página actual. Las listas que ofrecen **Cargar más** añaden elementos sin volver al principio.
+
 ## Una operación ha fallado
 
 1. Lee el error y cualquier aviso sobre progreso guardado.
