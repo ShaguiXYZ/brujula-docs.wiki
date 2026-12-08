@@ -13,14 +13,75 @@
 
 Una cotización ausente no equivale a precio cero. Un coste desconocido no se convierte en una ganancia inventada. Revisa las explicaciones sobre fuente, fecha, cobertura parcial y moneda propuesta.
 
+Las posiciones actuales de Resumen, Cartera, Mercado y la cartera móvil usan la
+fecha local del dispositivo: las compras, ventas y regularizaciones futuras no
+modifican las posiciones de hoy. Los gráficos históricos usan sus propias fechas.
+
 ## Encuentra y vincula datos de mercado
 
 1. En la aplicación unificada para móvil/escritorio, obtén una [clave personal gratuita de Alpha Vantage](https://www.alphavantage.co/support/#api-key).
 2. Abre **Preferencias → Mercado**, guarda la clave y mantenla privada. Brújula la conserva solo en ese navegador; no la sincroniza con Drive.
 3. Busca la cotización adecuada y comprueba símbolo/mercado y moneda.
-4. Añade/selecciona solo los activos que quieras seguir y vincula posiciones compatibles cuando corresponda.
+4. En **Enlazar posición**, escribe el nombre o ISIN y elige una sugerencia. **Solo seguimiento** aparece siempre primero; el resto se ordena alfabéticamente e incluye posiciones históricas disponibles. Se excluyen las que ya están enlazadas. Borra el campo para usar **Solo seguimiento**. Puedes elegir con las flechas y Enter, o recuperar la selección anterior con Escape.
+5. Añade/selecciona solo los activos que quieras seguir. **Activos de la comparación** se ordena alfabéticamente por nombre, sin cambiar tus selecciones.
 
-Al enfocar el selector de divisa, Brújula indica si procede del proveedor, de una selección manual o de un valor predeterminado. Para divisas distintas de EUR/USD consulta el catálogo público de Frankfurter y muestra su intervalo general, cuando consta; esa información no garantiza que exista un cambio EUR válido para cada fecha. Los cambios se verifican al cargar los cierres. Si el catálogo no responde, puedes seguir seleccionando y se muestra el aviso. La consulta descarga el catálogo completo, sin enviar la divisa elegida, símbolos, posiciones ni importes; se guarda en caché durante 24 horas.
+Abre **Activos de la comparación** para buscar en tu lista guardada por nombre,
+símbolo o mercado. Los resultados conservan el orden alfabético y se muestran en
+páginas de 10, con el intervalo y la página junto a **Anterior/Siguiente**.
+Buscar vuelve a la primera página; borrar el campo recupera la lista completa.
+Las selecciones siguen activas aunque una búsqueda u otra página las oculte.
+Al cambiar de página se conserva la posición si todos los resultados ya están
+visibles. Esta búsqueda es local y no consulta datos de mercado.
+
+### Confirma el ISIN de una cotización guardada
+
+Antes de usar esta función, actualiza **todos los dispositivos** y conserva una
+copia independiente. Las versiones antiguas de escritorio pueden omitir estos
+datos al abrir su base local y sincronizar: no las uses, ni siquiera sin conexión.
+Los lectores anteriores rechazan las copias nuevas incompatibles, pero esto no
+protege frente a todos los clientes antiguos ni a la concurrencia entre dispositivos.
+
+1. En **Mercado → Activos de la comparación**, pulsa **ISIN** en la cotización guardada
+   (o **ISIN · Sin determinar** cuando sea necesario comprobar si aplica).
+2. Comprueba la cotización y su ISIN en un documento del emisor o fondo, o en un
+   registro fiable de identificadores. Escribe
+   el ISIN, confirma que lo has comprobado y guarda. Déjalo vacío para eliminarlo.
+3. La cotización muestra el identificador, la fuente manual y la fecha de
+   confirmación. El dígito de control valida el formato, no que corresponda a
+   esa cotización; Brújula no lo obtiene ni verifica automáticamente.
+
+La acción depende del proveedor y del tipo de instrumento guardados:
+
+- **ISIN** sigue disponible para valores reconocidos, incluidas acciones,
+  ETF y fondos. No significa que se haya encontrado su identificador.
+- **ISIN · No aplica** sustituye la edición en cotizaciones reconocidas de
+  pares de divisas al contado. Enfócalo o pasa el puntero para leer la explicación;
+  no se excluyen derivados de divisas ni productos cotizados por su nombre.
+- **ISIN · Sin determinar** mantiene la verificación manual cuando falta el
+  proveedor o tipo, no se reconoce, o se trata de criptoactivos o índices.
+  Que falte un ISIN no demuestra que no exista. ANNA asigna
+  ISIN a criptoactivos, incluidos identificadores XT;
+  no lo sustituyas por el de un ETF/ETP o fondo que siga ese activo.
+
+Los identificadores guardados o de posiciones enlazadas siguen siendo revisables,
+aunque el proveedor clasifique la cotización de otra manera. La clasificación es
+local, no hace consultas adicionales de mercado ni de IA y nunca asigna ni elimina
+identificadores.
+
+El identificador pertenece a la cotización de esta cartera. No modifica
+movimientos ni claves de posición. Se incluye en la base local, las copias de
+Drive y las exportaciones JSON; una copia JSON que lo contenga requiere una
+versión compatible. Al importar en una cartera existente no se sobrescriben
+identificadores contradictorios y se informa de las importaciones incompletas.
+
+Mientras se procesa una acción, su botón muestra un indicador discreto en lugar
+del contenido, sin añadir otra columna ni desplazar los controles vecinos.
+Buscar, actualizar la comparación, cargar históricos, actualizar la valoración y
+Enviar en el asistente comparten este tratamiento. El control queda
+temporalmente inactivo y los lectores de pantalla reciben el mensaje de
+progreso. El asistente conserva la etapa de trabajo dentro de la conversación.
+
+El icono informativo junto a **Divisa** está disponible desde que aparecen los resultados. Pasa el puntero, enfócalo o púlsalo para consultar si procede del proveedor, de una selección manual o de un valor predeterminado. Para divisas distintas de EUR/USD, al mostrar los resultados se consulta el catálogo público de Frankfurter y su intervalo general queda disponible en el tooltip; esa información no garantiza que exista un cambio EUR válido para cada fecha. Los cambios se verifican al cargar los cierres. Si el catálogo no responde, puedes seguir seleccionando y el tooltip explica la limitación. La consulta descarga el catálogo completo, sin enviar la divisa elegida, símbolos, posiciones ni importes; se guarda en caché durante 24 horas.
 
 La clave gratuita normal permite 25 consultas al día. Brújula solicita datos al pulsar Buscar o Actualizar y conserva resultados en caché durante 24 horas. Al abrir una cartera también inicia una actualización automática de cierres si hay un proveedor configurado y faltan cotizaciones guardadas utilizables o tipos de cambio para posiciones abiertas enlazadas compatibles. Reutiliza los cierres completos guardados, aunque sean antiguos, y no programa actualizaciones periódicas ni reintenta automáticamente los fallos durante la misma apertura. Cada símbolo sin caché puede consumir una consulta de histórico diario; verificar divisas distintas de EUR/USD con Alpha Vantage también puede requerir una búsqueda adicional. El proveedor puede devolver resultados limitados; acota por nombre, símbolo o mercado.
 
@@ -35,7 +96,7 @@ El histórico del proxy también se separa por moneda y solo se usa tras comprob
 1. Abre **Ajustes → Mercado**.
 2. Activa **Permitir solicitudes de imágenes a Logo.dev** para autorizar al navegador a solicitar esas imágenes.
 
-La solicitud va directamente a Logo.dev y usa el ISIN de la posición enlazada o, si no está disponible, el símbolo de mercado guardado. El proveedor recibe ese identificador y la dirección IP del navegador, no tus movimientos ni importes. Los logotipos pueden aparecer en posiciones, movimientos asociados a posiciones enlazadas, resultados de búsqueda, activos de comparación, desgloses de composición y análisis por posición. La elección se guarda solo en este dispositivo; desactívala para impedir solicitudes a Logo.dev, aunque un proveedor de mercado configurado puede seguir mostrando sus propios logotipos. Si no hay una imagen disponible, Brújula mantiene el monograma. En fondos, la consulta por ISIN puede mostrar el logotipo del emisor en vez del diseño específico del fondo.
+La solicitud va directamente a Logo.dev y usa el ISIN de la posición enlazada, el ISIN confirmado manualmente de la cotización si la posición no tiene uno o, en ausencia de ambos, el símbolo guardado. El proveedor recibe ese identificador y la dirección IP del navegador, no tus movimientos ni importes. Los logotipos pueden aparecer en posiciones, movimientos asociados a posiciones enlazadas, resultados de búsqueda, activos de comparación, desgloses de composición y análisis por posición. La elección se guarda solo en este dispositivo; desactívala para impedir solicitudes a Logo.dev, aunque un proveedor de mercado configurado puede seguir mostrando sus propios logotipos. Si no hay una imagen disponible, Brújula mantiene el monograma. En fondos, la consulta por ISIN puede mostrar el logotipo del emisor en vez del diseño específico del fondo.
 
 La opción solo está disponible si quien mantiene la instalación configura una clave publicable de Logo.dev. El CDN Community gratuito incluye 500.000 solicitudes de imágenes al mes; al alcanzar su límite estricto, dejan de cargarse hasta el mes siguiente, sin cambio ni cargo automático a un plan de pago. Revisa las condiciones de atribución de Logo.dev antes de un uso comercial.
 
@@ -63,6 +124,8 @@ Si todas las posiciones están cerradas, el Resumen conserva una vista históric
 
 Con posiciones abiertas, la pestaña presenta primero el estado, la composición y los resultados por posición. Después agrupa en **Histórico y análisis** la carga de cierres, el análisis detallado de la cartera y la comparación de mercado. Los gráficos de inversión excluyen efectivo; el análisis de rentabilidad de toda la cartera sí incluye el efectivo conciliado.
 
+En el Resumen, **Actividad de compra** muestra los seis meses naturales hasta hoy, incluido el mes en curso y los meses sin compras. La media divide el total entre esos seis meses; las compras no son ganancias ni rentabilidad.
+
 ### Explora la composición de tu cartera
 
 Pasa el ratón por una posición de la lista de composición para destacar su sector del anillo: el sector aumenta suavemente de grosor, los demás se atenúan y la fila correspondiente muestra un acento de color. Al recorrer un sector del anillo se destaca su posición y la lista se desplaza suavemente para mostrarla, sin mover la página.
@@ -73,11 +136,17 @@ Este resaltado no modifica posiciones ni valoraciones. Si tu dispositivo solicit
 
 ### Compara tu cartera con el mercado
 
-1. En **Mercado**, enlaza las cotizaciones de tus posiciones abiertas, selecciona los activos de referencia y actualiza la comparación.
-2. Abre **Resumen → Mercado → Ver comparación de mercado cargada**. La línea de tu cartera aparece automáticamente junto a las referencias seleccionadas; no necesita una casilla adicional.
-3. Revisa el recuento de posiciones incluidas y las variaciones porcentuales desde la primera observación cargada de cada serie. El Resumen usa el mismo periodo, moneda mostrada y cálculo de comparación que Mercado, sin solicitar más datos.
+1. En **Mercado**, enlaza las cotizaciones de tus posiciones, selecciona los activos de referencia y actualiza la comparación.
+2. Para la **rentabilidad histórica estimada**, abre **Resumen → Mercado → Ver rentabilidad histórica de la cartera** o consulta la sección equivalente de Mercado. Para comparar la composición actual como una cesta fija, abre **Ver comparación de mercado cargada · composición actual**.
+3. Revisa el recuento de posiciones incluidas, el intervalo común y las variaciones porcentuales. El Resumen usa el mismo periodo, moneda mostrada y cálculo de comparación que Mercado, sin solicitar más datos.
 
-La comparación usa líneas finas continuas, una referencia de cero destacada y una leyenda con el color y el último porcentaje de cada serie. Solo queda marcado el último dato para que los históricos densos se lean con claridad; no se eliminan observaciones.
+La curva de rentabilidad histórica reconstruye las posiciones mantenidas en cada fecha, incluidas las ya vendidas, y añade el efectivo conciliado. Ajusta las aportaciones y retiradas externas clasificadas y encadena estimaciones de **Dietz modificado** entre valoraciones disponibles. Supone las aportaciones al inicio del día y las retiradas al final; entre valoraciones pondera los flujos por el tiempo transcurrido. Es una aproximación, no una rentabilidad ponderada por tiempo exacta ni anualizada. Los índices muestran variaciones de precios y pueden excluir dividendos, costes y efectivo, por lo que sirven como contexto y no son equivalentes a una rentabilidad total.
+
+Confirma saldos de efectivo fechados y clasifica los movimientos ambiguos en **Resumen → Mercado → Análisis detallado → Analizar flujos y rentabilidad de toda la cartera**. Carga también los cierres de las posiciones vendidas desde **Ver evolución histórica · solo inversiones**. Si faltan cotizaciones, se muestra la cobertura parcial y se excluyen las operaciones asociadas también del efectivo; si faltan saldos, clasificaciones, divisas o fechas compatibles, la curva indica el problema en lugar de inventar resultados. La curva usa Dietz encadenado en la moneda mostrada; la cifra del análisis detallado usa una estimación para todo su periodo en EUR. También pueden diferir sus fechas, por lo que los resultados no tienen por qué coincidir. El índice de la cartera no es un importe monetario.
+
+Cuando se comparan varias series históricas, el intervalo empieza y termina en la primera y la última fecha de cierre compartidas por todas ellas dentro del periodo elegido. Cada porcentaje se calcula desde el cierre de esa misma fecha inicial hasta el cierre observado: `(cierre / cierre inicial − 1) × 100`, después de convertir a la moneda mostrada. El intervalo puede ser más corto que el elegido; no se rellenan los cierres intermedios que faltan. Si no existen al menos dos fechas comunes, la comparación no se muestra: actualiza los datos o cambia la selección o el periodo. Una sola serie conserva su propio intervalo disponible. El directo sigue usando los ticks recibidos, sin aplicar este recorte histórico.
+
+La comparación usa líneas finas continuas, una referencia de cero destacada y una leyenda con el color y el último porcentaje de cada serie dentro del intervalo mostrado. Solo queda marcado el último dato para que los históricos densos se lean con claridad; se conservan las observaciones intermedias disponibles.
 
 Mueve el ratón por el área del gráfico para comparar una fecha: una guía vertical se ajusta a la fecha observada más cercana y una tarjeta conjunta muestra el color, nombre, cierre en la moneda mostrada y variación porcentual normalizada de cada serie. Un cierre ausente aparece como **Sin observación**; no se interpola ni se sustituye por el de otra fecha. Enfoca el gráfico o un punto y usa **Izquierda/Derecha** para recorrer las observaciones, **Inicio/Fin** para ir a la primera/última y **Escape** para ocultar los detalles. En pantallas estrechas, el gráfico se desplaza horizontalmente para mantener legibles los ejes; la navegación con teclado también lleva la fecha seleccionada a la vista.
 
@@ -95,34 +164,39 @@ Revisa la cobertura: se excluyen posiciones sin enlace, divisa compatible o hist
 
 Este gráfico usa la misma guía vertical y tarjeta comparativa para mostrar el coste neto restante, el valor de mercado y la diferencia estimada de la observación seleccionada. El coste conserva su línea discontinua y el relleno del valor de mercado es tenue. El coste y la diferencia desconocidos siguen como **Desconocido**, sin marcador de coste cero ni líneas que unan costes ausentes. Los controles de ratón y teclado funcionan como se explica arriba.
 
-En **Ganancias y pérdidas por posición**, el resumen permanece visible. Despliega **Ver resultados por posición** y usa **Ordenar por** para mostrar primero el mayor resultado monetario (opción inicial), la mayor rentabilidad o las posiciones de la A a la Z. Las barras mantienen una escala monetaria común. Al ordenar por rentabilidad, los porcentajes no disponibles aparecen después de los disponibles; las posiciones sin datos suficientes siguen visibles y no cuentan como resultado cero.
+En **Ganancias y pérdidas por posición**, el resumen permanece visible. Despliega **Ver resultados por posición** y usa **Ordenar por** para mostrar primero el mayor resultado monetario (opción inicial), la mayor rentabilidad o las posiciones de la A a la Z. Las barras mantienen una escala monetaria común. El porcentaje compara valor y coste conocidos en EUR, no es la rentabilidad histórica ajustada por flujos; los importes mostrados convierten ambos al cambio del cierre. Al ordenar por rentabilidad, los porcentajes no disponibles aparecen después de los disponibles; las posiciones sin datos suficientes siguen visibles y no cuentan como resultado cero.
 
 ### Analiza los flujos y la rentabilidad de toda la cartera
 
 1. Abre **Resumen → Mercado → Análisis detallado → Analizar flujos y rentabilidad de toda la cartera** y elige un **Periodo cargado**. Esta vista usa los datos disponibles en el navegador; no solicita cotizaciones a un proveedor.
 2. Confirma un saldo de efectivo fechado para cada cuenta y comprueba que todas las inversiones tengan cierres EUR compatibles. La cartera activa incluye una vez sus fuentes linkadas; se excluyen los activos y deudas externos del balance patrimonial.
 3. Clasifica cada entrada o salida ambigua. Elige **Aportación/retirada externa** solo si el dinero entra o sale de esta cartera, **Ingreso de inversión** para intereses u otros ingresos, y **Gasto o comisión de cartera** para un gasto. Marca **Traspaso dentro de esta cartera** solo si ambas cuentas están incluidas en la cartera activa.
-4. Revisa las fechas de valoración y la cobertura antes de interpretar el resultado. Si falta un saldo de efectivo, el histórico completo de precios o la clasificación de algún flujo, Brújula no muestra la rentabilidad total en vez de presentar una cifra parcial.
+4. Revisa las fechas de valoración y la cobertura antes de interpretar el resultado. Si falta un saldo de efectivo o una clasificación de flujo, Brújula sigue bloqueando la rentabilidad de toda la cartera. Si falta histórico, pero los datos restantes permiten calcular, muestra un resultado parcial señalado y explica qué inversiones quedan fuera. Se avisa si la última valoración es antigua; la antigüedad natural no tiene en cuenta festivos bursátiles.
 
-Si aparece el aviso de histórico, despliega **Revisar inversiones sin histórico utilizable** para identificar cada inversión afectada y el estado de su enlace. La cobertura comprueba actualmente todo el historial registrado, incluidas las posiciones vendidas antes del periodo elegido. En **Mercado**, busca la cotización correcta y enlaza la posición histórica; comprueba símbolo, mercado y divisa. Después abre **Resumen → Mercado → Ver evolución histórica · solo inversiones**, elige un periodo adecuado y pulsa **Cargar cierres históricos**. La conversión necesita cierres verificados y cambios históricos válidos para sus fechas. El proveedor puede no ofrecer la cotización, el cambio o el histórico necesarios y, al resolver este aviso, pueden aparecer otros requisitos de efectivo o flujos.
+La tarjeta de cobertura histórica muestra cuántas inversiones se incluyen y si realmente hay un resultado disponible. Las inversiones sin histórico compatible se omiten junto con sus compras, ventas, dividendos y recepciones gratuitas; nunca se valoran como cero ni se sustituye su precio. En el resultado parcial de cartera, los saldos de efectivo confirmados se ajustan para revertir esas operaciones aunque se hayan registrado después: la cifra no es la rentabilidad de la cartera completa.
 
-La estimación usa **Dietz modificado**: combina las inversiones valoradas con el efectivo conciliado y pondera las aportaciones y retiradas externas según el tiempo que permanecieron invertidas. Las compras, ventas, dividendos, ingresos registrados y comisiones forman parte de la rentabilidad de la cartera; no se consideran aportaciones externas. Una recepción gratuita de títulos requiere un cierre EUR utilizable en la fecha de la operación. Las clasificaciones son privadas para cada usuario y cartera, se conservan en Brújula y se incluyen en la exportación de clasificaciones de mercado.
+Despliega **Revisar inversiones sin histórico utilizable** para identificar cada inversión afectada y el problema de enlace, divisa, fechas incompatibles o cierre ausente en una recepción gratuita. Tener un ISIN o una cotización enlazada identifica la posición, pero no descarga por sí solo sus cierres: la cartera y el proveedor deben tener un histórico cargado. La cobertura incluye posiciones vendidas antes del periodo. Si no hay dos valoraciones comunes, Brújula usa como referencia una serie con al menos dos cierres, priorizando la más reciente y después la que tenga más observaciones; este subconjunto determinista no tiene por qué ser el mayor posible. En **Mercado**, comprueba cotización, mercado y divisa; después abre **Resumen → Mercado → Ver evolución histórica · solo inversiones** y pulsa **Cargar cierres históricos** para solicitar también el histórico de posiciones vendidas. El proveedor puede no ofrecer la cotización, los cambios o el histórico necesarios.
 
-Pasa el ratón por un punto del gráfico de rentabilidad o desplaza el foco del teclado hasta él para comparar los flujos externos netos y el resultado de la cartera de esa fecha en la moneda mostrada.
+Si faltan saldos de efectivo confirmados, puede aparecer por separado una estimación de **Solo inversiones cubiertas**, sin efectivo, intereses y comisiones de efectivo ni flujos de toda la cartera. Las compras y recepciones gratuitas valoradas son entradas de inversión; las ventas y dividendos son salidas. Si no hay una convención de efectivo confirmada, asume importes brutos en las operaciones. **No es la rentabilidad de toda la cartera**. Si falla la carga del efectivo, la estimación no se muestra porque tampoco puede verificarse la convención de comisiones. Confirma saldos fechados que permitan al menos dos valoraciones; después también puede ser necesario clasificar movimientos.
+
+La estimación de cartera usa **Dietz modificado**: combina las inversiones cubiertas y el efectivo conciliado, y pondera las aportaciones y retiradas externas según el tiempo que permanecieron invertidas. Las compras, ventas, dividendos, ingresos registrados y comisiones incluidos forman parte de la rentabilidad; no se consideran aportaciones externas. Una recepción gratuita dentro del periodo necesita un cierre EUR utilizable en su fecha; si es anterior, no se necesita ese cierre para reconstruir la cantidad inicial. Las clasificaciones son privadas para cada usuario y cartera, se conservan en Brújula y se incluyen en la exportación de clasificaciones de mercado.
+
+Pasa el ratón por un punto del gráfico monetario o desplaza el foco del teclado hasta él para comparar los flujos externos netos y el resultado de la cartera de esa fecha en la moneda mostrada. Cada valoración y cada flujo se convierten al cambio de su propia fecha antes de calcular el resultado; si faltan cambios históricos, el gráfico se oculta con una explicación. La rentabilidad y la caída máxima del análisis detallado se calculan en EUR y usan su propio periodo. Si las clasificaciones privadas no están disponibles o están en conflicto, se bloquea el cálculo hasta resolverlo.
 
 Es una estimación, no una rentabilidad exacta ponderada por tiempo, anualizada, un resultado fiscal ni asesoramiento. Solo cubre la cartera activa, no los activos externos ni las deudas de **Patrimonio**. El índice de referencia solo refleja precios: excluye dividendos, costes y efectivo de la cartera, así que sirve de contexto, no como comparación equivalente.
 
 ### Clasifica todas las posiciones abiertas
 
 1. En **Resumen → Mercado**, abre **Análisis detallado → Configurar exposición por sector, región y divisa**.
-2. Pulsa **Editar clasificaciones** para abrir la lista editable de todas las posiciones abiertas. En cada fila aparecen los valores guardados para este usuario y cartera; introduce o actualiza el sector, la región y la exposición a divisa que correspondan.
-3. Si lo deseas, autoriza la IA en **Preferencias → Asistente** y prepara Gemini Nano. Para una sola posición, usa su acción **Sugerir con IA**; para varias, selecciona las posiciones, abre **Sugerir clasificaciones con IA** y pulsa **Sugerir con IA**. Lee el aviso de privacidad, revisa los campos y sus fuentes y pulsa **Guardar todas las clasificaciones**.
+2. Pulsa **Editar clasificaciones** para abrir una tarjeta por posición abierta. Cada tarjeta muestra los valores guardados, el grado de clasificación y los cambios sin guardar; introduce o actualiza el sector, la región y la exposición a divisa. Los activos enlazados muestran símbolo, mercado y divisa de cotización. Si los movimientos no incluyen ISIN, se muestra el ISIN confirmado manualmente en la cotización enlazada indicando esa procedencia; si no existe ninguno, se señala la ausencia sin eliminar el enlace de mercado.
+3. Usa **Buscar posición** para localizar por nombre, ISIN o símbolo y **Mostrar** para filtrar posiciones con campos vacíos, sugerencias de IA o cambios sin guardar. Los filtros no descartan ediciones ni selecciones. **Guardar todas las clasificaciones** incluye también las posiciones ocultas por el filtro.
+4. Si lo deseas, autoriza la IA en **Preferencias → Asistente** y prepara Gemini Nano o configura tu clave personal de Gemini API. Para una sola posición, usa **Sugerir con IA**; para varias, selecciona las posiciones, abre **Sugerir clasificaciones con IA** y pulsa **Sugerir con IA**. El recuento y los controles de selección incluyen las posiciones filtradas. Lee el aviso de privacidad y revisa los campos y sus fuentes antes de guardar.
 
-Abrir la lista no inicia consultas. Al solicitar una sugerencia se consulta Wikipedia una vez por cada posición elegida con algún campo vacío, sin otra confirmación. Wikipedia recibe el nombre de la posición y tu IP, no el ISIN, símbolo, importes ni movimientos. Gemini Nano analiza los extractos localmente junto al nombre, ISIN y símbolo vinculado. Solo se rellenan valores presentes literalmente en un extracto que también menciona el nombre completo o ISIN; esa coincidencia no prueba que el artículo corresponda al activo ni que respalde la exposición. Cada campo sugerido muestra la fuente, fecha de última edición y extracto, que se conservan con el valor guardado y su archivo de exportación. Si modificas el valor, se descarta su procedencia anterior. La búsqueda y el análisis pueden tardar varios minutos; puedes cancelarlos. Si se interrumpen, las propuestas anteriores permanecen en el formulario.
+Abrir la lista no inicia consultas. Al solicitar una sugerencia se consulta Wikipedia por cada posición elegida con algún campo vacío, sin otra confirmación. En español, si ningún título coincide exactamente con el nombre de la posición, Brújula también consulta Wikipedia en inglés. Wikipedia recibe el nombre de la posición y tu IP, no el ISIN, símbolo, importes ni movimientos. El motor elegido analiza los extractos junto al nombre, ISIN y símbolo vinculado: Gemini Nano lo hace localmente, mientras que Gemini API los envía a Google con tu clave personal. Solo se rellenan valores presentes literalmente en un extracto cuyo título coincide con el nombre de la posición o cuyo título o extracto contiene su ISIN. Esa coincidencia no prueba que el artículo corresponda al activo ni que respalde la exposición; un título diferente puede dejar los campos vacíos. Cada campo sugerido muestra la fuente, fecha de última edición y extracto, que se conservan con el valor guardado y su archivo de exportación. Si modificas el valor, se descarta su procedencia anterior. La búsqueda y el análisis pueden tardar varios minutos; puedes cancelarlos. Si se interrumpen, las propuestas anteriores permanecen en el formulario.
 
-Las sugerencias pueden ser erróneas, antiguas o faltar; no se verifican de forma independiente. No se sobrescriben campos existentes ni se guarda nada automáticamente. Wikipedia puede no identificar un fondo o no aportar su exposición geográfica o a divisas real; los campos vacíos siguen siendo manuales. Ni el país del emisor ni la moneda de cotización prueban la exposición subyacente. Contrasta los datos con fuentes fiables antes de guardar.
+Las sugerencias pueden ser erróneas, antiguas o faltar; no se verifican de forma independiente. No se sobrescriben campos existentes ni se guarda nada automáticamente. Wikipedia puede no identificar un fondo o no aportar su exposición geográfica o a divisas real; los campos vacíos siguen siendo manuales. Una cotización enlazada aporta solo símbolo, mercado y divisa de cotización; no demuestra sector, distribución geográfica ni exposición subyacente a divisas. Por eso esos campos siguen siendo editables. Contrasta los datos con fuentes fiables antes de guardar.
 
-Las versiones anteriores de Brújula pueden no leer clasificaciones guardadas con detalles de fuente. Exporta tus clasificaciones antes de cambiar de versión y utiliza la versión más reciente para restaurarlas si es necesario.
+Las versiones anteriores de Brújula pueden no leer clasificaciones guardadas con detalles de fuente. Exporta tus clasificaciones desde **Preferencias → Datos y copias → Respaldos portátiles de datos privados** antes de cambiar de versión y utiliza la versión más reciente para restaurarlas si es necesario. El archivo también incluye las clasificaciones de flujos y está asociado al mismo usuario y cartera.
 
 Cada gráfico asigna todo el valor de cada posición cubierta a una sola categoría por dimensión; no desglosa las participaciones de un fondo. Si los filtros o las cifras cambian tras abrir una pregunta contextual, vuelve a abrirla para usar el resumen actualizado.
 
@@ -134,7 +208,7 @@ El asistente utiliza **solo Gemini Nano** y explica la información disponible d
 
 Sin una cuenta de Google vinculada, la autorización se guarda para tu usuario en este navegador: se mantiene al recargar o cambiar de cartera hasta que la revoques, y no se aplica a otros usuarios ni dispositivos. Para conservarla entre dispositivos, pulsa **Conectar Google**, elige tu cuenta y autoriza la IA. Repite la conexión en cada dispositivo; en instalaciones alojadas, la cuenta de Google debe coincidir con la usada para entrar en Brújula. Este vínculo es independiente de la sincronización de copias cifradas. Al cambiar de cartera se conserva el permiso de cuenta, pero se borra la conversación.
 
-La decisión se guarda en datos privados de aplicación de Google Drive, separada de las copias, y se conserva en caché en el navegador. Brújula comprueba el estado en segundo plano cuando dispone de un token válido; no espera a Drive antes de cada consulta. Los tokens de Google caducan y reconectar puede requerir iniciar sesión. Sin conexión o sin token se usa la última decisión guardada: una revocación en otro dispositivo puede permanecer sin detectar indefinidamente hasta reconectar. Desactivar la IA surte efecto inmediato aquí; si la sincronización está pendiente, reconecta Google y revisa el estado. Si el resultado de una autorización es incierto, usa **Desactivar IA y reintentar la revocación** antes de volver a intentarlo. Desconectar este navegador no revoca el permiso remoto; desactiva primero la IA para revocarlo también en otros dispositivos. Los fallos de almacenamiento se notifican y pueden impedir que una revocación sobreviva a la recarga.
+La decisión se guarda en datos privados de aplicación de Google Drive, separada de las copias, y se conserva en caché en el navegador. Brújula comprueba el estado en segundo plano cuando dispone de un token válido; no espera a Drive antes de cada consulta. Los tokens de Google caducan y reconectar puede requerir iniciar sesión. Sin conexión o sin token se usa la última decisión guardada: una revocación en otro dispositivo puede permanecer sin detectar indefinidamente hasta reconectar. Desactivar la IA surte efecto inmediato aquí; si la sincronización está pendiente, reconecta Google y revisa el estado. Si el permiso local ya no coincide con el historial existente en Drive, reconectar lo revoca de forma segura y conserva la IA desactivada hasta que la vuelvas a autorizar explícitamente. Si el resultado de una autorización es incierto, usa **Desactivar IA y reintentar la revocación** antes de volver a intentarlo. Desconectar este navegador no revoca el permiso remoto; desactiva primero la IA para revocarlo también en otros dispositivos. Los fallos de almacenamiento se notifican y pueden impedir que una revocación sobreviva a la recarga.
 
 El historial del permiso no está cifrado por separado y no contiene datos de la cartera. Está limitado a 1.000 cambios; al alcanzarlos no se sincronizan más cambios y una revocación local queda pendiente.
 
@@ -170,6 +244,8 @@ Cuando Chrome admite las comprobaciones necesarias, Brújula reutiliza la sesió
 El modelo local no se entrena con tu base de datos ni recibe una copia permanente. Para cada pregunta autorizada, Brújula selecciona un resumen acotado de la cartera actual, la conversación y los resultados locales recientes y lo entrega al modelo que se ejecuta localmente. Los resultados recientes pueden haber cambiado: contrástalos con los registros actuales. La IA sigue siendo una explicación educativa que debes revisar. Los requisitos del modelo, privacidad, condiciones y límites de las fuentes están en **Preferencias → Asistente**.
 
 En **Preferencias → Asistente → Fuentes externas**, puedes añadir hasta 12 páginas HTML públicas por HTTPS como fuentes personales. Cada una tiene un nombre y una URL exacta y se guarda en las preferencias privadas de tu cuenta; requiere confirmación propia antes de cada consulta. En la aplicación local/móvil se incluye en la copia cifrada de Google Drive; las cuentas alojadas usan registros privados de Firestore. Brújula lee un extracto acotado y lo entrega al modelo local junto al resumen autorizado de la cartera; el proveedor externo recibe solo la URL de la página y tu IP, nunca posiciones, importes o movimientos. No se admiten PDF, hosts privados, credenciales, localhost ni páginas bloqueadas por CORS.
+
+Las fuentes sugeridas son puntos de partida, no conexiones de datos verificadas. Después de añadir una, usa **Probar lectura** para revisar el extracto disponible; una lectura correcta no garantiza datos completos, actuales ni pertinentes. La página del Valor de Referencia del Catastro es para consulta manual autenticada, no para acceder automáticamente al valor de un inmueble. No introduzcas referencias catastrales, NIF ni credenciales en Brújula.
 
 **Gemini Nano** se ejecuta en la propia ventana del asistente mediante la Prompt API local del navegador, sin fallback de IA en la nube. Cuando Chrome lo descarga, queda en ese perfil y se reutiliza en sesiones posteriores; puede volver a descargarse si se actualiza, se borra el perfil o el navegador libera espacio. Si el modelo se puede descargar pero aún no está instalado, el asistente aparece y Chrome puede descargarlo o prepararlo en la primera consulta con IA autorizada, no al abrir Brújula. La disponibilidad depende de la compatibilidad del navegador, hardware, espacio y estado del modelo, no solo del nombre del navegador. Gemma y Qwen ya no se ofrecen: las preferencias antiguas no pueden activarlos y se conservan las demás preferencias guardadas.
 

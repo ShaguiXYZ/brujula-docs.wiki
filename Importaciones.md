@@ -32,7 +32,9 @@ Si una carga falla de forma inesperada, revisa **Mensajes → Errores de la apli
 
 Cuando ningún proveedor específico reconoce un archivo, Brújula abre **Importación universal**. Los importadores bancarios y las copias de Brújula mantienen su propio flujo. Durante la preparación se muestra lo que se está haciendo y qué viene después, sin inventar porcentajes de avance.
 
-1. **Conecta columnas.** Revisa las sugerencias de fecha, tipo de operación, activo/concepto e importe. Despliega **Detalles de inversión** para unidades, precio, ISIN/símbolo y comisiones. Utiliza **Hoja y fila de cabeceras** si el libro tiene varias hojas o texto introductorio. Introduce el número real de Excel, incluidas las filas vacías: una cabecera en la fila 9 es **9**, no su posición entre las filas no vacías. En CSV se usa la línea original donde comienza cada registro, también si contiene saltos de línea entre comillas. Las incidencias usan esas mismas referencias. **CSV de ejemplo** descarga una pequeña plantilla ficticia: sustituye sus filas, no importes los ejemplos como historial propio.
+Si hay filas introductorias, Brújula propone una posible cabecera y detecta el separador CSV a partir de los primeros registros, aunque el título use otro separador. Comprueba la cabecera y, si no es correcta, elige la hoja y la fila manualmente. Si las columnas no se separan bien, revisa el CSV y vuelve a guardarlo con un separador coherente. Esto no confirma la divisa ni la interpretación de los movimientos.
+
+1. **Conecta columnas.** Revisa las sugerencias de fecha, tipo de operación, activo/concepto e importe. Despliega **Detalles de inversión** para unidades, precio, ISIN/símbolo y comisiones. Las fechas nativas de `.xlsx` se reconocen desde seriales 1900/1904, celdas ISO tipadas y resultados numéricos de fórmulas; las importaciones ISO, DD/MM/AAAA y MM/DD/AAAA existentes no cambian. Los errores de fórmula se rechazan como valores no válidos, nunca como movimientos. Utiliza **Hoja y fila de cabeceras** si el libro tiene varias hojas o texto introductorio. Introduce el número real de Excel, incluidas las filas vacías: una cabecera en la fila 9 es **9**, no su posición entre las filas no vacías. En CSV se usa la línea original donde comienza cada registro, también si contiene saltos de línea entre comillas. Las incidencias usan esas mismas referencias. **CSV de ejemplo** descarga una pequeña plantilla ficticia: sustituye sus filas, no importes los ejemplos como historial propio.
 2. **Dales sentido.** Elige los formatos exactos de fechas y números y asigna cada tipo de operación. Los valores desconocidos no se importan como «Otros» sin avisar: elige un significado o exclúyelos expresamente. Los archivos de efectivo pueden usar un importe con signo o columnas separadas de entradas/salidas positivas. Esos modos crean ingresos/reintegros, no compras ni ventas de valores. Confirma que los importes están en EUR y selecciona la columna de moneda, si existe, para rechazar otras divisas sin convertirlas.
 3. **Revisa e importa.** Contrasta la muestra interpretada con el original. Comprueba los recuentos, las coincidencias de identidad, el destino, el origen y un apodo estable de cuenta. Si hay filas excluidas, debes aceptarlo expresamente antes de importar las válidas. La conciliación opcional tiene su propio apartado plegable. Al confirmar se ejecutan las comprobaciones de guardado y después se muestra el informe.
 
@@ -96,13 +98,25 @@ Selecciona el `.xlsx` original de exportación de la cuenta; cambiar la extensi�
 
 El archivo se analiza localmente en el navegador. La importación conserva el concepto como nombre del movimiento y usa la conciliación de efectivo común descrita abajo.
 
+## Extractos de BBVA · XLSX
+
+Selecciona el informe original `.xlsx`. Brújula reconoce la estructura **Informe BBVA** después de las filas de título y fecha de generación, incluidas sus dos columnas **Divisa**. El libro debe tener una hoja, hasta 50.000 filas físicas y 32 columnas, y no superar 20 MB.
+
+- **Solo efectivo en EUR.** Ambas columnas de divisa deben indicar EUR. Los importes positivos son ingresos; los negativos, reintegros. No se convierten en compras o ventas de valores.
+- **Fecha de operación.** **Fecha** fecha el movimiento; **Fecha valor** se conserva para reconocer reimportaciones.
+- **Descripción y notas.** **Concepto** se usa como nombre; **Movimiento** y **Observaciones** se guardan en la nota del movimiento.
+- **El saldo acumulado no es un cierre.** **Disponible** ayuda a reconocer reimportaciones, pero no inicializa el efectivo esperado ni crea un saldo de cartera.
+- **Sin ID de operación.** Las coincidencias usan ambas fechas, concepto, movimiento, importe firmado, disponible y divisas. Las filas idénticas se conservan según su número de apariciones. Reutiliza el mismo alias de cuenta y prefiere el informe completo.
+
+El informe se procesa localmente en el navegador. El efectivo esperado queda vacío hasta que compruebes e indiques el total actual del origen contable seleccionado.
+
 ## Duplicados y archivos incompletos
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.
 
-Las coincidencias se limitan a la cartera, origen contable, proveedor y referencia de cuenta; no identifican una misma operación entre fuentes diferentes. En el almacenamiento del navegador, una identidad coincidente con datos contradictorios detiene la importación en vez de reemplazar el registro guardado. Revisa los movimientos originales y guardados antes de reintentar.
+Las coincidencias se limitan a la cartera, origen contable, proveedor y referencia de cuenta; no identifican una misma operación entre fuentes diferentes. En escritorio, navegador/móvil y alojado, una identidad coincidente con datos financieros contradictorios detiene la carga afectada en vez de reemplazar el registro guardado u omitirlo como un duplicado normal. Las notas no forman parte de esa comparación y se conservan las guardadas. Revisa los movimientos originales y guardados antes de reintentar. En alojado, los lotes anteriores pueden haberse guardado: revisa el aviso de carga parcial.
 
-En ING y Openbank, si una fila tiene fecha, concepto, tipo e importe coincidentes con un movimiento guardado de la misma cuenta, pero una huella distinta, Brújula pide revisarla antes de guardar. Marca únicamente las filas que quieras incorporar; las demás se omiten, sin modificar los movimientos ni etiquetas existentes. Las identidades exactamente coincidentes siguen omitiéndose automáticamente: un extracto parcial puede ocultar una operación realmente distinta. Si hay más de 500 posibles coincidencias, divide el extracto para revisarlas. Si omites alguna, no se puede conciliar el efectivo esperado en esa carga; revisa el extracto o deja el objetivo vacío.
+En ING, Openbank, Santander y BBVA, si una fila tiene fecha, concepto, tipo e importe coincidentes con un movimiento guardado de la misma cuenta, pero una huella distinta, Brújula pide revisarla antes de guardar. Puede ocurrir, por ejemplo, si Santander o BBVA modifica la fecha valor o el saldo de una operación ya exportada. Marca únicamente las filas que quieras incorporar; las demás se omiten, sin modificar los movimientos ni etiquetas existentes. Las identidades exactamente coincidentes siguen omitiéndose automáticamente: un extracto parcial puede ocultar una operación realmente distinta. Si hay más de 500 posibles coincidencias, divide el extracto para revisarlas. Si omites alguna, no se puede conciliar el efectivo esperado en esa carga; revisa el extracto o deja el objetivo vacío. Las apariciones adicionales de filas bancarias idénticas también requieren revisar que sean movimientos reales antes de continuar.
 
 ## Conciliar el efectivo esperado · opcional
 
@@ -131,6 +145,12 @@ También funciona en carteras con datos previos. Es una conciliación calculada,
 
 Los movimientos pueden haberse guardado aunque falle el cierre; perder la respuesta también puede dejar su estado incierto. Lee el aviso, recarga el efectivo y revisa el registro de saldos antes de continuar. Reimportar el mismo archivo con la misma identidad omite duplicados y solicita una nueva confirmación de conciliación. No borres movimientos válidos ni cambies la referencia para reintentar.
 
+## Registra una compra o venta manual
+
+En el formulario completo **Añadir movimiento**, introduce fecha, origen de cuenta cuando esté disponible, unidades y precio por unidad en EUR. Deja vacío **Importe total**: para una compra o venta con convención bruta de la cuenta, un botón de destellos propone unidades × precio, redondeado a céntimos. Dale el foco o pasa el cursor para consultar el cálculo y actívalo para completar el borrador.
+
+El importe excluye comisiones e impuestos; contrástalo con el extracto y registra los gastos correspondientes por separado. No se propone para otros tipos de movimiento ni para una cuenta con convención neta en esa fecha. Nunca se sustituyen importes introducidos. Son cálculos locales, no estimaciones de IA ni cotizaciones, y aplicarlos no guarda el movimiento. La edición histórica y el alta simplificada del teléfono mantienen la introducción manual del importe.
+
 ## Después de importar
 
 Comprueba los recuentos y la actividad de la cuenta. Si indicaste efectivo esperado, busca **Efectivo esperado comprobado**: el historial guardado y deduplicado debe alcanzar el objetivo al céntimo. Revisa el cierre calculado y los registros anulados en el historial de efectivo. Aplica etiquetas privadas y conserva el informe. Si el origen ya tiene un cierre activo y el historial ya alcanza tu efectivo esperado, Brújula no crea un cierre nuevo ni anula ninguno; el informe indica que el efectivo ya cuadraba. Una corrección no justifica borrar registros originales ajenos al problema.
@@ -142,5 +162,16 @@ Elige **Estado de importación → Solo nuevos** junto al filtro de etiquetas pa
 En pantallas estrechas, los filtros y las herramientas para etiquetar varios movimientos se colocan uno debajo de otro.
 
 Si una importación alojada falla tras guardar algunos lotes, se marcan los lotes confirmados; una respuesta incierta puede haber guardado movimientos sin marca. Si falla el guardado de las marcas, Brújula avisa por separado y los movimientos importados siguen guardados. Revisa la cartera antes de reintentar.
+
+## Recorre el historial por fecha
+
+En listas de al menos 12 movimientos con fechas distintas, **Movimientos** muestra una línea fina a la derecha, sin quitar anchura a los registros, tanto en la vista completa como en la simplificada del teléfono. Su altura acompaña al listado visible sin invadir la cabecera ni la navegación inferior. Las referencias temporales se espacian según la altura disponible.
+
+1. **Acerca el puntero a la propia línea**. Las referencias aparecen sobre una onda translúcida y la fecha bajo el cursor se muestra como un tooltip. Se desvanecen al apartarte: no cambian los registros ni bloquean los botones o las explicaciones que cubren.
+2. **Pulsa o arrastra sobre la línea** con el ratón o el dedo para navegar. Las fechas más recientes están arriba. Los días, meses o años de la onda son informativos, no botones.
+3. **Elige una fecha precisa** con el icono del calendario que aparece en el extremo inferior de la línea al activarla y pulsa **Ir**. Solo se buscan los movimientos de los filtros activos. Si no hay registros ese día, se muestra la fecha disponible más cercana; en un empate, la más reciente.
+4. **Continúa leyendo** hacia abajo con el desplazamiento habitual o **Cargar más**. Tras un salto lejano, **Ver movimientos más recientes** permite volver al bloque anterior. El contador indica qué tramo del resultado se está mostrando.
+
+También puedes enfocar el indicador y usar las flechas, **Inicio** y **Fin**. Los saltos muestran bloques de 40 movimientos en la vista completa o 20 en teléfono, sin dibujar todo el historial previo. No aplican filtros nuevos, no cambian selecciones ni importes y respetan la preferencia del dispositivo de reducir animaciones. Las distancias del navegador representan posiciones entre fechas con registros, no días vacíos.
 
 **Relacionado:** [Carteras y orígenes](Carteras) · [Etiquetas](Etiquetas) · [Ayuda](Ayuda)

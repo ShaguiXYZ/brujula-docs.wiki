@@ -12,6 +12,8 @@ Open **Preferences → Labels**. The catalog has search and twenty-result pages;
 
 > **Next version:** these catalog maintenance improvements are not deployed yet. Your installation may still show the previous catalog.
 
+When you change pages, Brújula returns to the start of the results, below the fixed header.
+
 In **Catalog**, search or filter by economic class, unused labels, labels without a class, or labels linked to rules/assets. Sort by name, transaction count or portfolio count. Each compact row shows its usage and lets you change its economic class directly. Classes apply across your portfolios; **Exclude from planner?** and **Group its monthly payments?** apply only to the active portfolio.
 
 Expand **Usage / planner** for the per-portfolio breakdown and planner switches. For an accessible portfolio, choose **View transactions** to open its filtered transaction list. Annotations retained for portfolios you can no longer access appear only as an aggregate; their portfolio names are not shown.
@@ -102,7 +104,9 @@ With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences
 
 > **Next version:** viewing transactions matching a rule is not deployed yet.
 
-Choose **View transactions** on a name rule to inspect all matching transactions in the active portfolio without applying labels or changing records. Brújula clears the previous transaction filters, searches all history and checks the name and every configured condition, including transactions already labelled. The removable **Rule snapshot** filter keeps the rule as it was when opened; open it again after editing the rule. For a paused rule, the list shows potential matches without resuming it.
+Choose **View matches**, below a name rule's criteria, to inspect matching transactions without changing labels. This read-only action is separate from **Apply to existing**: matches include transactions already labelled, not just those awaiting changes.
+
+Brújula clears previous transaction filters, searches the active portfolio's full history and checks the name together with every configured type, account, amount and date condition. On desktop and phone, **Rule matches** shows the copied pattern and a summary of these conditions. It keeps the rule as it was when opened: open it again after editing. A paused rule shows potential matches without resuming it. You can narrow the results with the transaction filters or use **×** in the rule summary to remove that condition set.
 
 In the rule list, select **Apply to existing** next to a movement-name rule. Brújula finds matching transactions in the active portfolio, shows how many match and how many are missing any of the rule's labels, and asks for confirmation. It only adds missing labels: existing labels are kept. If a transaction already has five labels, the extra labels are skipped and reported. In a linked portfolio, labels are saved in the source portfolios. If the operation is interrupted, apply the rule again: transactions already labelled are not changed twice. Asset links are not included in this action.
 

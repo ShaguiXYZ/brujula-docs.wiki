@@ -30,6 +30,8 @@ Los avisos flotantes usan un fondo ligeramente translúcido cuando es compatible
 
 Las confirmaciones de éxito desaparecen después de unos segundos. Las indicaciones breves, como seleccionar una cartera fuente o una restricción de solo lectura, también desaparecen y pueden cerrarse antes; su temporizador se pausa al situar el puntero encima o enfocar el botón de cierre. Los errores, las operaciones incompletas y otras advertencias importantes permanecen hasta que se cierran, para dar tiempo a actuar.
 
+En escritorio, los avisos flotantes acompañan al menú lateral al plegarlo o desplegarlo, manteniendo una separación clara durante el mismo movimiento suave. Las pantallas estrechas conservan su posición compacta y la preferencia de movimiento reducido del sistema también se aplica a este desplazamiento.
+
 Los recordatorios flotantes opcionales ofrecen una acción discreta **No volver a mostrar** en un pie separado, debajo de los botones principales: la invitación a Google Drive, los recordatorios de reconexión/desbloqueo y los de comprobación de actualizaciones no disponible. Ocultar un recordatorio de Drive no oculta conflictos ni errores de sincronización; el indicador de cuenta y las preferencias siguen mostrando su estado. **Ahora no** descarta la invitación hasta que recargues.
 
 Los avisos de nuevas versiones ofrecen **No recordar esta versión**, de modo que una versión posterior pueda anunciarse. Los resultados temporales de operaciones, las explicaciones de acciones bloqueadas, los conflictos/errores de sincronización y el progreso de actualización/reinicio no permiten ocultarse permanentemente.
@@ -51,7 +53,7 @@ El panel translúcido conserva hasta 120 muestras en memoria y muestra las 12 m�
 
 ## ¿Qué se conserva al recargar?
 
-En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. Elige **Todo el historial** en Movimientos para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
+En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. En la vista completa de Movimientos, las fechas predeterminadas aparecen bajo los controles de búsqueda; las demás selecciones se muestran entre los filtros activos. Elige **Todo el historial** para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
 
 Cuando Brújula detecta un formulario sin terminar, una importación pendiente o una operación compatible en curso, el navegador puede avisar antes de recargar o salir. Elige permanecer en la página y guarda o termina la operación. El navegador decide el texto y puede no mostrar el aviso, especialmente en móviles o ante un cierre brusco; el aviso no guarda los cambios. No se detectan todas las selecciones temporales de pantalla, así que guarda el trabajo importante antes de salir.
 
@@ -62,6 +64,8 @@ En pantallas amplias, la lista conserva sus columnas y permite que los detalles 
 Al cambiar de página en una lista paginada, Brújula vuelve al inicio de sus resultados y sitúa el foco allí, indicando la página actual. Las listas que ofrecen **Cargar más** añaden elementos sin volver al principio.
 
 ## Una operación ha fallado
+
+En **Mensajes**, los recuentos por tipo corresponden al estado de lectura seleccionado y solo incluyen los registros cargados. Si falla una fuente, la bandeja avisa de que puede estar incompleta; utiliza el reintento correspondiente en lugar de suponer que está vacía.
 
 1. Lee el error y cualquier aviso sobre progreso guardado.
 2. Conserva el borrador y los archivos originales.
@@ -75,7 +79,7 @@ Nunca envíes contraseñas, extractos originales ni copias en un informe públic
 
 En **Mensajes → Errores de la aplicación**, cada aviso ofrece **Copiar resumen seguro** para una primera consulta. Solo contiene la categoría del evento, la clase de error, la pantalla y la hora, además de categorías acotadas de importación cuando corresponda.
 
-Los nuevos avisos guardados localmente también pueden ofrecer **Diagnóstico técnico local**, cerrado inicialmente. Ábrelo para revisar la versión, la familia del navegador, el entorno, la sección de Preferencias cuando corresponda y las posiciones disponibles en el código generado de la aplicación. Hasta cinco clics, cambios o envíos de formulario genéricos de los dos minutos anteriores aportan contexto, no una prueba de la causa. No se registran valores de campos ni interacciones con contraseñas.
+Los nuevos avisos guardados localmente también pueden ofrecer **Diagnóstico técnico local**, cerrado inicialmente. Ábrelo para revisar la versión, el identificador de compilación cuando esté disponible, la familia del navegador, el entorno, la sección de Preferencias cuando corresponda y las posiciones disponibles en el código generado de la aplicación. Hasta cinco clics, cambios o envíos de formulario genéricos de los dos minutos anteriores aportan contexto, no una prueba de la causa. No se registran valores de campos ni interacciones con contraseñas.
 
 Elige **Copiar diagnóstico técnico** solo si quieres compartir ese contexto adicional. Se captura al producirse el fallo, no al leer o copiar el aviso, y permanece en este navegador; no se envía automáticamente a administradores ni se incluye en las copias financieras. Ninguna copia contiene el texto original del error, la traza completa, URLs, rutas locales, credenciales, datos financieros ni identidades.
 

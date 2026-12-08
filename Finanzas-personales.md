@@ -12,6 +12,10 @@ Despliega **Previsión de efectivo · Compromisos previstos** y añade un pago o
 
 El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la previsión; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
+En un concepto mensual, deja vacío **Día del mes** para mostrar un botón de destellos que propone el día de **Próxima fecha**. Revisa su explicación y actívalo para completar el borrador. Cambiar la fecha nunca sustituye un día introducido. Por ejemplo, una fecha de febrero en día 28 no determina si el contrato corresponde al 28, 29, 30 o 31: conserva el día recurrente real. La propuesta se calcula localmente, sin IA ni consultas externas, y no guarda el concepto.
+
+Los totales de 30/90 días también incluyen estimaciones de préstamos activadas expresamente en [Patrimonio](Patrimonio). No registres otra vez esas cuotas como conceptos manuales. Las estimaciones suponen condiciones constantes; una fecha vencida de préstamo activo deja la previsión no disponible hasta revisarla. La conciliación manual vincula un registro del préstamo con un movimiento bancario existente sin duplicar su cargo; no actualiza automáticamente la próxima fecha prevista.
+
 ## Planifica mes a mes
 
 La pestaña **Planificador mensual** muestra un calendario de 12 meses del año que elijas. Cada mes indica el gasto medio, la inversión media y los ingresos medios, las tres etiquetas donde más dinero se va, el margen previsto (ingresos − gasto − inversión neta) y una barra que compara su gasto con el del mes más caro del año. Los meses ya vividos muestran además lo que ocurrió, cómo se compara con la media, en qué se gastó más y sus mayores salidas de dinero; los meses futuros muestran las mayores salidas del mismo mes en años anteriores. Si una lista tiene más de tres registros, pulsa **Ver lista** para consultarla en un diálogo; estas selecciones no incluyen necesariamente todos los movimientos del mes. Los ingresos incluyen los dividendos, que se indican aparte. Si un mes no tiene movimientos clasificados, se estima con las entradas y salidas de efectivo sin clasificar y se marca con ~; asignar una clase económica a las etiquetas da cifras exactas.
@@ -55,6 +59,8 @@ La comparación usa el mismo tramo del calendario del periodo anterior, no el mi
 Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por lo que los importes por etiqueta no se deben sumar. El porcentaje se calcula sobre el **Gasto del periodo**, que cuenta cada movimiento una sola vez. Si las clases económicas todavía se están cargando o no se pueden leer, Brújula no adivina: muestra todas las salidas como **Salidas sin clasificar** y lo indica con un aviso. **Ver en Movimientos** abre la lista con ese periodo y etiqueta aplicados; en **Análisis del periodo** puedes ordenar el desglose por volumen, flujo neto absoluto, número de movimientos o nombre.
 
 ## Corrige el efectivo disponible
+
+Consulta el [cierre diario de efectivo](Carteras#consulta-el-cierre-diario-de-efectivo) de la cartera activa en **Movimientos**.
 
 Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
 

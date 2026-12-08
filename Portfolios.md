@@ -20,13 +20,30 @@ Deletion removes its transactions and associated data and cannot be undone. Expo
 
 ## Choose a transaction period
 
-In **Transactions → Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month.
+In **Transactions**, use the primary search bar for names, ISINs, types, accounts or labels; switch the search mode beside it, then open **Filters** for movement types and dates. Labels and recent import status remain together in a compact secondary panel, so every combination stays visible without hiding the transaction list. On narrow screens, search spans the full row and each advanced filter uses the available width. The current result count stays next to the controls.
 
-Preset periods advance with the calendar, including after a reload; edit either date to use a fixed custom range. Older saved ranges without a known preset remain fixed. By default, Transactions shows **Year to date**, from 1 January through today. **Clear filters** removes all other transaction filters and restores that default period, while **All history** removes only the date bounds. If the selected period has no transactions but earlier records exist, the empty list offers **Show all history** to switch to the full period in one step. From 1–15 January, the optional **Show last 12 months** action provides a longer view without changing your selection automatically.
+In **Filters**, choose a **Period** or enter dates directly. Options include the current month, the previous complete month, the last 3, 6, 12 or 24 calendar months, and all history. The current month counts as one month and the range ends today, except for the previous complete month. Preset periods advance with the calendar, including after a reload; edit either date to use a fixed custom range. Older saved ranges without a known preset remain fixed. By default, Transactions shows **Year to date**, from 1 January through today. **Clear all** removes all transaction filters and restores that default period; **All history** removes only the date bounds. Individual labels can be removed from chips, and **Clear labels** removes only label filtering. If the selected period has no transactions but earlier records exist, the empty list offers **Show all history** to switch to the full period in one step. From 1–15 January, the optional **Show last 12 months** action provides a longer view without changing your selection automatically.
 
 In search, **Exact phrase** matches the consecutive text without regard to letter case. Choose **All words** to require every space-separated term, even in a different order or across different fields: asset, ISIN, type, provider, account or labels. Each term can match part of a field. Search combines with filters and also affects analysis and selecting filtered transactions. The mode is retained during the portfolio's session; a new session starts in exact-phrase mode.
 
 In **Transactions** and **Summary → Recent transactions**, **Cash amount** shows `+` for money in and `−` for money out, accounting for fees and taxes according to the account's gross or net convention. Zero has no sign, and `—` means the cash impact is unknown.
+
+Month changes are marked within the first visible row's date, for example **JAN 2026 · 16**, without extra headings, rows or spacing. The actual day is retained: this means the start of a month in the displayed list, not necessarily its first calendar day. The same cue follows filters and continued loading in transaction widgets and related-movement lists; planner lists keep their compact dates.
+
+## Read the daily cash close
+
+The quiet second line below each cash amount shows **Close**, the calculated cash at the end of that transaction's day, in **EUR**. It is not the balance immediately after that individual transaction. All rows on the same day share the same close, including in the simplified phone view; search, filters and the five-row recent list do not reduce the history used.
+
+The same line appears in recent-transaction widgets. It always refers to the **active portfolio**, including its independent origins in combined snapshots or linked portfolios; it is not a label subtotal. The monthly planner and goal-related movements do not show this close.
+
+- A reconciliation applies on its **effective date**, not the day it was entered. It already includes that entire day; only later transactions are added using its gross/net convention. Voided reconciliations are ignored.
+- Before an applicable reconciliation, **Relative** means accumulation from an estimated EUR 0. A later close is never used to invent an earlier balance. Import-derived opening balances and closes remain calculated, not independently verified bank balances.
+- In a linked or multi-origin portfolio, each recorded origin follows its own effective closes before the amounts are added. If an origin has no applicable close, the combined amount remains **Relative**. Unrecorded history cannot be reconstructed.
+- `—` replaces the close for future dates, unavailable history or sources, unknown cash flows, or unsafe totals. A later effective close can resolve earlier unknown flows from that date onward.
+
+Focus or tap the secondary line's information control for the calculation and its limitations. This uses saved records only: it is neither a live bank lookup nor the value of your investments.
+
+Read it as **liquidity, not income, spending or return**. Purchases reduce cash and sales increase it; a free securities receipt adds no cash. Transfers between your own recorded accounts cancel in the total only when both sides have been recorded, apart from any fees. Different posting dates can leave a temporary cash gap. A reconciliation can change the calculated balance without creating income or a transaction.
 
 ## Add or edit a transaction
 

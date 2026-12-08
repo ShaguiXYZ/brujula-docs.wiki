@@ -30,6 +30,8 @@ Floating notices use a subtle translucent background where supported; they remai
 
 Success confirmations disappear after a few seconds. Brief guidance, such as selecting a source portfolio or a read-only restriction, also disappears but can be dismissed sooner; its timer pauses while you hover over it or focus its close button. Errors, incomplete operations and other important warnings remain until dismissed so you have time to act.
 
+On desktop, floating notices follow the sidebar as it collapses or expands, keeping a clear gap throughout the same smooth movement. Narrow screens retain their compact placement, and your system's reduced-motion preference also applies to this movement.
+
 Optional floating reminders offer a discreet **Don't show again** action in a separate footer below the main buttons: the Google Drive invitation, reconnect/unlock reminders and unavailable update-check reminders. Hiding a Drive reminder does not hide synchronization conflicts or errors; the account badge and settings still show its state. **Not now** dismisses the invitation until you reload.
 
 Available-update notices offer **Don't remind for this version**, so a later release can still be announced. Temporary operation results, explanations of blocked actions, synchronization conflicts/errors and update/restart progress do not offer permanent hiding.
@@ -51,7 +53,7 @@ The translucent panel keeps at most 120 samples in memory and shows the 12 slowe
 
 ## What survives a refresh?
 
-Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. Date-period controls default to **Year to date** (1 January through today), unless a saved choice is restored. Choose **All history** in Transactions to include earlier records; around New Year, a longer period can give a more useful view.
+Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. Date-period controls default to **Year to date** (1 January through today), unless a saved choice is restored. In the full Transactions view, the default dates appear below the search controls; other date selections appear among the active filters. Choose **All history** to include earlier records; around New Year, a longer period can give a more useful view.
 
 When Brújula detects an unfinished form, a pending import or a supported operation in progress, the browser may warn before reloading or leaving. Choose to stay and save or finish the operation. The browser controls the wording and may not show the warning, especially on mobile or when the app is closed abruptly; it does not save work for you. Not all transient screen selections are detected, so save important work before leaving.
 
@@ -62,6 +64,8 @@ The Transactions list keeps its columns on wider screens and lets long asset det
 When you change pages in a paginated list, Brújula returns to the start of its results and focuses them with the current page identified. Lists with **Load more** append items without returning to the start.
 
 ## An operation failed
+
+In **Messages**, type counts reflect the selected read status and only the records loaded so far. If a source fails, the inbox warns that its contents may be incomplete; use the corresponding retry action instead of assuming it is empty.
 
 1. Read the inline error and any saved-progress warning.
 2. Keep the current draft and original files.
@@ -75,7 +79,7 @@ Never send passwords, raw statements or backups in a public report. Do not promi
 
 In **Messages → Application errors**, each notice offers **Copy safe summary** for an initial enquiry. It contains only the event category, error class, screen and time, plus bounded import categories when applicable.
 
-New locally saved notices can also offer **Local technical diagnostic**, initially collapsed. Open it to review the captured app version, browser family, runtime, Settings section when relevant, and available positions in the generated application bundle. Up to five generic clicks, changes or form submissions from the preceding two minutes provide context, not proof of the cause. No field values or password interactions are recorded.
+New locally saved notices can also offer **Local technical diagnostic**, initially collapsed. Open it to review the captured app version, build identifier when available, browser family, runtime, Settings section when relevant, and available positions in the generated application bundle. Up to five generic clicks, changes or form submissions from the preceding two minutes provide context, not proof of the cause. No field values or password interactions are recorded.
 
 Choose **Copy technical diagnostic** only if you want to share that extra context. It is captured when the failure occurs, not when you read or copy the notice, and stays in this browser; it is not automatically sent to administrators or included in financial backups. Neither copy includes the original error text, raw stack, URLs, local paths, credentials, financial data or user identity.
 

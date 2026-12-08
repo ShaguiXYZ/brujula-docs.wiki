@@ -32,7 +32,9 @@ If an import fails unexpectedly, check **Messages → Application errors** and s
 
 When no dedicated provider recognizes a file, Brújula opens **Universal import**. Existing bank importers and Brújula backups keep their own workflow. File preparation shows the work in progress and what follows; it does not invent a completion percentage.
 
-1. **Connect columns.** Check the suggested date, operation type, asset/description and amount. Expand **Investment details** for units, unit price, ISIN/ticker and fees. Use **Sheet and header row** when an Excel workbook contains several sheets or introductory text. Enter the actual Excel row number, including blank rows: a header on row 9 is **9**, not its position among non-empty rows. CSV uses the original line where each record starts, including quoted multiline records. Review issues use the same source references. **Example CSV** downloads a small fictional starting template: replace its rows, do not import the examples as your own history.
+For introductory rows, Brújula suggests a likely header and detects the CSV separator from the first records, even if the title uses a different separator. Check the suggested header and select the sheet and row yourself if necessary. If columns are not separated correctly, check the CSV and save it again with a consistent separator. This does not confirm the currency or transaction interpretation.
+
+1. **Connect columns.** Check the suggested date, operation type, asset/description and amount. Expand **Investment details** for units, unit price, ISIN/ticker and fees. Native `.xlsx` dates are recognized from 1900/1904 serial cells, typed ISO date cells and numeric formula results; existing ISO, DD/MM/YYYY and MM/DD/YYYY imports remain unchanged. Formula errors are rejected as invalid values rather than converted into a transaction. Use **Sheet and header row** when an Excel workbook contains several sheets or introductory text. Enter the actual Excel row number, including blank rows: a header on row 9 is **9**, not its position among non-empty rows. CSV uses the original line where each record starts, including quoted multiline records. Review issues use the same source references. **Example CSV** downloads a small fictional starting template: replace its rows, do not import the examples as your own history.
 2. **Give them meaning.** Choose the exact date and decimal formats, then assign each operation type. Unknown values are not silently imported as “Other”; choose a meaning or explicitly exclude them. Cash-only files can use a signed amount or separate positive income/outgoing columns. Those modes create income/withdrawals, not security purchases or sales. Confirm that amounts are in EUR; select a currency column when present so non-EUR rows are rejected rather than converted.
 3. **Review & import.** Compare the interpreted sample with the original. Check valid/excluded counts, identity matches, the destination, account origin and a stable source-account nickname. Excluded rows need explicit acknowledgement before valid rows can be imported. Optional cash reconciliation remains under its own expandable heading. The existing storage checks run on confirmation, then the import report explains the result.
 
@@ -96,13 +98,25 @@ Choose the original `.xlsx` account export; renaming another file does not conve
 
 The file is processed locally in your browser. The concept is retained as the transaction name; use the shared cash-reconciliation guidance below.
 
+## BBVA account statements · XLSX
+
+Choose the original `.xlsx` report. Brújula recognizes the **Informe BBVA** layout after its title and report-date rows, including its two **Divisa** columns. It requires one worksheet, no more than 50,000 physical rows or 32 columns, and a file no larger than 20 MB.
+
+- **Cash movements in EUR only.** Both currency columns must be EUR. Positive amounts become income; negative amounts become withdrawals. These are not security purchases or sales.
+- **Operation date.** **Fecha** dates the movement. **Fecha valor** is retained to identify reimports.
+- **Descriptions and notes.** **Concepto** is the transaction name. **Movimiento** and **Observaciones** are saved as its note.
+- **Running balance is not a closing balance.** **Disponible** helps identify reimports; it does not prefill expected cash or create a portfolio balance.
+- **No transaction ID.** Matches use both dates, concept, movement, signed amount, available balance and currency. Identical rows are kept separately by occurrence count. Reuse the same account nickname and prefer the complete report.
+
+The report is processed locally in your browser. Expected cash stays blank until you verify and enter the current total for the selected account origin.
+
 ## Duplicates and incomplete files
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
 
-Matching is scoped to the portfolio, account origin, provider and account reference; it does not identify the same operation across different sources. On browser storage, a matching identity with conflicting data stops the import rather than replacing the saved record. Review the original and saved transactions before retrying.
+Matching is scoped to the portfolio, account origin, provider and account reference; it does not identify the same operation across different sources. On desktop, browser/mobile and hosted storage, a matching identity with conflicting financial data stops the affected batch rather than replacing the saved record or skipping it as an ordinary duplicate. Notes are not part of that comparison, and saved notes are retained. Review the original and saved transactions before retrying. On hosted storage, earlier batches may already have been saved: review the partial-import warning.
 
-For ING and Openbank, a row with the same date, description, type and amount as a saved transaction in the same account, but a different source fingerprint, is presented for review before saving. Select only rows you want to import; the others are skipped without changing existing transactions or labels. Exact identity matches are still skipped automatically: a partial statement can hide a genuinely separate operation. If there are more than 500 possible matches, split the statement for review. If you skip any, expected-cash reconciliation cannot run for that import; review the statement or leave the target empty.
+For ING, Openbank, Santander and BBVA, a row with the same date, description, type and amount as a saved transaction in the same account, but a different source fingerprint, is presented for review before saving. For example, Santander or BBVA may amend an exported operation's value date or running balance. Select only rows you want to import; the others are skipped without changing existing transactions or labels. Exact identity matches are still skipped automatically: a partial statement can hide a genuinely separate operation. If there are more than 500 possible matches, split the statement for review. If you skip any, expected-cash reconciliation cannot run for that import; review the statement or leave the target empty. Additional identical bank rows also require checking that they represent real movements before continuing.
 
 ## Reconcile expected cash · optional
 
@@ -131,6 +145,12 @@ This works in an existing portfolio too. It is a calculated reconciliation, not 
 
 Transactions may already have been saved even if the cash close failed, or a lost response may leave its status uncertain. Read the warning, reload cash and inspect the balance log before continuing. Reimporting the same file with the same identity skips duplicates and asks for a fresh reconciliation confirmation. Do not delete valid transactions or change the account reference to retry.
 
+## Enter a purchase or sale manually
+
+In the full **Add transaction** form, enter the date, account origin when available, units and price per unit in EUR. Leave **Total amount** empty: for a purchase or sale using a gross account convention, a sparkle button proposes units × price, rounded to cents. Focus or hover over it to read the calculation, then activate it to fill the draft.
+
+The amount excludes fees and taxes; check it against the statement and record applicable charges separately. No proposal is offered for other transaction types or an account using a net convention at that date. Entered amounts are never replaced. Suggestions are local calculations, not AI estimates or quotes, and applying one does not save the transaction. Historical editing and the simplified phone entry retain manual amount entry.
+
 ## After importing
 
 Check transaction counts and account activity. When you provided expected cash, look for **Expected cash verified**: the saved, deduplicated history must reach the target to the cent. Review the calculated close and any voided records in the cash log. Apply private labels and retain the import report. If the origin already has an active closing and the history already reaches your expected cash, Brújula creates no new closing and voids none; the report says the cash already matched. A correction does not justify deleting unrelated original records.
@@ -142,5 +162,16 @@ Choose **Import status → New only** next to the label filter to find marked re
 On narrow screens, the filters and bulk labelling tools stack vertically.
 
 If a hosted import fails after some batches were saved, confirmed batches are marked; an uncertain response may have saved transactions without a mark. If saving marks fails, Brújula warns separately and the imported transactions remain saved. Check the portfolio before retrying.
+
+## Browse history by date
+
+For lists of at least 12 transactions with distinct dates, **Transactions** shows a fine line on the right without narrowing the records, in both the full view and the simplified phone view. Its height follows the visible list without covering the header or bottom navigation. Temporal references are spaced to suit the available height.
+
+1. **Move the pointer close to the line itself**. References appear along a translucent wave, with a tooltip for the date under the cursor. They fade as you move away: they neither change the records nor block buttons or explanations underneath.
+2. **Click or drag on the line** with a mouse or finger to navigate. Newest dates are at the top. The wave's days, months or years are informative, not buttons.
+3. **Choose a precise date** using the calendar icon that appears at the lower end of the line when activated, then select **Go**. Only transactions matching your active filters are considered. If that day has no entries, the closest available date is shown; ties prefer the newer date.
+4. **Keep reading** downwards using normal scrolling or **Load more**. After a distant jump, **View newer transactions** returns to the preceding block. The counter identifies the portion of the result currently displayed.
+
+You can also focus the indicator and use arrow keys, **Home** and **End**. Jumps show blocks of 40 transactions in the full view or 20 on phone, without rendering the entire preceding history. They do not add filters or change selections or amounts, and respect your device's reduced-motion preference. Navigator distances represent positions among dates with entries, not empty calendar days.
 
 **Related:** [Portfolios and origins](Portfolios) · [Labels](Labels) · [Help](Help)

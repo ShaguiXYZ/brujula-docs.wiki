@@ -20,13 +20,30 @@ La eliminación borra sus movimientos y datos asociados y no se puede deshacer. 
 
 ## Elige un periodo de movimientos
 
-En **Movimientos → Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo.
+En **Movimientos**, usa la barra principal para buscar nombre, ISIN, tipo, proveedor, cuenta o etiqueta; cambia el modo junto a ella y abre **Filtros** para tipos y fechas. Etiquetas y estado de importación quedan juntos en un bloque secundario compacto, de modo que todas las combinaciones siguen visibles sin esconder la lista. En pantallas estrechas, la búsqueda ocupa una fila completa y los filtros avanzados usan el ancho disponible; el contador permanece junto a los controles.
 
-Los periodos predefinidos avanzan con el calendario, también al recargar; modifica una fecha para usar un intervalo personalizado fijo. Los intervalos antiguos sin un periodo conocido permanecen fijos. Por defecto, Movimientos muestra **En lo que va de año**, desde el 1 de enero hasta hoy. **Limpiar filtros** elimina el resto de filtros de movimientos y restablece ese periodo por defecto; **Todo el historial** elimina solo las fechas. Si el periodo elegido no tiene movimientos pero existen registros anteriores, la lista vacía ofrece **Ver todo el historial** para cambiar al periodo completo en un paso. Del 1 al 15 de enero puedes elegir **Ver últimos 12 meses** para obtener más contexto, sin cambios automáticos de selección.
+En **Filtros**, elige un **Periodo** o introduce las fechas directamente. Puedes seleccionar el mes en curso, el mes anterior completo, los últimos 3, 6, 12 o 24 meses de calendario, o todo el historial. El mes en curso cuenta como uno y el intervalo termina hoy, salvo para el mes anterior completo. Los periodos predefinidos avanzan con el calendario, también al recargar; modifica una fecha para usar un intervalo personalizado fijo. Los intervalos antiguos sin un periodo conocido permanecen fijos. Por defecto, Movimientos muestra **En lo que va de año**, desde el 1 de enero hasta hoy. **Limpiar todo** elimina el resto de filtros y restablece ese periodo; **Todo el historial** elimina solo las fechas. Puedes quitar etiquetas individuales desde sus chips o usar **Limpiar etiquetas**. Si el periodo elegido no tiene movimientos pero existen registros anteriores, la lista vacía ofrece **Ver todo el historial** para cambiar al periodo completo en un paso. Del 1 al 15 de enero puedes elegir **Ver últimos 12 meses** para obtener más contexto, sin cambios automáticos de selección.
 
 En la búsqueda, **Frase literal** busca el texto seguido, sin distinguir mayúsculas. Cambia a **Todas las palabras** para exigir cada término, separado por espacios, aunque aparezcan en distinto orden o en campos diferentes: activo, ISIN, tipo, proveedor, cuenta o etiquetas. Cada término puede coincidir con una parte del campo. Se combina con los filtros y afecta también al análisis y la selección de movimientos filtrados. El modo se conserva durante la sesión de esa cartera; al iniciar una sesión nueva se usa la frase literal.
 
 En **Movimientos** y en **Resumen → Últimos movimientos**, **Efectivo** muestra `+` para las entradas y `−` para las salidas, con las comisiones e impuestos según el criterio bruto o neto de la cuenta. El cero no lleva signo y `—` indica que no se conoce el efecto en efectivo.
+
+Los cambios de mes se marcan dentro de la fecha de la primera fila visible, por ejemplo **ENE 2026 · 16**, sin añadir cabeceras, filas ni separaciones. Se conserva el día real: indica dónde empieza un mes en la lista mostrada, no necesariamente su primer día de calendario. La misma señal respeta los filtros y la carga continuada en los widgets y las listas de movimientos relacionados; el planificador conserva sus fechas compactas.
+
+## Consulta el cierre diario de efectivo
+
+La segunda línea discreta bajo cada importe muestra **Cierre**, el efectivo calculado al final del día del movimiento, en **EUR**. No es el saldo inmediatamente posterior a esa operación concreta. Todas las filas del mismo día comparten cierre, también en la vista simplificada del teléfono; la búsqueda, los filtros y los cinco últimos movimientos no recortan el historial utilizado.
+
+La misma línea aparece en los widgets de últimos movimientos. Siempre corresponde a la **cartera activa**, incluidos los orígenes independientes de carteras combinadas o linkadas; no es un subtotal por etiqueta. El planificador mensual y los movimientos relacionados con objetivos no muestran este cierre.
+
+- Una conciliación se aplica en su **fecha efectiva**, no el día en que se registra. Ya incluye todo ese día; solo se añaden los movimientos posteriores con su criterio bruto/neto. Se ignoran las conciliaciones anuladas.
+- Antes de una conciliación aplicable, **Relativo** indica un acumulado desde 0 EUR estimados. Nunca se usa un cierre posterior para inventar un saldo anterior. Las aperturas y cierres derivados de importaciones siguen siendo calculados, no saldos bancarios verificados de forma independiente.
+- En una cartera linkada o con varios orígenes, cada origen registrado respeta sus propios cierres efectivos antes de sumar los importes. Si falta un cierre aplicable en algún origen, el total sigue siendo **Relativo**. No se puede reconstruir el historial no registrado.
+- El cierre se sustituye por `—` en fechas futuras, ante historial o fuentes no disponibles, flujos desconocidos o totales fuera de los límites seguros. Un cierre efectivo posterior puede resolver los flujos anteriores desconocidos desde su propia fecha.
+
+Enfoca o pulsa el control informativo de esa segunda línea para consultar el cálculo y sus límites. Solo usa registros guardados: no es una consulta bancaria en directo ni el valor de tus inversiones.
+
+Interprétalo como **liquidez, no como ingresos, gastos o rentabilidad**. Las compras reducen el efectivo y las ventas lo aumentan; una recepción gratuita de títulos no aporta efectivo. Las transferencias entre tus propias cuentas registradas se compensan en el total solo cuando constan ambos lados, salvo las comisiones. Si tienen fechas distintas, puede aparecer un desfase temporal de efectivo. Una conciliación puede cambiar el saldo calculado sin crear ingresos ni movimientos.
 
 ## Añade o edita un movimiento
 

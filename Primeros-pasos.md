@@ -12,15 +12,23 @@ Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari.
 4. En iPhone o iPad, abre **Compartir** en Safari y elige **Añadir a pantalla de inicio**.
 5. En Windows o macOS, instálala desde la barra de direcciones o el menú del navegador.
 
+En **Preferencias → General**, abre **Ver instrucciones** para consultar los pasos de tu dispositivo. El botón **Instalar** aparece ahí solo cuando el navegador ofrece la instalación.
+
 Tras la primera carga completa, la aplicación instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina la base local de ese dispositivo.
 
 Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
 
 Para identificar la aplicación que tienes abierta, entra en **Preferencias → General** y pulsa **Ver información** en **Acerca de Brújula**. El diálogo muestra la versión, la edición y, cuando se ha incluido al compilar, un identificador abreviado de compilación. **No disponible** significa que no se proporcionó ese identificador; no indica un fallo de actualización. En un teléfono, entra primero en **Más → Abrir vista completa**.
 
+### Elige la apariencia
+
+Abre **Preferencias → General → Tema**, o **Más → Tema** en la vista de teléfono. **Sistema** es la opción predeterminada cuando no has seleccionado un tema: sigue la preferencia clara u oscura que comunica tu navegador o dispositivo y se actualiza automáticamente cuando cambia, sin recargar. Elige **Claro** u **Oscuro** para mantener una apariencia fija; se conserva cualquier selección explícita anterior.
+
+La opción guardada **Sistema** sigue siendo automática cuando se incluye en una copia restaurada: cada dispositivo utiliza su propia apariencia, sin heredar el color que tenía el otro.
+
 ## 2. Sincroniza cada dispositivo de forma privada
 
-Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Continuar con Google** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. Con la frase recordada y el acceso vigente, la sincronización es automática durante la misma sesión de página. Después de recargar, volver a abrir o caducar el acceso, pulsa **Reconectar con Google** para reanudarla. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
+Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Configurar copia** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. Con la frase recordada y el acceso vigente, la sincronización es automática durante la misma sesión de página. Después de recargar, volver a abrir o caducar el acceso, pulsa **Reconectar con Google** para reanudarla. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
 
 Para trasladar una cartera existente a la aplicación unificada, exporta una copia JSON de Brújula desde la versión local o alojada anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia antigua. Las instantáneas existentes de Drive contienen el formato SQLite anterior y el navegador no puede restaurarlas automáticamente; conserva la instalación antigua hasta comprobar la migración JSON.
 
@@ -38,7 +46,7 @@ En las listas de datos, un resaltado discreto sigue al ratón o al foco del tecl
 
 ## 5. Lee el Resumen de un vistazo
 
-**Resumen → Resumen** es la pantalla de inicio y no tiene secciones plegadas. Bajo tu patrimonio total agrupa todo en dos categorías: **Mercado** (composición por valor de mercado o coste, posiciones abiertas, evolución histórica si está cargada y actividad de compra; solo aparece si tienes actividad de mercado) y **Movimientos** (entradas, salidas y flujo neto de efectivo del mes frente a los mismos días del mes anterior, gráfico de seis meses, etiquetas con mayor gasto de los últimos tres meses —sin inversión ni traspasos propios— y tus últimos registros). Una franja final de **Estado de los datos** muestra la cobertura de cotizaciones, los movimientos etiquetados y las ventas por revisar. Las cifras del mes son flujos de efectivo, no ahorro, y un bloque vacío explica qué falta en lugar de mostrar ceros.
+**Resumen → Resumen** es la pantalla de inicio y no tiene secciones plegadas. Bajo tu patrimonio total agrupa todo en dos categorías: **Mercado** (composición por valor de mercado o coste, posiciones abiertas, evolución histórica si está cargada y actividad de compra; solo aparece si tienes actividad de mercado) y **Movimientos** (entradas, salidas y flujo neto de efectivo del mes frente a los mismos días del mes anterior, gráfico de seis meses, etiquetas con mayor gasto de los últimos tres meses —sin inversión ni traspasos propios— y tus últimos registros). El gráfico de compras conserva visibles los seis meses en pantallas estrechas con valores compactos; los importes exactos siguen disponibles al enfocar o pasar el ratón, y la referencia de media permanece separada de las barras. Una franja final de **Estado de los datos** muestra la cobertura de cotizaciones, los movimientos etiquetados y las ventas por revisar. Las cifras del mes son flujos de efectivo, no ahorro, y un bloque vacío explica qué falta en lugar de mostrar ceros.
 
 En los gráficos que ofrecen detalles, pasa el ratón por una barra o punto —o desplaza el foco del teclado hasta él— para consultar su fecha o periodo y valor. Las leyendas y notas cercanas explican cada serie; los datos ausentes no se completan.
 
@@ -55,11 +63,15 @@ La próxima versión incorpora automáticamente una vista más sencilla en panta
 | **Añadir** | Registrar un gasto/retirada o ingreso/entrada con importe, concepto y fecha. Elegir el origen de la cuenta cuando haya varios. |
 | **Más** | Abrir la cartera resumida a coste, los mensajes, el tema, las copias o la aplicación completa. |
 
+La lista de movimientos muestra el periodo y el número de resultados en el idioma seleccionado.
+
 ![Inicio para teléfono con cifras ficticias de efectivo y navegación fija Inicio, Movimientos, Añadir y Más](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/phone-home-en.png)
 
 *Vista de teléfono en inglés, con datos ficticios de demostración. El efectivo calculado no es una consulta al saldo bancario.*
 
 Entra en **Más → Abrir vista completa** para importar extractos, registrar inversiones, clasificar, conciliar y utilizar análisis avanzados. En un teléfono, el botón **Vista móvil** de la cabecera completa recupera el diseño sencillo. La elección se recuerda en el navegador actual, sin sincronizarla con otros dispositivos.
+
+Cuando las pestañas no caben, un borde difuminado indica que hay más en esa dirección. Desliza o desplaza horizontalmente para verlas; con el teclado, usa las flechas, Inicio o Fin.
 
 Detalles importantes:
 

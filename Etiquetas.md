@@ -12,6 +12,8 @@ Abre **Preferencias → Etiquetas**. El catálogo ofrece búsqueda y páginas de
 
 > **Próxima versión:** estas mejoras de mantenimiento del catálogo aún no están desplegadas. Tu instalación puede seguir mostrando el catálogo anterior.
 
+Al cambiar de página, Brújula vuelve al inicio de los resultados, por debajo de la cabecera fija.
+
 En **Catálogo**, busca o filtra por clase económica, etiquetas sin movimientos, etiquetas sin clase o etiquetas vinculadas a reglas/activos. Ordena por nombre, número de movimientos o número de carteras. Cada fila compacta muestra su uso y permite cambiar directamente la clase económica. Las clases se aplican en todas tus carteras; **¿Excluir del planificador?** y **¿Agrupar sus pagos mensualmente?** solo afectan a la cartera activa.
 
 Despliega **Uso / planificador** para consultar el desglose por cartera y los controles del planificador. En una cartera disponible, pulsa **Ver movimientos** para abrir la lista filtrada. Las anotaciones conservadas de carteras a las que ya no tienes acceso aparecen solo como un total; no se muestran sus nombres.
@@ -102,7 +104,9 @@ Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Prefer
 
 > **Próxima versión:** la consulta de movimientos coincidentes con una regla aún no está desplegada.
 
-Pulsa **Ver movimientos** en una regla por nombre para consultar todos los movimientos coincidentes de la cartera activa sin aplicar etiquetas ni modificar registros. Brújula elimina los filtros anteriores de movimientos, busca en todo el historial y comprueba el nombre y todas las condiciones configuradas, incluidos los movimientos ya etiquetados. El filtro extraíble **Copia de la regla** conserva la regla tal como estaba al abrirla; vuelve a abrirla después de editarla. Si está pausada, la lista muestra coincidencias potenciales sin reanudarla.
+Pulsa **Ver coincidencias**, debajo de los criterios de una regla por nombre, para consultar los movimientos coincidentes sin cambiar etiquetas. Esta acción de solo consulta está separada de **Aplicar a existentes**: incluye movimientos ya etiquetados, no solo los que tienen cambios pendientes.
+
+Brújula elimina los filtros anteriores de movimientos, busca en todo el historial de la cartera activa y comprueba el nombre junto con cada condición configurada de tipo, cuenta, importe y fecha. En escritorio y móvil, **Coincidencias de la regla** muestra el patrón copiado y un resumen de estas condiciones. Conserva la regla tal como estaba al abrirla: vuelve a abrirla después de editarla. Si está pausada, muestra coincidencias potenciales sin reanudarla. Puedes acotar los resultados con los filtros de movimientos o pulsar **×** en el resumen de la regla para quitar ese conjunto de condiciones.
 
 En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre de movimiento. Brújula busca los movimientos de la cartera activa que la cumplen, indica cuántos coinciden y a cuántos les falta alguna de sus etiquetas, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las etiquetas se guardan en las carteras de origen. Si la operación se interrumpe, vuelve a aplicar la regla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
 

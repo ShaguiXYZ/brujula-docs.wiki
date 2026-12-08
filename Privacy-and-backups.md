@@ -16,6 +16,24 @@
 
 Do not post statements, account identifiers, screenshots with real identities, credentials or backups in public documentation.
 
+## Choose what is visible on screen
+
+The compact **eye** control is available in the header on desktop and phone, and inside open dialogs. Press the eye to hide or show data in one action. Open the adjacent arrow for **Screen privacy**, a small selector using the same visual language as the assistant's privacy control.
+
+To toggle screen privacy from the keyboard while Brújula is open, open the arrow, choose **Change** under **Privacy shortcut**, then press a combination that includes Ctrl, Alt or Meta plus another key. **Ctrl + Shift + Space** is the default. Press Escape to cancel or choose **Default** to restore it. The shortcut is saved only in this browser on this device; some browser or operating-system shortcuts may be intercepted before they reach Brújula.
+
+- **Visible** restores the original display.
+- **Figures** replaces displayed numbers and financial dates with uniform textured strokes, including amounts, quantities, percentages, counts and tooltip figures. Names and ordinary text remain visible. Today's date in the header is public context and stays visible.
+- **Curtain** covers page content, open dialogs and account identity while keeping navigation and the privacy control available. Use this when names, assets or private descriptions should not appear either.
+
+Slide between levels, select a tile, or use the keyboard. In figures mode, **Conceal chart shapes** hides curves, bars and proportions as well as their figures. **Protect forms** covers drafts and field values; show data before reviewing, editing or submitting them. Turning it off deliberately leaves field values visible. The curtain always protects forms and charts, regardless of those two figures-mode choices. Hovering over a mask does not reveal it.
+
+Pressing a protected field opens privacy options: it does not reveal the value or turn off screen protection. To use fields while keeping figures elsewhere on screen hidden, deliberately turn off **Protect forms** in figures mode. The global eye and **Show all data** buttons do remove protection across the whole screen.
+
+Your choice is remembered in this browser on this device and shared with its other open Brújula tabs; it does not change portfolios or another device's choice. If the preference cannot be read, Brújula starts with the curtain rather than exposing the screen. A save failure is indicated on the eye control and explained in its panel; the current choice still applies during that session.
+
+This is **visual privacy, not an application lock, encryption or anonymized export**. Someone with access to the browser or developer tools can still access loaded data. Exports and backups retain original data; external windows and files are outside the mask. Screen privacy does not change what the assistant may send to AI services: configure that separately in the assistant's privacy control.
+
 ## Keep two kinds of backup
 
 1. Use **Preferences → Data & backups** for the portfolio's supported data export, including transaction labels and monthly spending limits by label.
@@ -28,6 +46,8 @@ Backups can contain sensitive financial information. Browser-private personal-fi
 JSON backup version 10 includes monthly limits by label. Version 9 backups remain importable; their legacy limits seed the current and next month. Earlier versions do not contain monthly label limits. Current Drive snapshots use a versioned portable format: they include durable portfolio records and relationships, cash balances, position adjustments, labels and budget plans, market and assistant preferences, and durable private wealth (including goals), finance and display preferences. The desktop restores these records into SQLite; browser/mobile restores them into IndexedDB. Older mobile IndexedDB snapshots remain readable. For a legacy SQLite Drive revision, restore it in the current desktop app and sync once to convert it before using it on mobile.
 
 A JSON export from a linked portfolio contains the records shown in that view, but does not preserve the source links; restoring it does not recreate a linked portfolio. Use an encrypted Drive snapshot to retain those relationships. Before relying on cross-device recovery, restore a snapshot on another local device and confirm the linked portfolio and its sources are available.
+
+When importing JSON into another desktop portfolio, Brújula assigns new internal transaction IDs only where an ID already belongs to another portfolio. Financial data and source identities are retained, so reimporting the same backup into the destination does not add duplicates. Original-portfolio transactions remain unchanged; backup labels are matched to the destination's saved transactions. This does not change Drive restoration, which replaces the complete database rather than importing a portfolio.
 
 Local portfolio-file restoration accepts up to 10,000 cash closes and 10,000 position adjustments per request, with record validation, duplicate/conflict checks and SQLite rollback on failure. These limits do not change hosted write restrictions or Drive's encrypted-history limits. Label assignments are restored in batches of up to 10,000 locally or 200 hosted; the maximum of five labels per transaction still applies. Restoration can finish partially across different data types or batches: read every warning before retrying.
 
@@ -44,13 +64,32 @@ The local database on the current device remains the active copy (SQLite in the 
 
 Drive snapshots are captured, transferred and restored incrementally up to 256 MiB, rather than loaded as one large in-memory file. Portable snapshots also limit each record to 64 MiB. Temporary staging needs additional free disk space on desktop or browser storage on mobile; staged plaintext is removed after the operation, but deletion is not a secure erase. The existing Drive history limit of 256 MiB encrypted and 256 revisions still applies.
 
-During synchronization or copy management, the status identifies the current check. In the initial history check, once the history is listed, a progress bar counts verified encrypted copies; it covers this verification only, not the entire synchronization. Brújula still checks that the history has not changed afterward, and some operations require further checks. If no Brújula copies remain in the selected account, the manager says so instead of opening the selector: the local database remains intact and you can create a new copy using manual synchronization.
+After a complete verification, **Data & backups** shows the number of revisions and encrypted MiB in that history and warns at 80% of either limit. The figures may have changed since that check and do not represent free space in the Google account. A new copy may not fit even before the warning. If verification fails, the previous figures are not presented as current. Brújula never deletes copies automatically.
+
+During synchronization or copy management, the operation card identifies the active phase. When the application can count the work, it shows an exact percentage for local snapshot preparation or encrypted history verification. During transfer, upload or atomic activation, it shows an explicit ongoing state because those services do not expose a reliable total. The percentage belongs to the named phase, not the entire synchronization. Brújula continues to check that the history has not changed, and further checks may remain. Large browser databases are staged in bounded batches so the interface can continue responding between them. If a restore has already been activated but temporary staging cleanup or restart confirmation fails, Brújula keeps the restored data and recovery proof, explains that the restore should be checked after reopening, and does not request it again. After a restore or another-tab update, Brújula waits for private browser preferences to become ready before opening Market classifications. Durable Market instruments and comparisons return, while disposable closing-price caches may be absent; when a provider is configured, Brújula automatically reloads only the missing selected or linked series. If no Brújula copies remain in the selected account, the manager says so instead of opening the selector: the local database remains intact and you can create a new copy using manual synchronization.
+
+### Start a new history after deleting every copy
+
+If you deleted all Drive copies, the device may still remember its last synchronized version. This does not mean another remote copy exists. Brújula checks the authorized account's history and, when it is empty, retains the local database and warns without automatically uploading it again.
+
+1. Keep a separate export of the local data you want to save.
+2. Under **Preferences → Data and backups**, click **Sync now** with your encryption passphrase.
+3. In the single choice shown, select **This device** to start a new encrypted history. Cancelling leaves the data unchanged and creates no copy.
+4. Wait for confirmation that the new encrypted copy has been verified, then check **Manage copies and versions**.
+
+Before uploading, Brújula checks again that Drive is still empty. If a copy appears or the check fails, it stops without starting that upload; review the state before retrying. Do not clear browser data or reinstall to restart backups. Google Drive's connected-applications list does not replace Brújula's version manager.
+
+### Resolve warnings without losing your data
 
 If browser local storage fills up while saving Drive state, Brújula attempts to free only market caches and retries. Removed historical prices may need to be fetched again and may be unavailable offline. If space is still insufficient, an error is shown: keep a separate backup and free space before retrying; do not clear browser data, as this would also remove local data and recoveries.
 
-If browser and database classifications differ, open **Compare classification versions**, review both and choose which remains active. They are not merged. Before applying your choice, Brújula saves both versions in this browser; this requires durable storage and compatible browser locks. To recover one later, use **Export saved recovery**, then import the file from the same panel. The file contains private data and must be kept secure. If either version changes during comparison, review them again. Close tabs running older Brújula versions before continuing: they may not apply the current checks and could overwrite changes.
+Market also waits when a private-preference refresh starts during loading or saving, not only when the screen opens. This wait does not discard data or resolve genuine differences between classification versions; storage failures remain visible.
 
-With open positions, find these actions under **Overview → Market → Detailed analysis → Sector, region and currency exposure**. Without open positions, use **Classification backups** on the overview or its Market tab if there are past market transactions. On a phone, first open **More → Full view**.
+If browser and database classifications differ, open **Compare classification versions**, review both and choose which remains active. They are not merged. Before applying your choice, Brújula saves both versions in this browser; this requires durable storage and compatible browser locks. If either version changes during comparison, review them again. Close tabs running older Brújula versions before continuing: they may not apply the current checks and could overwrite changes.
+
+With open positions, compare versions under **Overview → Market → Detailed analysis → Sector, region and currency exposure**. Without open positions, the warning is in **Classification backups** on the overview or its Market tab if there are past market transactions. On a phone, first open **More → Full view**.
+
+For a manual copy, open **Settings → Data & backups → Portable backups of private data** and choose **Export market classifications**. It includes exposure and cash-flow classifications for the active user and portfolio, not the entire portfolio. If versions were retained after resolving a conflict, you can also choose **Export market recovery** and select one. Keep these private files secure. To restore one, use **Import market classifications** and confirm replacement: the file must belong to the same user and portfolio and replaces both kinds of classification without changing transactions or balances.
 
 If an older backup contains conflicting versions of finance or wealth preferences, synchronization stops without replacing local data. In **Manage copies and versions**, select that backup and the restore action; compare the two versions for each portfolio and choose which to keep. With your confirmation, Brújula creates and restores a new encrypted revision containing your choices. The original encrypted backup retains both versions. This uses space in your Google account and stops if the history or its limits cannot be verified.
 

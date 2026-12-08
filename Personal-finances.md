@@ -12,6 +12,10 @@ Expand **Cash outlook · Upcoming commitments** and add a planned payment or rec
 
 Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
 
+For a monthly item, leave **Day of month** empty to reveal a sparkle button proposing the day from **Next date**. Review its explanation and activate it to fill the draft. Changing the date never replaces an entered day. For example, a February date on the 28th does not establish whether the contract calls for the 28th, 29th, 30th or 31st: keep the actual recurring day. The proposal is calculated locally, without AI or external requests, and does not save the item.
+
+The 30/90-day totals also include loan estimates explicitly enabled in [Net worth](Wealth). Do not enter those instalments again as manual planned items. Loan estimates assume constant entered terms; an overdue enabled loan date makes the outlook unavailable until reviewed. Manual reconciliation links a recorded loan event to an existing bank movement without duplicating its cash charge; it does not update the next planned date automatically.
+
 ## Plan month by month
 
 The **Monthly planner** tab shows a 12-month calendar for the year you choose. Each month card shows average spending, average investment and average income, the three labels where most money goes, the expected margin (income − spending − net investment) and a bar comparing its spending with the heaviest month of the year. Months already lived also show what actually happened, how it compares with the average, where most was spent and the largest outflows; future months show the largest outflows of the same month in earlier years. When a list has more than three entries, choose **View list** to review it in a dialog; these selections are not necessarily all the month's movements. Income includes dividends, which are shown separately. If a month has no classified movements, it is estimated from unclassified cash inflows and outflows and marked with ~; giving your labels an economic class makes the figures exact.
@@ -55,6 +59,8 @@ The comparison uses the same calendar span of the previous period, not the same 
 A transaction with multiple labels appears under each matching label, so do not add label amounts together. Percentages use **Period spending**, which counts each transaction once. If economic classes are still loading or cannot be read, Brújula does not guess: it shows every outflow as **Unclassified outflows** and says so in a notice. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
 
 ## Correct available cash
+
+See the active portfolio's [daily cash close](Portfolios#read-the-daily-cash-close) in **Transactions**.
 
 Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in EUR and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record.
 

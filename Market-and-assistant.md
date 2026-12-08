@@ -13,14 +13,73 @@
 
 A missing quote is not a zero price. Unknown cost does not become an invented gain. Read nearby source, date, partial-coverage and default-currency explanations.
 
+Current holdings in Summary, Portfolio, Market and the mobile portfolio use the
+device's local calendar date: future purchases, sales and position adjustments
+do not change today's holdings. Historical charts use their own observation dates.
+
 ## Find and link market data
 
 1. In the unified desktop/mobile app, get a [free personal Alpha Vantage key](https://www.alphavantage.co/support/#api-key).
 2. Open **Settings → Market**, save the key and keep it private. Brújula stores it only in that browser; it is not synchronized through Drive.
 3. Search for the appropriate listing, then verify its ticker/exchange and currency.
-4. Add/select the assets you actually want to track and link compatible positions when appropriate.
+4. In **Link position**, type a position name or ISIN and select a suggestion. **Watchlist only** always appears first; the remaining suggestions are alphabetical and include available historical positions. Already-linked positions are excluded. Clear the field for **Watchlist only**. Use the arrow keys and Enter to choose, or Escape to restore the previous selection.
+5. Add/select the assets you actually want to track. **Comparison assets** are listed alphabetically by name, without changing your selections.
 
-When you focus the currency selector, Brújula identifies whether the currency came from the provider, a manual selection or a default. For currencies other than EUR/USD it checks Frankfurter's public catalogue and shows its general date range when available; this does not guarantee a valid EUR exchange rate on each date. Rates are verified when closing prices are loaded. If the catalogue is unavailable, you can still select a currency and a notice explains the limitation. The request downloads the complete catalogue without sending the selected currency, symbols, holdings or amounts; it is cached for 24 hours.
+Open **Comparison assets** to search your saved list by name, symbol or exchange.
+Results stay alphabetical and are shown in pages of 10, with the current range
+and page beside **Previous/Next**. Searching returns to page one; clearing the
+field restores the full list. Selections remain active even when hidden by a
+search or another page. Changing page preserves the scroll position when all
+results are already visible. This search is local and does not request market data.
+
+### Confirm an ISIN for a saved listing
+
+Before using this feature, update **every device** and keep an independent backup.
+Older desktop versions can omit these details when opening their local database
+and synchronizing; do not use them, even offline. Incompatible newer backups
+are rejected by older readers, but this does not protect against every old-client
+or concurrent-device scenario.
+
+1. In **Market → Comparison assets**, choose **ISIN** beside the saved listing
+   (or **ISIN · Undetermined** when applicability needs checking).
+2. Check the listing and its ISIN against an issuer/fund document or a reliable
+   identifier registry. Enter the
+   ISIN, confirm that you checked it and save. Leave it empty to remove it.
+3. The listing shows the identifier, manual source and confirmation date. The
+   check digit verifies the format, not that the identifier belongs to the
+   listing; Brújula does not obtain or verify it automatically.
+
+The action depends on the saved provider and instrument type:
+
+- **ISIN** remains available for recognized securities, including shares,
+  ETFs and funds. This does not mean their identifier has been found.
+- **ISIN · Not applicable** replaces editing for recognized spot currency-pair
+  quotes. Focus or hover over it for the explanation; currency derivatives
+  and listed products are not excluded by their name.
+- **ISIN · Undetermined** keeps manual verification available when the type or
+  provider is missing or unrecognized, and for crypto assets and indices.
+  A missing ISIN is not proof that none exists. ANNA assigns
+  ISINs to crypto assets, including XT identifiers;
+  do not substitute the identifier of an ETF/ETP or fund tracking the asset.
+
+Existing saved or linked-position identifiers remain reviewable even if the
+provider classifies the quote differently. Classification is local, makes no
+additional market or AI requests, and never assigns or removes identifiers.
+
+The identifier belongs to this portfolio's market listing. It does not change
+transactions or their position keys. It is included in local database and Drive
+backups and in JSON exports; a JSON backup containing it requires a compatible
+app version. When importing into an existing portfolio, conflicting identifiers
+are not overwritten and incomplete imports are reported.
+
+While an action is processing, its button shows a discreet spinner in place of
+its content without adding a column or moving neighbouring controls. Search,
+comparison refresh, historical loading, valuation refresh and the assistant's
+Send button follow the same treatment. The control is temporarily unavailable;
+screen readers receive the progress message. The assistant still shows its
+current stage inside the conversation.
+
+The information icon beside **Currency** is available as soon as the results appear. Hover, focus or tap it to see whether the currency came from the provider, a manual selection or a default. For currencies other than EUR/USD, displaying the results checks Frankfurter's public catalogue and makes its general date range available in the tooltip; this does not guarantee a valid EUR exchange rate on each date. Rates are verified when closing prices are loaded. If the catalogue is unavailable, you can still select a currency and the tooltip explains the limitation. The request downloads the complete catalogue without sending the selected currency, symbols, holdings or amounts; it is cached for 24 hours.
 
 The normal free key allows 25 requests per day. Brújula makes requests for your Search or Refresh action and caches results for 24 hours. Opening a portfolio also starts one automatic closing-price refresh when a provider is configured and compatible linked open positions lack usable saved quotes or exchange rates. It reuses complete saved quotes, even if old, and does not schedule periodic refreshes or retry failed requests automatically during the same opening. Each uncached symbol can use one daily-history request; verifying non-EUR/USD currencies with Alpha Vantage may also require a search request. Search can return a limited set; refine the name, ticker or exchange if the expected listing is missing.
 
@@ -35,7 +94,7 @@ Proxy history is also isolated by currency and is used only after the provider's
 1. Open **Settings → Market**.
 2. Enable **Allow Logo.dev image requests** to let the browser request those images.
 
-The request goes directly to Logo.dev and uses the linked position's ISIN, or the saved market ticker when no ISIN is available. The provider receives that identifier and your browser's IP address, not your transactions or amounts. Logos can appear for positions, movements associated with linked positions, search results, comparison assets, portfolio-composition breakdowns and per-position analysis. The choice is stored only on this device; disable it to prevent Logo.dev requests, although a configured market provider may still supply its own logos. If no matching image is available, Brújula keeps the monogram. For funds, an ISIN lookup can return the issuer's logo rather than a fund-specific mark.
+The request goes directly to Logo.dev and uses the linked position's ISIN, a manually confirmed listing ISIN when the position has none, or the saved market ticker when neither is available. The provider receives that identifier and your browser's IP address, not your transactions or amounts. Logos can appear for positions, movements associated with linked positions, search results, comparison assets, portfolio-composition breakdowns and per-position analysis. The choice is stored only on this device; disable it to prevent Logo.dev requests, although a configured market provider may still supply its own logos. If no matching image is available, Brújula keeps the monogram. For funds, an ISIN lookup can return the issuer's logo rather than a fund-specific mark.
 
 This option is available only when the installation maintainer configures a Logo.dev publishable key. Its free Community CDN includes 500,000 image requests per month; the hard cap stops logos from loading until the next month, with no automatic paid upgrade or charge. Review Logo.dev's attribution terms before commercial use.
 
@@ -63,6 +122,8 @@ When all positions are closed, the Summary keeps a historical Market view and a 
 
 With open positions, the tab first presents the snapshot, composition and results by position. **History and analysis** then groups historical close loading, detailed portfolio analysis and market comparison. Investment charts exclude cash; whole-portfolio performance includes reconciled cash.
 
+In Overview, **Purchase activity** shows the six calendar months through today, including the current month and months without purchases. The average divides the total by those six months; purchases are not gains or investment returns.
+
 ### Explore portfolio composition
 
 Move the pointer over a position in a composition list to emphasize its ring segment: the segment gently thickens, the remaining segments soften and the matching row gains a colour accent. Moving over a ring segment highlights its position in return and smoothly brings the row into view inside the list, without moving the page.
@@ -73,11 +134,17 @@ These highlights do not change holdings or valuations. If your device requests r
 
 ### Compare your portfolio with the market
 
-1. In **Market**, link the listings for your open positions, select the reference assets and refresh the comparison.
-2. Open **Summary → Market → View loaded market comparison**. Your portfolio line appears automatically alongside the selected references; it does not need a separate checkbox.
-3. Read the included-position count and the percentage changes from each series' first loaded observation. The Summary uses the same period, display currency and comparison calculation as Market, without requesting more data.
+1. In **Market**, link your positions' listings, select the reference assets and refresh the comparison.
+2. For **estimated historical performance**, open **Summary → Market → View historical portfolio return** or the equivalent section in Market. To compare the current composition as a fixed basket, open **View loaded market comparison · current composition**.
+3. Read the included-position count, the common interval and the percentage changes. The Summary uses the same period, display currency and comparison calculation as Market, without requesting more data.
 
-The comparison uses fine continuous lines, a clearly marked zero baseline and a colour-matched legend with each latest percentage. Only the latest observation stays marked, so dense histories remain readable; no observations are removed.
+The historical return curve reconstructs holdings at each date, including positions since sold, and adds reconciled cash. It adjusts classified external deposits and withdrawals and chains **Modified Dietz** estimates between available valuations. Deposits are assumed at the start of the day and withdrawals at the end; flows between valuations are time-weighted. This is an approximation, not an exact time-weighted or annualized return. Reference indices show price changes and may exclude dividends, costs and cash, so they provide context rather than an equivalent total return.
+
+Confirm dated cash balances and classify ambiguous movements in **Summary → Market → Detailed analysis → Analyse cash flows and whole-portfolio performance**. Load closes for sold positions from **View historical evolution · investments only** as well. If quotes are missing, partial coverage is shown and the associated operations are also removed from cash; missing balances, classifications, exchange rates or compatible dates are explained instead of inventing results. The curve uses chained Dietz in the display currency; the detailed figure uses one estimate for its own period in EUR. Their dates may also differ, so the results need not match. The portfolio index is not a monetary amount.
+
+When comparing multiple historical series, the interval starts and ends on the first and last closing dates shared by all of them within the selected period. Each percentage uses the close on that same starting date and the observed close: `(close / starting close − 1) × 100`, after conversion to the display currency. The interval can be shorter than selected; missing intermediate closes are not filled. If fewer than two dates are shared, the comparison is not shown: refresh the data or change the selection or period. A single series retains its own available interval. Live comparison still uses received ticks without this historical restriction.
+
+The comparison uses fine continuous lines, a clearly marked zero baseline and a colour-matched legend with each latest percentage within the displayed interval. Only the latest observation stays marked, so dense histories remain readable; available intermediate observations are retained.
 
 Move the pointer across the plot to compare one date: a vertical guide snaps to the nearest observed date and a shared card shows each series' colour, name, close in the display currency and normalized percentage change. A missing close is labelled **No observation**; it is not interpolated or replaced with another date's close. Focus the chart or a point and use **Left/Right** to move between observations, **Home/End** for the first/last date and **Escape** to dismiss the details. On narrow screens the plot scrolls horizontally to keep axes readable; keyboard inspection also brings the selected date into view.
 
@@ -95,34 +162,39 @@ Read the coverage count: unlinked or unsupported positions and those without usa
 
 This chart uses the same vertical guide and shared comparison card, showing remaining net cost, market value and estimated difference for the selected observation. The cost line remains dashed and the market-value fill is subtle. Unknown costs and differences remain **Unknown**, with no zero-cost marker or line connecting missing costs. Pointer and keyboard controls work as described above.
 
-In **Gains and losses by position**, the summary stays visible. Expand **View results by position** and use **Sort by** to show the highest monetary result first (the default), the highest return, or positions A–Z. Bars keep a shared monetary scale. When sorting by return, unavailable percentages follow available ones; positions without enough data remain visible and are not treated as a zero result.
+In **Gains and losses by position**, the summary stays visible. Expand **View results by position** and use **Sort by** to show the highest monetary result first (the default), the highest return, or positions A–Z. Bars keep a shared monetary scale. The percentage compares known value and cost in EUR, not flow-adjusted historical return; displayed amounts convert both at the closing-date rate. When sorting by return, unavailable percentages follow available ones; positions without enough data remain visible and are not treated as a zero result.
 
 ### Analyse cash flows and whole-portfolio performance
 
 1. Open **Summary → Market → Detailed analysis → Analyse cash flows and whole-portfolio performance** and choose a **Loaded period**. This view uses data already in the browser; it does not request prices from a provider.
 2. Confirm a dated cash balance for every account and make sure each investment has compatible EUR closing prices. The active portfolio includes linked sources once; external wealth assets and debts are excluded.
 3. Classify each ambiguous incoming or outgoing cash record. Use **External contribution/withdrawal** only for money entering or leaving this portfolio, **Investment income** for an income record such as interest, and **Portfolio expense / fee** for an expense record. Choose **Transfer inside this portfolio** only when both accounts are included in the active portfolio.
-4. Read the displayed observation dates and coverage before interpreting the result. If a cash balance, complete price history or flow classification is missing, Brújula withholds the whole-portfolio return instead of presenting a partial figure.
+4. Read the displayed observation dates and coverage before interpreting the result. A missing cash balance or flow classification still blocks the whole-portfolio return. If investment history is incomplete but the remaining data supports a calculation, Brújula labels the partial result and explains which investments are omitted. An old latest valuation is flagged; calendar age does not account for market holidays.
 
-If the history warning appears, expand **Review investments without usable history** to see each affected investment and its available link status. Coverage currently checks the full recorded investment history, including positions sold before the selected period. In **Market**, search for the correct listing and link the historical position; verify the symbol, exchange and currency. Then open **Summary → Market → View historical evolution · investments only**, choose a suitable period and select **Load historical closes**. Conversion needs verified closes and valid historical rates for their dates. A provider may not offer the required listing, exchange rate or history, and resolving this warning may reveal other missing cash or flow information.
+The history coverage card shows how many investments are included and whether a result is actually available. Investments without compatible history are omitted with their purchases, sales, dividends and free-share receipts; they are never valued as zero or replaced with another price. For a partial portfolio result, confirmed cash balances are adjusted to reverse those same operations even when the balance was recorded after them, so do not interpret this figure as the return of the complete portfolio.
 
-The estimate uses **Modified Dietz**: it combines priced investments with reconciled cash and weights classified external contributions and withdrawals by how long they were invested. Purchases, sales, dividends, recorded income and fees remain part of portfolio performance rather than external contributions. A free-share receipt needs a usable EUR closing price on its transaction date. Classifications are private to the user and portfolio, persist in Brújula, and are included in the market-classification export.
+Expand **Review investments without usable history** to see each affected investment and its link, currency, incompatible dates or missing free-share-date close. An ISIN or market link identifies the position but does not download its closes: history must be loaded for that portfolio and provider. Coverage includes positions sold before the selected period. When fewer than two common valuations exist, Brújula selects an anchor series with at least two closes, favouring the most recent and then the most observations; this deterministic subset is not necessarily the largest possible. In **Market**, verify the listing, exchange and currency, then open **Summary → Market → View historical evolution · investments only** and use **Load historical closes** to request history for sold positions too. Providers may not offer the required listing, exchange rate or history.
 
-Hover over or keyboard-focus a point in the performance chart to compare its date-specific net external flows and portfolio result in the display currency.
+If cash balances are not confirmed, an available **Covered investments only** estimate appears separately, without cash, cash interest and fees, or portfolio-level flows. Purchases and priced free-share receipts are investment inflows; sales and dividends are outflows. It assumes gross trade amounts where no cash convention is confirmed and is **not** whole-portfolio performance. If cash data failed to load, the estimate is withheld because the fee convention may be unavailable. Confirm dated balances that permit at least two valuations; cash-flow classifications may then also be needed.
+
+The portfolio estimate uses **Modified Dietz**: it combines covered investments and reconciled cash, then weights classified external contributions and withdrawals by how long they were invested. Included purchases, sales, dividends, recorded income and fees remain part of performance rather than external contributions. A free-share receipt within the measured period requires a usable EUR close on its transaction date; a receipt before the period does not require that close to reconstruct the opening quantity. Classifications are private to the user and portfolio, persist in Brújula, and are included in the market-classification export.
+
+Hover over or keyboard-focus a point in the monetary chart to compare its date-specific net external flows and portfolio result in the display currency. Each valuation and flow is converted at its own date before calculating the result; missing historical rates hide the chart with an explanation. The detailed return and maximum drawdown are calculated in EUR over their own period. If private classifications are unavailable or conflicting, calculation is blocked until the issue is resolved.
 
 This is an estimate, not exact time-weighted return, annualized performance, tax profit or investment advice. It covers the active portfolio only, not the external assets or debts in **Net worth**. The reference index is price-only and excludes dividends, costs and portfolio cash, so it is context rather than a like-for-like comparison.
 
 ### Classify every open position
 
 1. In **Summary → Market**, expand **Detailed analysis → Configure sector, region and currency exposure**.
-2. Choose **Edit classifications** to open the editable list of every open position. Values already saved for this user and portfolio are loaded into their rows; enter or revise sector, region and currency exposure as needed.
-3. Optionally authorize AI in **Preferences → Assistant** and prepare Gemini Nano. For one position, use its **Suggest with AI** action; for several, select positions, open **Suggest classifications with AI** and choose **Suggest with AI**. Read the privacy notice, review the fields and their sources, then choose **Save all classifications**.
+2. Choose **Edit classifications** to open a card for every open position. Saved values, completion and unsaved changes are shown per position; enter or revise sector, region and currency exposure as needed. Linked listings show the symbol, exchange and quote currency. When transactions omit an ISIN, a manually confirmed ISIN from the linked listing is shown with that provenance instead; if neither exists, the absence is explicit without removing the market link.
+3. Use **Find a position** to search by name, ISIN or symbol, and **Show** to filter incomplete positions, AI suggestions or unsaved changes. Filters do not discard edits or selections. **Save all classifications** saves all positions, including those hidden by a filter.
+4. Optionally authorize AI in **Preferences → Assistant** and prepare Gemini Nano or configure your personal Gemini API key. For one position, use its **Suggest with AI** action; for several, select positions, open **Suggest classifications with AI** and choose **Suggest with AI**. The selection count and bulk selection controls include filtered positions. Read the privacy notice and review the fields and their sources before saving.
 
-Opening the list does not start requests. Requesting a suggestion searches Wikipedia once per selected position with an empty field, without a further confirmation. Wikipedia receives the position name and your IP address, not the ISIN, symbol, amounts or transactions. Gemini Nano analyzes the retrieved excerpts locally with the name, ISIN and linked symbol. Only values literally present in an excerpt that also mentions the full name or ISIN are filled; this match does not prove that the article identifies the investment or supports the exposure. Each suggested field shows its source, last edit date and excerpt, which remain with the saved value and its export file. Editing the value removes its previous provenance. A search or analysis may take several minutes; cancel it if needed. If interrupted, earlier suggestions remain in the form.
+Opening the list does not start requests. Requesting a suggestion searches Wikipedia per selected position with an empty field, without a further confirmation. In Spanish, if no article title exactly matches the position name, Brújula also searches English Wikipedia. Wikipedia receives the position name and your IP address, not the ISIN, symbol, amounts or transactions. The selected engine analyzes the retrieved excerpts with the name, ISIN and linked symbol: Gemini Nano does this locally, while Gemini API sends them to Google with your personal key. Only values literally present in an excerpt whose article title matches the position name or whose title or excerpt contains its ISIN are filled. A match still does not prove that the article identifies the investment or supports the exposure, and a different article title can leave fields empty. Each suggested field shows its source, last edit date and excerpt, which remain with the saved value and its export file. Editing the value removes its previous provenance. A search or analysis may take several minutes; cancel it if needed. If interrupted, earlier suggestions remain in the form.
 
-Suggestions can be wrong, outdated or absent; they are not independently verified. Existing fields are never overwritten and nothing is saved automatically. Wikipedia may not identify a fund or provide actual geographic or underlying currency exposure; empty fields remain manual. Neither issuer country nor quote currency establishes underlying exposure. Check reliable sources before saving.
+Suggestions can be wrong, outdated or absent; they are not independently verified. Existing fields are never overwritten and nothing is saved automatically. Wikipedia may not identify a fund or provide actual geographic or underlying currency exposure; empty fields remain manual. A linked quote supplies only symbol, exchange and quote currency; it does not establish sector, geographic allocation or underlying currency exposure, so those fields remain intentionally editable. Check reliable sources before saving.
 
-Older Brújula versions may not read classifications saved with source details. Export your classifications before changing versions and use the newer version to restore them if needed.
+Older Brújula versions may not read classifications saved with source details. Export your classifications under **Settings → Data & backups → Portable backups of private data** before changing versions and use the newer version to restore them if needed. The file also includes cash-flow classifications and is tied to the same user and portfolio.
 
 Each chart assigns the entire value of each covered position to one category per dimension; it is not a fund holdings breakdown. If filters or figures change after opening a contextual question, open it again to use the current summary.
 
@@ -134,7 +206,7 @@ The assistant uses **Gemini Nano only** and provides explanations based on avail
 
 Without a linked Google account, authorization is saved for your user in this browser: it remains after reloading or switching portfolios until you revoke it, and does not apply to other users or devices. To retain it across devices, select **Connect Google**, choose your account, and then authorize AI. Repeat the connection on each device; on hosted installations the Google account must match your Brújula sign-in. This link is separate from encrypted backup synchronization. Changing portfolios retains account authorization but clears the conversation.
 
-The decision is stored in private Google Drive application data, separately from backups, and cached in the browser. Brújula checks in the background when a valid Google token is available; it does not wait for a Drive request before each AI query. Google tokens expire and reconnecting may require a sign-in. While offline or without a token, the cached decision remains in use: revocation on another device can remain undetected indefinitely until reconnecting. Turning AI off takes effect immediately here; if synchronization is pending, reconnect Google and check the status. If the outcome of an authorization is uncertain, use **Turn off AI and retry revocation** before trying again. Disconnecting this browser does not revoke the remote permission; turn AI off first to revoke it on other devices. Browser storage failures are reported and can prevent a revocation surviving reload.
+The decision is stored in private Google Drive application data, separately from backups, and cached in the browser. Brújula checks in the background when a valid Google token is available; it does not wait for a Drive request before each AI query. Google tokens expire and reconnecting may require a sign-in. While offline or without a token, the cached decision remains in use: revocation on another device can remain undetected indefinitely until reconnecting. Turning AI off takes effect immediately here; if synchronization is pending, reconnect Google and check the status. If the local permission no longer matches the history in Drive, reconnecting safely revokes it and keeps AI off until you explicitly authorize it again. If the outcome of an authorization is uncertain, use **Turn off AI and retry revocation** before trying again. Disconnecting this browser does not revoke the remote permission; turn AI off first to revoke it on other devices. Browser storage failures are reported and can prevent a revocation surviving reload.
 
 The permission history is not separately encrypted and does not contain portfolio data. It is limited to 1,000 changes; at that limit further changes cannot synchronize and a local revocation stays pending.
 
@@ -170,6 +242,8 @@ When Chrome supports the required checks, Brújula reuses the completed answerin
 The local model is not trained on or permanently given your database. For each authorized question, Brújula selects a bounded, relevant summary of the current portfolio, conversation and recent local results and sends that context to the model running locally. Recent results may have changed; check them against current records. AI remains an educational explanation that must be checked. Detailed model requirements, privacy, terms and source limitations live in **Preferences → Assistant**.
 
 In **Preferences → Assistant → External sources**, you can add up to 12 public HTTPS HTML pages as personal sources. Each source has a name and exact URL, is saved to your private account preferences, and requires its own confirmation before every query. In the local/mobile app, it is included in the encrypted Google Drive copy; hosted settings are kept in private Firestore records. Brújula reads a bounded excerpt and passes it to the local model together with the authorized portfolio summary; the external provider receives only the page URL and your IP, never portfolio positions, amounts or transactions. PDFs, private hosts, credentials, localhost and CORS-blocked pages are not supported.
+
+Suggested sources are starting points, not verified data feeds. After adding one, use **Test reading** to see the available excerpt; a successful read does not guarantee complete, current or relevant data. The Spanish Cadastre reference-value page is for manual authenticated consultation, not automatic access to a property's value. Never enter cadastral identifiers, tax IDs or credentials into Brújula.
 
 **Gemini Nano** runs inside the assistant window through the browser's local Prompt API, without a cloud AI fallback. Once Chrome has downloaded it, the model remains in that browser profile and is reused in later sessions; Chrome may download an updated copy or remove/re-download it after profile deletion or low-storage cleanup. If the model is downloadable but not installed, the assistant is visible and Chrome may download or prepare it on the first authorized AI query, not when you open Brújula. Availability depends on browser support, hardware, storage and browser-managed model status, not the browser name alone. Gemma and Qwen are no longer offered; older model preferences cannot activate them, and other saved preferences are preserved.
 
