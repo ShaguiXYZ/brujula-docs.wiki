@@ -38,6 +38,16 @@ Los avisos de nuevas versiones ofrecen **No recordar esta versión**, de modo qu
 
 Las decisiones afectan a tu usuario en este navegador; no se sincronizan ni se incluyen en las copias. Para recuperar los recordatorios, elige **Preferencias → General → Restablecer mensajes** y recarga para reiniciar también los aplazamientos de sesión. Puedes seguir conectando Drive o comprobando su estado desde Preferencias.
 
+## El texto de búsqueda aparece antes de cambiar los resultados
+
+Los filtros de texto permiten escribir de inmediato y actualizan los resultados tras una pausa breve, para no reconstruir la lista con cada pulsación. Pulsa **Intro** o vacía el campo para omitir esa pausa; la interfaz conserva una oportunidad de mostrar el procesamiento antes de aplicar el filtro.
+
+El campo de búsqueda muestra actividad local mientras su filtro está pendiente, sin desplazar los controles cercanos. Puedes seguir escribiendo para sustituir la consulta pendiente. Cerrar un diálogo o cambiar el contexto de trabajo cancela las tareas obsoletas; la composición de texto termina antes de buscar.
+
+Seleccionar un elemento o cambiar un filtro no textual sigue siendo inmediato. Las búsquedas en proveedores de mercado conservan su acción explícita: escribir no añade peticiones remotas automáticas.
+
+Cuando la navegación tarda, una luz recorre el contorno del botón del menú que la inicia, también con el lateral plegado. Se conservan el texto, el contador, las dimensiones y el nombre accesible; no se abre otro popup.
+
 ## Analizar el rendimiento localmente
 
 Un analizador oculto y opcional permite investigar pantallas lentas sin añadir retardos artificiales.

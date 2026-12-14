@@ -2,6 +2,18 @@
 
 [Home](Home) · **English** · [Español](Etiquetas)
 
+## Organise your classifications
+
+> **Next version:** this workspace is not deployed yet.
+
+Open **Transactions → Organise your classifications** for connected access to labels and rules, Personal finances, investments and the performance cash-flow review. Each section retains its purpose: an asset class describes a holding, not the purpose of a transaction.
+1. Expand **Related tools** and use **Manage labels** to assign economic classes, or **Automatic rules** to prepare labels for future movements. Rules are created and saved separately.
+2. Label movements in the list. Their class helps the personal analysis and may suggest a performance treatment.
+3. Under **Review incoming and outgoing cash**, filter the movements and choose **Prepare matching proposals**. It includes all pages matching those filters, without replacing saved treatments or existing drafts.
+4. Check the draft and choose **Review and save classifications**. One confirmation summarises performance treatments; it does not save labels or rules or change transactions. Return to the classification workspace from Personal finances or Labels.
+
+Performance treatments belong to the active portfolio; a label's economic class is shared across your portfolios. An own transfer can be external to one portfolio and internal to another. Review missing data and conflicts: proposals do not invent an answer.
+
 ## Two tasks, two spaces
 
 | Catalog | Automation |
@@ -38,6 +50,12 @@ Counts describe your assignments, not everyone else's, and include retained anno
 6. Use **Preview** to simulate the result on the active portfolio's loaded data, then choose **Create rule**.
 
 If a label is missing, close the dialog, create it in Catalog and open **New rule** again. Closing with unsaved changes asks for a single confirmation before discarding them.
+
+### Use a rule as a template
+
+> **Next version:** this action is not deployed yet.
+
+Choose **Use as template** on a name rule to open a new draft with its matching mode, text, labels, builder terms and additional conditions. Adjust what you need, check **Preview**, then choose **Create rule**. The original rule is never modified, and opening or cancelling the draft does not save or apply anything. The new rule has its own identity, even when you keep the same pattern. A paused template creates a paused rule; choose **Resume** separately when it is ready. Draft test cases and previous preview results are not copied.
 
 Creating a label does not change existing assignments. In a linked portfolio, returning to Transactions retains labels from its source portfolios without reloading the page. Renaming or deleting a label updates assignments according to the confirmed action.
 
@@ -156,6 +174,8 @@ The navigation count shows transactions matching the active search and filters, 
 
 Open **Filters** beside the transaction search to choose movement types and dates. Under **Period**, choose **Year to date** for 1 January through today, or choose an interval up to 5 years. Month-based intervals include the current calendar month. Preset periods advance with the calendar; you can also select **All history** or edit the dates for a fixed custom range.
 
+To download matching transactions, choose **Excel** beside the transaction count. Select the order and columns, and optionally include a summary, then choose **Download Excel**. The `.xlsx` includes all matching rows, including those not yet displayed. Period, label, search, type and other active filters apply; checked rows do not limit the export. The optional summary groups absolute recorded amounts by type and label; a transaction with multiple labels appears under each one, so label totals overlap. It is not cash flow or return. Wait for searches and labels to load first. The workbook is created on your device and is not a restorable backup; use the JSON backup for restoration. Keep the downloaded file private.
+
 In **Period analysis**, expand **View monthly activity and breakdowns** to sort assets by transaction count (the default) or name. Under **View label breakdown**, sort by volume, absolute net flow, transaction count or name. These controls change the order, not the filters or amounts. In each card, the bar shows the share of incoming (green) and outgoing (orange) cash within that label; compare sizes between labels using the amounts or the volume sort.
 
 ## Give each label an economic class
@@ -165,6 +185,8 @@ In **Catalog**, use the row's **Class** selector to choose consumption, income, 
 Give a class to labels that describe a purpose (*groceries*, *salary*) and leave descriptive labels (*holiday*, *shared*) without one. If a transaction has labels with different classes, it is in conflict and does not count until you resolve it under **Personal finances → Exceptions**. See [Personal finances](Personal-finances).
 
 Renaming a label keeps its class; when merging, the destination's class takes precedence if present, otherwise the source class is retained. Deleting a label removes its class. Classes are private to your user and are not part of the labels-and-rules transfer file; Brújula JSON version 12 backups include them.
+
+The [cash-flow review](Market-and-assistant#how-the-classifications-connect) also uses these classes to propose performance treatments, respecting personal-finance exceptions and showing conflicts. This is not an automatic conversion: a salary suggests an external contribution, not an investment gain, and an own transfer needs the active portfolio's context. Changing a class never rewrites saved treatments.
 
 ## Rename and delete safely
 

@@ -2,6 +2,18 @@
 
 [Inicio](Inicio) · [English](Labels) · **Español**
 
+## Organiza tus clasificaciones
+
+> **Próxima versión:** este espacio todavía no está desplegado.
+
+En **Movimientos → Organiza tus clasificaciones** encontrarás juntos los accesos a etiquetas y reglas, Finanzas personales, inversiones y la revisión de efectivo para rentabilidad. Cada sección mantiene su propia función: una clase de activo describe una posición, no la finalidad de un movimiento.
+1. Despliega **Herramientas relacionadas** y usa **Gestionar etiquetas** para asignar clases económicas, o **Reglas automáticas** para preparar etiquetas de futuros movimientos. Las reglas se crean y guardan por separado.
+2. Etiqueta los movimientos en la lista. Su clase ayuda al análisis personal y puede generar una propuesta para la rentabilidad.
+3. En **Revisar entradas y salidas de efectivo**, filtra lo que quieras revisar y pulsa **Preparar propuestas coincidentes**. Incluye todas las páginas de esos filtros, pero no sustituye tratamientos guardados ni borradores.
+4. Comprueba el borrador y usa **Revisar y guardar clasificaciones**. Una confirmación resume los tratamientos de rentabilidad; no guarda etiquetas ni reglas y no cambia los movimientos. Desde Finanzas personales o Etiquetas puedes volver al espacio de clasificaciones.
+
+El tratamiento de rentabilidad se guarda para la cartera activa; la clase económica de una etiqueta se comparte entre tus carteras. Una transferencia propia puede ser externa a una cartera e interna a otra. Si faltan datos o hay conflictos, revísalos: la propuesta no inventa la respuesta.
+
 ## Dos tareas, dos espacios
 
 | Catálogo | Automatización |
@@ -38,6 +50,12 @@ Los recuentos corresponden a tus asignaciones, no a las de otros usuarios; inclu
 6. Usa **Vista previa** para simular el resultado sobre los datos cargados de la cartera activa; después pulsa **Crear regla**.
 
 Si falta una etiqueta, cierra el diálogo, créala en Catálogo y vuelve a abrir **Nueva regla**. Al cerrar con cambios sin guardar, Brújula pide una única confirmación antes de descartarlos.
+
+### Usa una regla como base
+
+> **Próxima versión:** esta acción todavía no está desplegada.
+
+Pulsa **Usar como base** en una regla por nombre para abrir un borrador nuevo con su modo de coincidencia, texto, etiquetas, términos del constructor y condiciones adicionales. Ajusta lo necesario, comprueba **Vista previa** y pulsa **Crear regla**. La original nunca se modifica; abrir o cancelar el borrador no guarda ni aplica nada. La nueva regla tiene identidad propia, aunque mantengas el mismo patrón. Una base pausada crea una regla pausada; pulsa **Reanudar** por separado cuando esté lista. No se copian los casos de prueba del borrador ni los resultados de vistas previas.
 
 Crear una etiqueta no cambia las asignaciones existentes. En una cartera linkada, al volver a Movimientos se conservan las etiquetas de sus carteras de origen, sin necesidad de recargar la página. Renombrar o eliminar una etiqueta actualiza las asignaciones según la acción confirmada.
 
@@ -156,6 +174,8 @@ El número del menú cuenta los movimientos que coinciden con la búsqueda y los
 
 Abre **Filtros**, junto al buscador de movimientos, para elegir los tipos y las fechas. En **Periodo**, elige **En lo que va de año** para incluir desde el 1 de enero hasta hoy, o selecciona entre los plazos disponibles de hasta 5 años. Los plazos por meses incluyen el mes natural actual. Los periodos predefinidos avanzan con el calendario; también puedes elegir **Todo el historial** o editar las fechas para fijar un intervalo personalizado.
 
+Para descargar los movimientos coincidentes, pulsa **Excel** junto al número de movimientos. Elige el orden y las columnas y, si lo deseas, incluye un resumen; después pulsa **Descargar Excel**. El `.xlsx` incluye todos los movimientos coincidentes, incluso los que aún no se muestran. Se aplican el periodo, las etiquetas, la búsqueda, los tipos y los demás filtros activos; las casillas marcadas no limitan la exportación. El resumen opcional agrupa importes registrados absolutos por tipo y etiqueta; un movimiento con varias etiquetas aparece en cada una, por lo que sus totales se solapan. No representa flujo de efectivo ni rentabilidad. Espera a que se carguen la búsqueda y las etiquetas. El libro se crea en tu dispositivo y no es una copia restaurable: usa la copia JSON para restaurar. Guarda el archivo descargado de forma privada.
+
 En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** para ordenar el desglose por activo por número de movimientos (opción inicial) o nombre. En **Ver desglose por etiqueta**, ordena por volumen, flujo neto absoluto, número de movimientos o nombre. Estos controles solo cambian el orden, no los filtros ni los importes. En cada tarjeta, la barra muestra qué parte del efectivo de esa etiqueta son entradas (verde) y salidas (naranja); para comparar el tamaño entre etiquetas, usa los importes o el orden por volumen.
 
 ## Asigna una clase económica a cada etiqueta
@@ -165,6 +185,8 @@ En **Catálogo**, usa el selector **Clase** de la fila para elegir consumo, ingr
 Asigna clase a las etiquetas que describen una finalidad (*supermercado*, *nómina*) y deja sin clase las descriptivas (*vacaciones*, *compartido*). Si un movimiento tiene etiquetas con clases distintas, queda en conflicto y no cuenta hasta que lo resuelvas en **Finanzas personales → Excepciones**. Consulta [Finanzas personales](Finanzas-personales).
 
 Renombrar una etiqueta conserva su clase; al fusionar, prevalece la clase de destino si existe y, si no, se conserva la de origen. Eliminarla elimina su clase. Las clases son privadas de tu usuario y no forman parte del archivo de etiquetas y reglas; las copias JSON de Brújula versión 12 las incluyen.
+
+La [revisión de efectivo](Mercado-y-asistente#cómo-se-conectan-las-clasificaciones) también aprovecha estas clases para proponer tratamientos de rentabilidad, respetando las excepciones de Finanzas personales y mostrando conflictos. No es una conversión automática: una nómina orienta una aportación externa, no una ganancia de inversión, y una transferencia propia necesita el contexto de la cartera activa. Cambiar una clase nunca reescribe tratamientos guardados.
 
 ## Renombra y elimina con seguridad
 

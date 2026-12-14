@@ -8,6 +8,10 @@ The dashboard's **Personal finances** tab starts with recorded cash inflows, out
 
 Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
 
+When opening the planner, a centered indicator shows that it is loading. If it cannot load, you can retry in the same tab.
+
+With USD selected, cash flows and personal-analysis totals add movements converted at each movement's date; cash balances use their closing date. Changes can include exchange-rate effects. If a necessary rate is unavailable, the affected amount or cash history is unavailable rather than a partial total. Spending by label, spending limits and their comparisons remain in recorded EUR. Forms and saved data also remain in EUR.
+
 Expand **Cash outlook · Upcoming commitments** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
 Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
@@ -19,6 +23,10 @@ The 30/90-day totals also include loan estimates explicitly enabled in [Net wort
 ## Plan month by month
 
 The **Monthly planner** tab shows a 12-month calendar for the year you choose. Each month card shows average spending, average investment and average income, the three labels where most money goes, the expected margin (income − spending − net investment) and a bar comparing its spending with the heaviest month of the year. Months already lived also show what actually happened, how it compares with the average, where most was spent and the largest outflows; future months show the largest outflows of the same month in earlier years. When a list has more than three entries, choose **View list** to review it in a dialog; these selections are not necessarily all the month's movements. Income includes dividends, which are shown separately. If a month has no classified movements, it is estimated from unclassified cash inflows and outflows and marked with ~; giving your labels an economic class makes the figures exact.
+
+The planner loads when you first open it. If loading fails, choose **Retry**; switching tabs does not discard an unfinished label filter.
+
+In the planner's **Future** view, forecasts use the latest suitable rate as an estimate; historical references remain in EUR. The overall summary, calendar, past audit and seasonality still show recorded EUR. No future exchange rate is predicted.
 
 Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years; also 5 or 10 years when the complete available history allows it): three years is recommended because it smooths one-off events without mixing in outdated habits. The 5- and 10-year options stay hidden when complete months are missing. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.
 
@@ -42,13 +50,13 @@ The filter also chooses which spending-limit cards to show, but does not change 
 
 **Total calculated cash at each month end** always shows the whole portfolio, not a label subtotal. Its scope is stated immediately above the chart: label filters change inflows, outflows and net flow, not the balance line. Each account uses its latest closing balance at that point and subsequent transactions; without a close, its opening balance is an estimated EUR 0. The current month's point runs through the displayed end date, not a future month end.
 
-Hover over or keyboard-focus an inflow/outflow bar or balance point to inspect its month and recorded or calculated EUR amount. Balance gaps remain unplotted when a value cannot be calculated.
+Hover over or keyboard-focus an inflow/outflow bar or balance point to inspect its month and amount in the selected display currency. Balance gaps remain unplotted when a value cannot be calculated.
 
 If labels cannot be loaded, filtered flows and the label breakdown are unavailable rather than shown as zero. Use **Retry in Transactions** to open the label-loading retry. Remove the selected filters to see unfiltered activity while resolving the label error. If cash data cannot be loaded, activity totals and charts remain unavailable; the selected period's dates still apply.
 
 Open **Spending by label** to see where the period's money goes. Its header summarises three figures:
 
-- **Period spending**: consumption net of refunds plus outflows that do not have an economic class yet. It matches **Recorded consumption** in the personal analysis when every outflow is classified.
+- **Period spending**: consumption net of refunds plus outflows that do not have an economic class yet. In EUR, it matches **Recorded consumption** in the personal analysis when every outflow is classified.
 - **Investment and transfers**: security purchases and transfers between your own accounts. They are cash outflows, but not spending, and are listed separately in a collapsed block.
 - **Without economic class**: outflows that cannot be told apart yet and are cautiously counted as spending. Use **Classify labels** to open **Preferences → Labels** and assign them a class.
 
@@ -60,9 +68,9 @@ A transaction with multiple labels appears under each matching label, so do not 
 
 ## Correct available cash
 
-See the active portfolio's [daily cash close](Portfolios#read-the-daily-cash-close) in **Transactions**.
+See the active portfolio's [estimated cash after each transaction](Portfolios#read-estimated-cash-after-each-transaction) in **Transactions**.
 
-Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in EUR and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record.
+Owners and editors can choose **Edit balance** on the **Available cash** card, enter the actual balance in the currency shown in the dialog and save. If the portfolio combines accounts, first choose the account and enter its balance, not the combined total. An unchanged amount creates no record. **Cancel**, **Close** or Escape discards the unsaved edit.
 
 Saving a changed amount records a close for today, including transactions through today. It keeps that account's existing gross/net amount convention (gross by default), leaves transactions untouched and preserves earlier closes in the cash log. Use **Reconcile cash** for an earlier closing date or to change the convention. If a save cannot be confirmed, reload cash and check the log before retrying.
 
@@ -91,11 +99,15 @@ The analysis also shows investment income and own transfers, and how many transa
 ## Resolve conflicts with exceptions
 
 **Exceptions** lists label conflicts first, then the exceptions you have saved. For each transaction, choose its economic class and cash direction and select **Save exception**; choose **Exclude from the analysis** to leave it out. **Remove exception** returns the transaction to its label classes. Exceptions take priority over label classes and never change transactions or labels.
+
+The [cash-flow review](Market-and-assistant#how-the-classifications-connect) reuses these exceptions, including source exceptions in linked portfolios, to explain performance-treatment proposals. It does not overwrite your personal analysis or a saved performance treatment. If an exception's cash direction disagrees with the original movement type, it asks for review instead of proposing a treatment.
+
 ## Set monthly spending limits by label
 
 1. Create the label in **Preferences → Labels** and assign it to the relevant transactions.
 2. Open **Personal finances**. When you already have active spending limits by label, **Spending limits by label** opens by default to show their status; if you have no limits yet, it remains collapsed. You can expand or collapse it at any time, and Brújula remembers your choice during the session.
 3. On each current-month card, use the pin in the upper-right corner to fix or release the limit; a filled, highlighted pin means it is fixed. **Edit** and **Remove** retain their labels and include icons in the lower action row. To add a limit or change an amount, use **Add or change a limit** below the cards: choose a saved label, enter a positive monthly limit in recorded EUR, and save. Saving a label that already has a limit replaces its amount. **Edit** on a card loads its values into this form. Changes apply to the current month immediately.
+   To remove a limit, choose **Remove** on its card and confirm in the application dialog. Cancel to leave it unchanged.
 4. Expand **Automatic calculations** to recalculate the current month's plan, including labels hidden by the filter:
    - **Calculate this month's limits** averages each active label's effective limits over the six complete months before the current month. Carried-forward limits count; months without an applicable limit for that label do not. A label with no limit history receives a spending estimate instead, so a label you removed can return if it still has spending.
    - **Estimate this month from spending** sets each label's limit to its average monthly consumption over those six months. Months without spending count as EUR 0, spreading occasional expenses, but only from the month of your first recorded movement; months with partial or unavailable data are excluded. Labels without data keep their limit.
@@ -110,6 +122,8 @@ The overview counts the limits visible under the label filter. It separates conf
 By default, **Hide zero spending** hides cards with confirmed zero spending. Turn it off to see or manage them; your choice is remembered for the session. Partial or unavailable spending remains visible. The card count reflects both filters, while the overview still includes limits for the selected labels, even when their cards are hidden.
 
 Changing this filter, sorting or paging updates only the limits section. If it takes longer, **Updating limits…** appears beside the controls; the previous cards remain visible until the results are ready.
+
+The number of cards per page adapts to the available space, filling rows while more limits remain. The last page may be incomplete.
 
 The filter changes which cards are visible, not the amounts. Limits count consumption and unclassified labelled payments; consumption refunds reduce spending. Investments, transfers, other explicit classes and unclassified incoming money are excluded. Conflicts are excluded until resolved. A payment with several labels can count toward several limits, so do not add the card amounts. Linked portfolios reuse source exceptions unless the linked portfolio has its own; source preferences are never changed.
 

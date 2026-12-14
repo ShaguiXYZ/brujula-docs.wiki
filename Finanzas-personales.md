@@ -8,6 +8,10 @@ La pestaña **Finanzas personales** del resumen empieza con las entradas, salida
 
 Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
 
+Al abrir el planificador, un indicador centrado informa de su carga. Si no puede cargarse, puedes reintentarlo desde la misma pestaña.
+
+Con USD seleccionado, los flujos de efectivo y los totales del análisis personal suman los movimientos convertidos al cambio de su fecha; los saldos de efectivo usan la fecha de cierre. Las variaciones pueden incluir el efecto de la divisa. Si falta un cambio necesario, el importe o el histórico de efectivo afectado no está disponible, en vez de mostrar un total parcial. El gasto por etiqueta, sus límites y comparaciones siguen en EUR registrados. Los formularios y los datos guardados también permanecen en EUR.
+
 Despliega **Previsión de efectivo · Compromisos previstos** y añade un pago o cobro previsto para estimar el efectivo a 30 y 90 días. Incluye todos los conceptos previstos de la cartera activa y no depende del periodo de actividad ni de los filtros de etiquetas. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
 El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la previsión; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
@@ -19,6 +23,10 @@ Los totales de 30/90 días también incluyen estimaciones de préstamos activada
 ## Planifica mes a mes
 
 La pestaña **Planificador mensual** muestra un calendario de 12 meses del año que elijas. Cada mes indica el gasto medio, la inversión media y los ingresos medios, las tres etiquetas donde más dinero se va, el margen previsto (ingresos − gasto − inversión neta) y una barra que compara su gasto con el del mes más caro del año. Los meses ya vividos muestran además lo que ocurrió, cómo se compara con la media, en qué se gastó más y sus mayores salidas de dinero; los meses futuros muestran las mayores salidas del mismo mes en años anteriores. Si una lista tiene más de tres registros, pulsa **Ver lista** para consultarla en un diálogo; estas selecciones no incluyen necesariamente todos los movimientos del mes. Los ingresos incluyen los dividendos, que se indican aparte. Si un mes no tiene movimientos clasificados, se estima con las entradas y salidas de efectivo sin clasificar y se marca con ~; asignar una clase económica a las etiquetas da cifras exactas.
+
+El planificador se carga al abrirlo por primera vez. Si falla la carga, pulsa **Reintentar**; cambiar de pestaña no descarta un filtro de etiquetas sin terminar.
+
+En la vista **Futuro** del planificador, las previsiones usan el último cambio adecuado como estimación; las referencias históricas permanecen en EUR. El resumen general, el calendario, el pasado y la estacionalidad siguen mostrando EUR registrados. No se predicen cambios futuros.
 
 Cada mes promedia el mismo mes del calendario en años anteriores, de modo que se conservan los gastos estacionales. Elige **Histórico usado** (12 meses, 2 años o 3 años; también 5 o 10 años cuando el historial completo disponible lo permite): se recomiendan tres años porque suaviza los eventos puntuales sin mezclar hábitos antiguos. Las opciones de 5 y 10 años no se muestran si faltan meses completos. Con menos histórico, Brújula usa el disponible e indica cuántos meses ha usado. Si un mes no tiene histórico, se muestra el mes típico. Solo cuentan los meses completos con movimientos clasificados; se omiten el mes en curso y el primer mes de datos importados. Asigna una clase económica a tus etiquetas en **Preferencias → Etiquetas** para obtener cifras con sentido. Las medias son estimaciones, no garantías ni asesoramiento financiero.
 
@@ -42,13 +50,13 @@ El filtro también decide qué tarjetas de límites mostrar, pero no cambia su c
 
 **Efectivo total calculado al cierre de cada mes** siempre muestra toda la cartera, no un subtotal por etiquetas. El alcance aparece justo encima del gráfico: los filtros de etiquetas cambian las entradas, salidas y flujo neto, pero no la línea de saldo. Cada cuenta usa su último cierre en ese momento y los movimientos posteriores; sin cierre, parte de 0 EUR estimados. El punto del mes en curso llega hasta la fecha final mostrada, no hasta un cierre de mes futuro.
 
-Pasa el ratón por una barra de entradas/salidas o enfoca un punto del saldo para consultar el mes y el importe registrado o calculado en EUR. Los huecos se mantienen cuando no se puede calcular un saldo.
+Pasa el ratón por una barra de entradas/salidas o enfoca un punto del saldo para consultar el mes y el importe en la moneda de presentación elegida. Los huecos se mantienen cuando no se puede calcular un saldo.
 
 Si no se pueden cargar las etiquetas, los flujos filtrados y el desglose no están disponibles, en lugar de mostrarse como cero. Usa **Reintentar en Movimientos** para abrir el reintento de carga de etiquetas. Quita los filtros seleccionados para ver la actividad sin filtro mientras resuelves el error. Si no se carga el efectivo, los totales de actividad y los gráficos quedan pendientes; las fechas del periodo seleccionado siguen siendo válidas.
 
 Abre **Gasto por etiqueta** para ver en qué se va el dinero del periodo. La cabecera resume tres cifras:
 
-- **Gasto del periodo**: el consumo neto de devoluciones más las salidas que aún no tienen clase económica. Coincide con el **Consumo registrado** del análisis personal cuando todas las salidas están clasificadas.
+- **Gasto del periodo**: el consumo neto de devoluciones más las salidas que aún no tienen clase económica. En EUR, coincide con el **Consumo registrado** del análisis personal cuando todas las salidas están clasificadas.
 - **Inversión y traspasos**: compras de valores y traspasos entre tus cuentas. Son salidas de efectivo, pero no gasto, y se listan aparte en un bloque plegado.
 - **Sin clase económica**: salidas que todavía no se pueden distinguir y que se cuentan como gasto por prudencia. Usa **Clasificar etiquetas** para ir a **Preferencias → Etiquetas** y asignarles una clase.
 
@@ -60,9 +68,9 @@ Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por
 
 ## Corrige el efectivo disponible
 
-Consulta el [cierre diario de efectivo](Carteras#consulta-el-cierre-diario-de-efectivo) de la cartera activa en **Movimientos**.
+Consulta el [saldo estimado tras cada movimiento](Carteras#consulta-el-saldo-estimado-tras-cada-movimiento) de la cartera activa en **Movimientos**.
 
-Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en EUR y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro.
+Propietarios y editores pueden pulsar **Editar saldo** en la tarjeta **Efectivo disponible**, introducir el saldo real en la moneda mostrada en el diálogo y guardar. Si la cartera combina cuentas, primero elige la cuenta e introduce su saldo, no el total combinado. Guardar el mismo importe no crea ningún registro. **Cancelar**, **Cerrar** o Escape descartan la edición sin guardar.
 
 Guardar un importe distinto registra un cierre de hoy que incluye los movimientos hasta hoy. Conserva la convención de importes brutos o netos de esa cuenta (brutos por defecto), no modifica movimientos y mantiene los cierres anteriores en el registro. Usa **Conciliar efectivo** para elegir una fecha anterior o cambiar la convención. Si no se puede confirmar el guardado, recarga el efectivo y revisa el registro antes de reintentar.
 
@@ -91,11 +99,15 @@ El análisis muestra también las rentas de inversión, las transferencias propi
 ## Resuelve conflictos con excepciones
 
 **Excepciones** muestra primero los conflictos de etiquetas y después las excepciones guardadas. En cada movimiento, elige su clase económica y la dirección del efectivo y pulsa **Guardar excepción**; elige **Excluir del análisis** para dejarlo fuera. **Quitar excepción** devuelve el movimiento a las clases de sus etiquetas. Las excepciones prevalecen sobre las clases de las etiquetas y nunca cambian movimientos ni etiquetas.
+
+La [revisión de efectivo](Mercado-y-asistente#cómo-se-conectan-las-clasificaciones) reutiliza estas excepciones, incluidas las de las fuentes en carteras vinculadas, para explicar propuestas de tratamiento de rentabilidad. No sobrescribe el análisis personal ni un tratamiento de rentabilidad guardado. Si la dirección de una excepción contradice el tipo original del movimiento, pide revisión en lugar de proponer un tratamiento.
+
 ## Define límites mensuales de gasto por etiqueta
 
 1. Crea la etiqueta en **Preferencias → Etiquetas** y asígnala a los movimientos correspondientes.
 2. Abre **Finanzas personales**. Cuando ya tengas límites activos por etiqueta, **Límites de gasto por etiqueta** aparece abierto por defecto para mostrar su estado; si todavía no tienes límites, permanece plegado. Puedes desplegarlo o plegarlo en cualquier momento y Brújula recuerda tu elección durante la sesión.
 3. En cada tarjeta actual, usa la chincheta de la esquina superior derecha para fijar o permitir la actualización automática del límite; el icono relleno y resaltado indica que está fijado. **Editar** y **Eliminar** conservan sus rótulos e incluyen iconos en las acciones inferiores. Para añadir un límite o cambiar un importe, usa **Añadir o cambiar un límite**, debajo de las tarjetas: elige una etiqueta guardada, introduce un límite mensual positivo en EUR registrados y guárdalo. Guardar una etiqueta que ya tiene límite sustituye su importe. **Editar** en una tarjeta carga sus valores en este formulario. Los cambios se aplican al mes en curso al momento.
+   Para quitar un límite, pulsa **Eliminar** en su tarjeta y confirma en el diálogo de la aplicación. Cancela para mantenerlo sin cambios.
 4. Despliega **Cálculos automáticos** para recalcular el plan del mes en curso, incluidas las etiquetas ocultas por el filtro:
    - **Calcular límites de este mes** promedia el límite efectivo de cada etiqueta activa en los seis meses completos anteriores al mes actual. Se cuentan los límites heredados; se excluyen los meses sin un límite aplicable a esa etiqueta. Una etiqueta sin historial de límites recibe en su lugar una estimación según su gasto, por lo que una etiqueta eliminada del plan puede volver si sigue teniendo gasto.
    - **Estimar este mes según el gasto** fija el límite de cada etiqueta en su consumo medio mensual de esos seis meses. Los meses sin gasto cuentan como 0 EUR, para repartir los gastos ocasionales, pero solo desde el mes de tu primer movimiento registrado; se excluyen los meses con datos parciales o no disponibles. Las etiquetas sin datos mantienen su límite.
@@ -110,6 +122,8 @@ El resumen cuenta los límites de las etiquetas seleccionadas. Distingue los lí
 Por defecto, **Ocultar sin gasto** oculta las tarjetas cuyo gasto confirmado es cero. Desactívalo para verlas o gestionarlas; tu elección se recuerda durante la sesión. Los gastos parciales o no disponibles siguen visibles. El recuento de tarjetas refleja ambos filtros, mientras que el resumen sigue incluyendo los límites de las etiquetas seleccionadas, incluso si sus tarjetas están ocultas.
 
 Al cambiar este filtro, ordenar o paginar, la sección se actualiza sin bloquear el resto de la pantalla. Si tarda, muestra **Actualizando límites…** junto a los controles; las tarjetas anteriores permanecen visibles hasta que llegan los resultados.
+
+La cantidad de tarjetas por página se adapta al espacio disponible para completar las filas cuando quedan más límites. La última página puede quedar incompleta.
 
 El filtro cambia las tarjetas visibles, no los importes. Cuentan el consumo y los pagos etiquetados sin clasificar; los reembolsos de consumo reducen el gasto. Se excluyen las inversiones, las transferencias, otras clases explícitas y los cobros sin clasificar. Los conflictos quedan fuera hasta que los resuelvas. Un pago con varias etiquetas puede contar en varios límites, así que no sumes los importes de las tarjetas. Las carteras vinculadas reutilizan las excepciones de origen salvo que tengan una propia; las preferencias de origen no cambian.
 

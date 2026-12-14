@@ -18,7 +18,7 @@ Bring your records together, understand what each figure means, and keep control
 
 | I want to… | Read |
 | --- | --- |
-| Keep everyday records on a phone | [Phone view](Getting-started#6-use-the-phone-view) |
+| Use the application on a phone | [Phones and tablets](Getting-started#6-use-phones-and-tablets) |
 | Create, combine or share portfolios | [Portfolios](Portfolios) |
 | Review household assets, debts and net worth | [Net worth](Wealth) |
 | Organize transactions and future imports | [Labels](Labels) |

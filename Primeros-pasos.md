@@ -18,17 +18,17 @@ Tras la primera carga completa, la aplicación instalada se abre desde su propio
 
 Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
 
-Para identificar la aplicación que tienes abierta, entra en **Preferencias → General** y pulsa **Ver información** en **Acerca de Brújula**. El diálogo muestra la versión, la edición y, cuando se ha incluido al compilar, un identificador abreviado de compilación. **No disponible** significa que no se proporcionó ese identificador; no indica un fallo de actualización. En un teléfono, entra primero en **Más → Abrir vista completa**.
+Para identificar la aplicación que tienes abierta, entra en **Preferencias → General** y pulsa **Ver información** en **Acerca de Brújula**. El diálogo muestra la versión, la edición y, cuando se ha incluido al compilar, un identificador abreviado de compilación. **No disponible** significa que no se proporcionó ese identificador; no indica un fallo de actualización.
 
 ### Elige la apariencia
 
-Abre **Preferencias → General → Tema**, o **Más → Tema** en la vista de teléfono. **Sistema** es la opción predeterminada cuando no has seleccionado un tema: sigue la preferencia clara u oscura que comunica tu navegador o dispositivo y se actualiza automáticamente cuando cambia, sin recargar. Elige **Claro** u **Oscuro** para mantener una apariencia fija; se conserva cualquier selección explícita anterior.
+Abre **Preferencias → General → Tema**. **Sistema** es la opción predeterminada cuando no has seleccionado un tema: sigue la preferencia clara u oscura que comunica tu navegador o dispositivo y se actualiza automáticamente cuando cambia, sin recargar. Elige **Claro** u **Oscuro** para mantener una apariencia fija; se conserva cualquier selección explícita anterior.
 
 La opción guardada **Sistema** sigue siendo automática cuando se incluye en una copia restaurada: cada dispositivo utiliza su propia apariencia, sin heredar el color que tenía el otro.
 
 ## 2. Sincroniza cada dispositivo de forma privada
 
-Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Configurar copia** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. Con la frase recordada y el acceso vigente, la sincronización es automática durante la misma sesión de página. Después de recargar, volver a abrir o caducar el acceso, pulsa **Reconectar con Google** para reanudarla. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
+Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Configurar copia** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. La sincronización automática está desactivada por defecto y puedes activarla si recuerdas la frase. Después de recargar, volver a abrir o caducar el acceso, **Reconectar con Google** solo renueva el permiso: pulsa **Sincronizar ahora** para sincronizar. Si activaste la sincronización automática, se reanuda tras el intervalo elegido y puede crear copias sin otra pulsación. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
 
 Para trasladar una cartera existente a la aplicación unificada, exporta una copia JSON de Brújula desde la versión local o alojada anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia antigua. Las instantáneas existentes de Drive contienen el formato SQLite anterior y el navegador no puede restaurarlas automáticamente; conserva la instalación antigua hasta comprobar la migración JSON.
 
@@ -42,42 +42,50 @@ Comprueba la cartera activa antes de importar o editar. Una cartera creada corre
 
 En las listas de datos, un resaltado discreto sigue al ratón o al foco del teclado. No selecciona el registro; utiliza las casillas o acciones disponibles para hacerlo.
 
+> **Próxima versión:** en las listas paginadas, utiliza las flechas junto al indicador central para ir a la página anterior o siguiente. También puedes enfocar las flechas con el teclado; las que no están disponibles aparecen desactivadas.
+
+### Utiliza las acciones contextuales
+
+Haz clic derecho en un elemento o sección compatible para acceder a acciones rápidas, como editar un movimiento, abrir un objetivo o gestionar una etiqueta. Con el teclado, enfoca el elemento o uno de sus controles y pulsa **Menú** o **Mayús + F10**; utiliza las flechas y **Esc** para desplazarte y cerrar. Las acciones dependen del elemento, tus permisos y la pantalla actual. Los diálogos y ventanas emergentes no ofrecen acciones de la pantalla que queda detrás; donde no hay ninguna acción pertinente, no aparece ningún menú.
+
+Los campos de texto y otros controles de formulario conservan el menú del navegador. El menú rápido no está disponible mientras la privacidad de pantalla oculta datos. En dispositivos táctiles, utiliza los botones existentes; la disponibilidad del gesto de clic derecho depende del dispositivo y del navegador.
+
+### Reconoce una operación en curso
+
+> **Próxima corrección:** se está unificando el procesamiento en acciones y diálogos.
+
+- Una luz recorre el contorno del botón que inicia la operación; las acciones de texto compactas utilizan un suave resplandor y un subrayado punteado. Se conservan el texto, el tamaño y el nombre accesible. Si has reducido el movimiento, se muestra un indicador estático.
+- Una barra descriptiva discreta aparece solo cuando Brújula conoce la cantidad real completada y el total. No predice el tiempo restante.
+- Si hay fases identificables pero no un total medible, una descripción cercana explica la fase actual, sin porcentaje ni un popup de procesamiento separado.
+
+Tras cualquier confirmación necesaria, el indicador empieza antes de la preparación costosa cuando es posible. Las ventanas de autorización del navegador siguen abriéndose desde tu pulsación. No repitas la acción mientras su control esté ocupado; si falla, revisa el mensaje local y vuelve a intentarlo. Los borradores protegidos de los diálogos siguen disponibles.
+
+### Encuentra información
+
+Pulsa la lupa de la cabecera o **Alt + Shift + F** para buscar en la cartera activa desde este dispositivo. El índice se prepara en segundo plano y su progreso solo aparece dentro del buscador. Incluye movimientos, inversiones, etiquetas, objetivos, préstamos, activos y deudas externos, previsiones y algunas secciones. No indexa informes ni el contenido de copias. Muestra hasta 40 resultados: concreta las palabras si necesitas afinar. Si no se pueden cargar algunos datos privados, el buscador lo indica.
+
+> **Próxima corrección:** el buscador espera a que los datos privados terminen de actualizarse antes de indexar el patrimonio y descarta lecturas pendientes si cambias de cartera o sesión. Una actualización temporal no se trata como un fallo de almacenamiento; los fallos reales siguen mostrando el aviso de búsqueda parcial.
+
+Abre un resultado para ir a su información. En movimientos, **Volver** recupera la vista y los filtros anteriores. En el buscador, usa el control de privacidad junto a **Cerrar** para ajustar la privacidad de pantalla, o despliega **Atajo de teclado** para cambiar la combinación o recuperar la predeterminada. Se guarda solo en este navegador; el navegador o el sistema pueden reservar algunas combinaciones.
+
 **Después:** [Importar tus primeros registros](Importaciones) · [Privacidad y copias](Privacidad-y-copias)
 
 ## 5. Lee el Resumen de un vistazo
 
-**Resumen → Resumen** es la pantalla de inicio y no tiene secciones plegadas. Bajo tu patrimonio total agrupa todo en dos categorías: **Mercado** (composición por valor de mercado o coste, posiciones abiertas, evolución histórica si está cargada y actividad de compra; solo aparece si tienes actividad de mercado) y **Movimientos** (entradas, salidas y flujo neto de efectivo del mes frente a los mismos días del mes anterior, gráfico de seis meses, etiquetas con mayor gasto de los últimos tres meses —sin inversión ni traspasos propios— y tus últimos registros). El gráfico de compras conserva visibles los seis meses en pantallas estrechas con valores compactos; los importes exactos siguen disponibles al enfocar o pasar el ratón, y la referencia de media permanece separada de las barras. Una franja final de **Estado de los datos** muestra la cobertura de cotizaciones, los movimientos etiquetados y las ventas por revisar. Las cifras del mes son flujos de efectivo, no ahorro, y un bloque vacío explica qué falta en lugar de mostrar ceros.
+**Resumen → Resumen** es la pantalla de inicio y no tiene secciones plegadas. Bajo tu patrimonio total agrupa todo en dos categorías: **Mercado** (composición por valor de mercado o coste, posiciones abiertas, evolución histórica si está cargada y actividad de compra; solo aparece si tienes actividad de mercado) y **Movimientos** (entradas, salidas y flujo neto de efectivo del mes frente a los mismos días del mes anterior, gráfico de seis meses, etiquetas con mayor gasto de los últimos tres meses —sin inversión ni traspasos propios— y tus últimos registros). El gráfico de compras conserva visibles los seis meses en pantallas estrechas con valores compactos; los importes exactos siguen disponibles al enfocar o pasar el ratón, y la referencia de media permanece separada de las barras. **Estado de los datos** señala los problemas por revisar; el diagnóstico detallado está en Salud de la cartera. Las cifras del mes son flujos de efectivo, no ahorro, y un bloque vacío explica qué falta en lugar de mostrar ceros.
 
 En los gráficos que ofrecen detalles, pasa el ratón por una barra o punto —o desplaza el foco del teclado hasta él— para consultar su fecha o periodo y valor. Las leyendas y notas cercanas explican cada serie; los datos ausentes no se completan.
 
 Si Gemini Nano está disponible, autoriza la IA en **Preferencias → Asistente** para mostrar las acciones opcionales de IA. Elige **Preguntar sobre el resumen** debajo de las cifras de cartera o **Preguntar sobre esta actividad** en la actividad de la cuenta. Brújula prepara una pregunta editable usando solo las cifras visibles y sus limitaciones indicadas. Revísala y pulsa **Enviar**; no se genera una respuesta hasta que la envíes. Esta explicación local no utiliza tu perfil, el historial de conversación ni fuentes externas.
 
-## 6. Utiliza la vista de teléfono
+## 6. Utiliza teléfonos y tabletas
 
-La próxima versión incorpora automáticamente una vista más sencilla en pantallas de teléfono. Tablet y ordenador conservan la aplicación completa. Es la misma aplicación y base de datos, no otra cuenta ni una copia separada de tus registros.
+La aplicación completa está disponible en teléfonos y tabletas. Usa la navegación lateral para abrir Resumen, Cartera, Mercado, Movimientos y Preferencias; amplíala cuando necesites ver los nombres. En pantallas estrechas, abre **Opciones de cabecera** para cambiar el idioma o exportar una copia. La búsqueda y la privacidad de pantalla permanecen en la cabecera.
 
-| En la barra inferior | Qué puedes hacer |
-| --- | --- |
-| **Inicio** | Consultar el efectivo calculado, las entradas/salidas registradas del mes y los cinco últimos movimientos. |
-| **Movimientos** | Buscar, elegir un periodo y abrir los detalles de un registro para editarlo o eliminarlo. La lista se carga progresivamente. |
-| **Añadir** | Registrar un gasto/retirada o ingreso/entrada con importe, concepto y fecha. Elegir el origen de la cuenta cuando haya varios. |
-| **Más** | Abrir la cartera resumida a coste, los mensajes, el tema, las copias o la aplicación completa. |
-
-La lista de movimientos muestra el periodo y el número de resultados en el idioma seleccionado.
-
-![Inicio para teléfono con cifras ficticias de efectivo y navegación fija Inicio, Movimientos, Añadir y Más](https://raw.githubusercontent.com/ShaguiXYZ/brujula-docs/main/assets/phone-home-en.png)
-
-*Vista de teléfono en inglés, con datos ficticios de demostración. El efectivo calculado no es una consulta al saldo bancario.*
-
-Entra en **Más → Abrir vista completa** para importar extractos, registrar inversiones, clasificar, conciliar y utilizar análisis avanzados. En un teléfono, el botón **Vista móvil** de la cabecera completa recupera el diseño sencillo. La elección se recuerda en el navegador actual, sin sincronizarla con otros dispositivos.
+Mientras se carga un destino, una luz recorre su contorno e ilumina suavemente el texto y el contador; el indicador sigue visible con la navegación plegada. Se respeta la preferencia de movimiento reducido.
+Al abrir o plegar la barra, sus iconos, nombres, contadores y datos de cuenta se reorganizan de forma coordinada. En escritorio, el aviso de privacidad aparece o desaparece sin reajustar su texto durante la transición.
+En las tarjetas de límites de gasto, las acciones también se resaltan al pasar el cursor o enfocarlas con el teclado; eliminar un límite usa un tratamiento de advertencia diferenciado.
 
 Cuando las pestañas no caben, un borde difuminado indica que hay más en esa dirección. Desliza o desplaza horizontalmente para verlas; con el teclado, usa las flechas, Inicio o Fin.
 
-Detalles importantes:
-
-- Las entradas y salidas incluyen transferencias y operaciones de inversión: no equivalen automáticamente a salario, consumo o ahorro.
-- Sin un cierre confirmado, el efectivo parte de cero estimados. Los flujos desconocidos y los resúmenes incompletos se identifican expresamente.
-- Introduce un importe positivo en EUR. Incluye los cargos en el total rápido; este formulario no añade una comisión aparte. El gasto se registra como retirada, sin clasificarlo automáticamente como consumo.
-- Movimientos conserva los filtros avanzados existentes y muestra un aviso cuando se aplican. **Restablecer búsqueda y filtros** los elimina y recupera el periodo predeterminado.
-- Las carteras de solo lectura y las enlazadas no ofrecen creación rápida ni modificación directa de registros en esta vista sencilla.
-- El diseño no conecta dispositivos por sí solo. Utiliza el flujo existente de copias cifradas en Drive o una copia JSON verificada, y conserva otra copia independiente.
+El diseño no conecta dispositivos por sí solo. Utiliza copias cifradas en Drive o una copia JSON verificada, y conserva otra copia independiente.

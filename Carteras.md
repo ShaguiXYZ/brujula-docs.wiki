@@ -8,9 +8,31 @@ Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empiez
 
 Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
 
+## Cambia el nombre y describe la cartera
+
+1. Selecciona la cartera y abre **Preferencias → Carteras → Datos de la cartera**.
+2. Como propietario, modifica el nombre (1–80 caracteres) y añade una **Descripción para el análisis** opcional, de hasta 1.000 caracteres.
+3. Pulsa **Guardar cambios**. Si otra sesión ha cambiado esos datos, Brújula no los sobrescribe: conserva tu borrador y recarga para revisar.
+
+Describe su finalidad, horizonte o restricciones; por ejemplo: «Ahorro a largo plazo, revisión trimestral y prioridad a la diversificación». El nombre y la descripción son visibles para los miembros de esa cartera. No incluyas credenciales ni datos sensibles. Cambiarlos no modifica movimientos, fuentes, permisos ni moneda.
+
+La IA puede usar la descripción de la **cartera activa** como contexto declarado, no como hechos financieros verificados ni instrucciones. No sustituye al perfil estructurado de riesgo, horizonte y objetivo. Los análisis acotados a un widget no incorporan este contexto adicional. Con IA local permanece en el dispositivo; Gemini API solo la recibe con tu autorización y privacidad **mínima**. Se omite en privacidad **equilibrada** y **alta**; la privacidad **máxima** mantiene bloqueada la IA externa. Guardarla no inicia un análisis ni autoriza un envío.
+
+## Elige la moneda de la cartera
+
+Al crear una cartera normal, linkada o combinada, selecciona su **moneda de uso**. Se usa en formularios, resúmenes y presentaciones. Brújula normaliza internamente los cálculos financieros a EUR y conserva por movimiento el importe original, la divisa, el tipo usado y su fecha.
+
+Consulta la moneda en **Preferencias → Carteras → Moneda de la cartera**. Es fija desde la creación: este bloque informativo ya no está en las preferencias generales y no permite reinterpretar los datos cambiando de moneda.
+
+Un movimiento USD no se convierte con el cambio de hoy: usa el tipo aplicable a su fecha. Si no existe un tipo fiable y suficientemente reciente, no guarda un movimiento parcialmente convertido ni fabrica un total. Las cotizaciones, efectivo, costes y rentabilidad se convierten antes de sumarse; no se mezclan directamente EUR y USD. La moneda de la cartera cambia con ella al navegar, por lo que los totales comparados mantienen un criterio coherente.
+
+Los datos originales aparecen en la explicación del importe cuando no estaban en EUR. Las copias y restauraciones conservan esta trazabilidad.
+
 ## Elige una cartera principal
 
 Si tienes varias carteras, abre **Preferencias → Carteras** y elige una **Cartera principal**. Brújula la abre al iniciar la aplicación. Desmarca **Abrir siempre la principal al iniciar** para conservarla marcada pero retomar la última cartera usada. Si la principal ya no existe o pierdes el acceso, Brújula abre sin avisos la última usada o la primera disponible. La elección se guarda en este dispositivo para tu cuenta, así que configúrala en cada dispositivo.
+
+En el selector superior, una estrella identifica la cartera principal configurada, aunque estés consultando otra.
 
 ## Elimina una cartera local
 
@@ -30,24 +52,48 @@ En **Movimientos** y en **Resumen → Últimos movimientos**, **Efectivo** muest
 
 Los cambios de mes se marcan dentro de la fecha de la primera fila visible, por ejemplo **ENE 2026 · 16**, sin añadir cabeceras, filas ni separaciones. Se conserva el día real: indica dónde empieza un mes en la lista mostrada, no necesariamente su primer día de calendario. La misma señal respeta los filtros y la carga continuada en los widgets y las listas de movimientos relacionados; el planificador conserva sus fechas compactas.
 
-## Consulta el cierre diario de efectivo
+## Confirma el historial desde la apertura
 
-La segunda línea discreta bajo cada importe muestra **Cierre**, el efectivo calculado al final del día del movimiento, en **EUR**. No es el saldo inmediatamente posterior a esa operación concreta. Todas las filas del mismo día comparten cierre, también en la vista simplificada del teléfono; la búsqueda, los filtros y los cinco últimos movimientos no recortan el historial utilizado.
+Si una cuenta empezó con efectivo cero y has registrado **todos** sus movimientos desde la apertura, puedes declarar esa base en vez de introducir un saldo de extracto:
 
-La misma línea aparece en los widgets de últimos movimientos. Siempre corresponde a la **cartera activa**, incluidos los orígenes independientes de carteras combinadas o linkadas; no es un subtotal por etiqueta. El planificador mensual y los movimientos relacionados con objetivos no muestran este cierre.
+1. Abre la cartera de origen editable y entra en **Cartera → Análisis de efectivo → Confirmar historial desde apertura**. En una cartera linkada, hazlo en la cartera fuente.
+2. Selecciona la cuenta cuando haya varias y comprueba la convención: en importes **brutos**, las comisiones e impuestos se descuentan aparte; en **netos** ya están incluidos.
+3. Revisa la cuenta, la fecha y las consecuencias antes de confirmar. Brújula guarda cero al cierre del día anterior al primer movimiento registrado. No modifica movimientos ni unidades y conserva los cierres posteriores.
 
-- Una conciliación se aplica en su **fecha efectiva**, no el día en que se registra. Ya incluye todo ese día; solo se añaden los movimientos posteriores con su criterio bruto/neto. Se ignoran las conciliaciones anuladas.
+Esta declaración depende de ti: **no es un extracto ni verifica que falten movimientos**. Puede permitir calcular rentabilidad histórica cuando también hay suficiente cobertura de cotizaciones y el resto de datos necesarios. Si aparece después un movimiento de la misma cuenta anterior o igual a esa base, el efectivo afectado deja de estar disponible hasta corregir la confirmación o disponer de un cierre posterior aplicable. Puedes anular una confirmación incorrecta en el registro de saldos. No uses esta opción si la cuenta empezó con efectivo o inversiones que no están representados en los registros.
+
+## Revisa la salud de la cartera
+
+En **Cartera → Detalle de la cartera**, despliega **Salud de la cartera**. Es una revisión voluntaria de la cartera activa, no de bienes o deudas externos. Reúne cuentas sin saldo registrado, diferencias entre cierres de efectivo consecutivos de cada cuenta, ventas sin unidades registradas suficientes, posiciones abiertas sin cierre compatible, exclusiones del histórico ya cargado y posibles solapamientos detectados entre fuentes linkadas. Puedes acceder también desde el aviso de la gráfica de rentabilidad.
+
+Para una diferencia de efectivo, compara las fechas y los saldos con tus extractos; revisa después los movimientos entre ambas fechas, sus comisiones e impuestos y el criterio bruto o neto. **Revisar movimientos** abre la lista: ajusta las fechas y los demás filtros para evitar que oculten registros. **Abrir saldos de efectivo** abre el registro de conciliaciones. Si la cartera es linkada, los saldos se corrigen en su cartera de origen.
+
+La comparación usa importes convertidos a EUR en la fecha de cada registro: una variación del tipo de cambio también puede producir diferencias y esta revisión no separa su efecto. El primer cierre de una cuenta no tiene un cierre anterior registrado con el que compararse; puedes consultar esos puntos de partida por separado. Estas comprobaciones no verifican los extractos, no garantizan que el historial esté completo y no consultan nuevos precios. La revisión de históricos solo muestra exclusiones del histórico ya cargado; el análisis de rentabilidad puede usar una cobertura distinta.
+
+Si una inversión no tiene un histórico fiable, **Revisar selección histórica** abre una [exclusión voluntaria y reversible](Mercado-y-asistente#excluye-temporalmente-una-inversión-del-histórico); no modifica la valoración actual ni los registros.
+
+Un posible solapamiento puede ser legítimo y revisarlo no elimina movimientos. Ningún diagnóstico modifica datos ni atribuye automáticamente una diferencia a ganancias o aportaciones. **No registres un saldo solo para hacer desaparecer un aviso**; si no puedes verificar la causa, conserva los registros y consulta tus documentos.
+
+## Consulta el saldo estimado tras cada movimiento
+
+La segunda línea bajo cada importe muestra el efectivo estimado tras ese movimiento, en la **moneda de uso de la cartera**. Se reconstruye desde el cierre de su día, descontando los movimientos posteriores de ese día según el orden de la lista completa. Como no siempre se conoce la hora real, el orden dentro de un día es orientativo, no un extracto bancario. La búsqueda, los filtros y los cinco últimos movimientos no recortan el historial utilizado ni cambian el saldo de una fila.
+
+La misma línea aparece en los widgets de últimos movimientos. Siempre corresponde a la **cartera activa**, incluidos los orígenes independientes de carteras combinadas o linkadas; no es un subtotal por etiqueta. El planificador mensual y los movimientos relacionados con objetivos no muestran este saldo.
+
+- Una conciliación se aplica en su **fecha efectiva**, no el día en que se registra. Ya incluye todo ese día; solo se añaden los movimientos posteriores con su criterio bruto/neto. Para reconstruir saldos dentro de ese día, cualquier diferencia de conciliación queda implícita antes de los movimientos: no se conoce su momento real. Se ignoran las conciliaciones anuladas.
 - Antes de una conciliación aplicable, **Relativo** indica un acumulado desde 0 EUR estimados. Nunca se usa un cierre posterior para inventar un saldo anterior. Las aperturas y cierres derivados de importaciones siguen siendo calculados, no saldos bancarios verificados de forma independiente.
 - En una cartera linkada o con varios orígenes, cada origen registrado respeta sus propios cierres efectivos antes de sumar los importes. Si falta un cierre aplicable en algún origen, el total sigue siendo **Relativo**. No se puede reconstruir el historial no registrado.
-- El cierre se sustituye por `—` en fechas futuras, ante historial o fuentes no disponibles, flujos desconocidos o totales fuera de los límites seguros. Un cierre efectivo posterior puede resolver los flujos anteriores desconocidos desde su propia fecha.
+- El saldo se sustituye por `—` en fechas futuras, ante historial o fuentes no disponibles, flujos desconocidos que impiden reconstruirlo o totales fuera de los límites seguros. Un cierre efectivo posterior puede resolver los flujos anteriores desconocidos desde su propia fecha.
 
 Enfoca o pulsa el control informativo de esa segunda línea para consultar el cálculo y sus límites. Solo usa registros guardados: no es una consulta bancaria en directo ni el valor de tus inversiones.
+
+El saldo del último movimiento coincide con el efectivo disponible solo si no hay conciliaciones posteriores, movimientos posteriores ni diferencias por conversión de moneda entre fechas.
 
 Interprétalo como **liquidez, no como ingresos, gastos o rentabilidad**. Las compras reducen el efectivo y las ventas lo aumentan; una recepción gratuita de títulos no aporta efectivo. Las transferencias entre tus propias cuentas registradas se compensan en el total solo cuando constan ambos lados, salvo las comisiones. Si tienen fechas distintas, puede aparecer un desfase temporal de efectivo. Una conciliación puede cambiar el saldo calculado sin crear ingresos ni movimientos.
 
 ## Añade o edita un movimiento
 
-En **Movimientos**, pulsa **Añadir** para registrar una operación como aparece en el extracto. Los importes se anotan en euros; revisa o completa los datos antes de guardar. Para cambiar un registro existente, pulsa **Editar** en su fila. El origen de la cuenta y la identidad del movimiento no se pueden cambiar en ese formulario.
+En **Movimientos**, pulsa **Añadir** para registrar una operación como aparece en el extracto. Introduce los importes en la moneda de la cartera; Brújula los normaliza a EUR y conserva los originales. Para cambiar un registro existente, pulsa **Editar** en su fila: si procede de otra moneda, el formulario muestra de nuevo sus importes originales. El origen de la cuenta y la identidad del movimiento no se pueden cambiar en ese formulario.
 
 El formulario se abre en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la lista; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
@@ -66,9 +112,9 @@ El saldo guardado sustituye la posición calculada de ese activo en la fecha ele
 ## Crea una cartera linkada
 
 1. Abre **Preferencias → Carteras → Crear cartera linkada**.
-2. Ponle un nombre y selecciona una o varias carteras propias. No se puede usar otra cartera linkada como origen.
+2. Ponle un nombre, selecciona la moneda de uso y elige una o varias carteras propias. No se puede usar otra cartera linkada como origen.
 3. Elige fuentes que representen cuentas y movimientos sin solaparse. El vínculo **no copia ni deduplica** los registros: si seleccionas varias veces la misma cuenta o movimiento, se contará varias veces y los totales podrían quedar inflados.
-4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada. Las clasificaciones de finanzas personales hechas en una cartera fuente también se aplican en la linkada, salvo que clasifiques allí el movimiento.
+4. Crea el vínculo. Los movimientos, saldos y regularizaciones se consultan desde las fuentes y conservan una base canónica EUR antes de agregarse; la moneda de la vista linkada solo cambia su presentación coherente. Editar o eliminar un movimiento en la vista linkada cambia el registro de origen; las etiquetas se sincronizan con las fuentes. Los límites mensuales pertenecen a la cartera linkada. Las clasificaciones de finanzas personales hechas en una cartera fuente también se aplican en la linkada, salvo que clasifiques allí el movimiento.
 5. Para cambiar las fuentes más adelante, abre **Preferencias → Carteras → Gestionar carteras fuente**. Si alguna fuente no está disponible, aparece un aviso encima de la sección. Añade una cartera propia no linkada o quita una fuente; debe quedar al menos una. Al quitarla, sus movimientos y etiquetas permanecen en la original y dejan de mostrarse en la linkada. Los límites mensuales propios de la linkada no cambian.
 6. Para eliminar el vínculo por completo, elimina la cartera linkada. No se puede eliminar una cartera fuente mientras tenga vínculos.
 
@@ -86,7 +132,7 @@ Los saldos de efectivo y las regularizaciones son de solo lectura en una cartera
 
 ## Combina dos carteras
 
-1. Selecciona dos carteras propias con contenido.
+1. Selecciona dos carteras propias con contenido y elige la moneda de uso del resultado.
 2. Revisa si representan cuentas independientes o la misma cuenta real completa.
 3. Comprueba la vista previa y los avisos.
 4. Crea la combinación y comprueba sus totales.

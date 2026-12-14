@@ -38,6 +38,16 @@ Available-update notices offer **Don't remind for this version**, so a later rel
 
 Choices apply to your user in this browser; they are not synchronized or included in backups. To recover hidden reminders, choose **Settings → General → Restore messages** and reload to reset any session-only postponements. You can still connect Drive or check its state from Settings.
 
+## Search text appears before the results change
+
+Text filters keep typing immediate and update results after a brief pause, so a burst of keystrokes does not repeatedly rebuild the list. Press **Enter** or clear the field to skip that pause; the interface still gets an opportunity to show processing before applying the filter.
+
+The search field shows local activity while its filter is pending, without moving surrounding controls. Continue typing to replace the pending query. Closing a dialog or changing the relevant workspace cancels obsolete work; text composition is allowed to finish before searching.
+
+Selecting an item or changing a non-text filter remains immediate. Market-provider searches still require their existing explicit search action: typing does not introduce automatic remote requests.
+
+When navigation takes time, a light follows the initiating menu button's outline, including with the sidebar collapsed. Its label, count, size and accessible name are preserved; no extra popup is opened.
+
 ## Inspect performance locally
 
 A hidden, optional analyzer helps investigate slow screens without adding artificial delays.

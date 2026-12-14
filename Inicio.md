@@ -18,7 +18,7 @@ Reúne tus registros, comprende qué significa cada cifra y mantén el control d
 
 | Quiero… | Consultar |
 | --- | --- |
-| Llevar mis registros diarios desde un teléfono | [Vista de teléfono](Primeros-pasos#6-utiliza-la-vista-de-teléfono) |
+| Utilizar la aplicación en un teléfono | [Teléfonos y tabletas](Primeros-pasos#6-utiliza-teléfonos-y-tabletas) |
 | Crear, combinar o compartir carteras | [Carteras](Carteras) |
 | Consultar activos, deudas y patrimonio neto | [Patrimonio](Patrimonio) |
 | Organizar movimientos y futuras importaciones | [Etiquetas](Etiquetas) |

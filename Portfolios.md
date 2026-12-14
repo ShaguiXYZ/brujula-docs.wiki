@@ -8,9 +8,31 @@ Manage portfolios in **Preferences → Portfolios**. A new portfolio starts priv
 
 Members may see the portfolio's financial records according to their role. Your labels remain private to you.
 
+## Rename and describe a portfolio
+
+1. Select the portfolio and open **Preferences → Portfolios → Portfolio details**.
+2. As its owner, edit the name (1–80 characters) and add an optional **Description for analysis**, up to 1,000 characters.
+3. Choose **Save changes**. If another session changed those details, Brújula does not overwrite them: keep your draft and reload to review.
+
+Describe its purpose, horizon or constraints; for example, “Long-term savings, quarterly reviews and a focus on diversification.” The name and description are visible to that portfolio's members. Do not include credentials or sensitive data. Changes do not affect transactions, sources, permissions or currency.
+
+AI can use the **active portfolio's** description as declared context, not verified financial facts or instructions. It does not replace the structured risk, horizon and objective profile. Widget-scoped analyses do not include this additional context. With local AI it stays on-device; Gemini API receives it only with your authorization and **minimal** privacy. It is omitted under **balanced** and **high** privacy; **maximum** privacy keeps external AI blocked. Saving does not start an analysis or authorize a transfer.
+
+## Choose the portfolio currency
+
+When creating a regular, linked or combined portfolio, select its **working currency**. It is used in forms, summaries and presentation. Brújula internally normalizes financial calculations to EUR and retains each transaction's original amount, currency, rate and date.
+
+Check it under **Preferences → Portfolios → Portfolio currency**. It is fixed at creation: this informational block is no longer in general preferences and does not allow reinterpreting records by changing currency.
+
+A USD movement is not converted using today's rate: it uses the rate applicable to its date. When a reliable, sufficiently recent rate is unavailable, Brújula does not save a partly converted movement or invent a total. Quotes, cash, costs and returns are converted before aggregation; EUR and USD are never added directly. Switching portfolios also switches the working currency so comparisons stay consistent.
+
+Original values appear in the amount explanation when the source was not EUR. Backups and restores retain this evidence.
+
 ## Choose a primary portfolio
 
 With more than one portfolio, open **Preferences → Portfolios** and pick a **Primary portfolio**. Brújula opens it when the app starts. Clear the **Always open the primary on start** option to keep the primary marked but resume the last portfolio you used instead. If the primary no longer exists or you lose access, Brújula silently opens the last used or the first available portfolio. The choice is stored on this device for your account, so set it on each device.
+
+In the header selector, a star identifies your configured primary portfolio, even while you are viewing another one.
 
 ## Delete a local portfolio
 
@@ -30,24 +52,48 @@ In **Transactions** and **Summary → Recent transactions**, **Cash amount** sho
 
 Month changes are marked within the first visible row's date, for example **JAN 2026 · 16**, without extra headings, rows or spacing. The actual day is retained: this means the start of a month in the displayed list, not necessarily its first calendar day. The same cue follows filters and continued loading in transaction widgets and related-movement lists; planner lists keep their compact dates.
 
-## Read the daily cash close
+## Confirm history since opening
 
-The quiet second line below each cash amount shows **Close**, the calculated cash at the end of that transaction's day, in **EUR**. It is not the balance immediately after that individual transaction. All rows on the same day share the same close, including in the simplified phone view; search, filters and the five-row recent list do not reduce the history used.
+If an account started with zero cash and you have recorded **all** its transactions since opening, you can declare that starting point instead of entering a statement balance:
 
-The same line appears in recent-transaction widgets. It always refers to the **active portfolio**, including its independent origins in combined snapshots or linked portfolios; it is not a label subtotal. The monthly planner and goal-related movements do not show this close.
+1. Open the editable source portfolio and choose **Portfolio → Cash analysis → Confirm history since opening**. For a linked portfolio, do this in its source portfolio.
+2. Select the account if there is more than one and check the amount convention: **gross** amounts deduct fees and taxes separately; **net** amounts already include them.
+3. Review the account, date and consequences before confirming. Brújula records zero at the end of the day before the first recorded transaction. It does not change transactions or units, and later closes remain.
 
-- A reconciliation applies on its **effective date**, not the day it was entered. It already includes that entire day; only later transactions are added using its gross/net convention. Voided reconciliations are ignored.
+This is your declaration: **it is not a statement and cannot verify missing transactions**. It may make historical performance available when sufficient price coverage and the other required data are also present. If a transaction from that account is later found on or before that starting date, affected cash becomes unavailable until you correct the confirmation or an applicable later close is available. You can void an incorrect confirmation in the cash balance log. Do not use this option if the account started with cash or investments not represented in the records.
+
+## Review portfolio health
+
+In **Portfolio → Portfolio details**, expand **Portfolio health**. This optional review covers the active portfolio, not external assets or debts. It brings together accounts without a recorded balance, differences between consecutive cash closes for each account, sales without sufficient recorded units, open positions without a compatible close, exclusions from already loaded history, and possible overlaps detected between linked sources. You can also open it from the historical return chart's notice.
+
+For a cash difference, compare the dates and balances with your statements, then review transactions between those dates, their fees and taxes, and the gross/net convention. **Review transactions** opens the list: adjust the dates and other filters so they do not hide records. **Open cash balances** opens the reconciliation log. In a linked portfolio, balances are corrected in the source portfolio.
+
+The comparison uses amounts converted to EUR on each record's date: exchange-rate changes can also create differences, and this check does not isolate their effect. An account's first close has no earlier recorded close to compare; you can inspect these starting points separately. These checks do not verify statements, guarantee complete history or request new prices. History coverage only reports exclusions from already loaded history; performance analysis may use different coverage.
+
+If an investment has no reliable history, **Review historical selection** opens a [voluntary, reversible exclusion](Market-and-assistant#temporarily-exclude-an-investment-from-history); it does not change current valuation or records.
+
+A possible overlap may be legitimate, and reviewing it does not delete transactions. No diagnostic changes records or automatically attributes a difference to gains or contributions. **Do not record a balance merely to make a notice disappear**; if you cannot verify the cause, leave the records unchanged and consult your documents.
+
+## Read estimated cash after each transaction
+
+The second line below each cash amount shows estimated cash after that transaction, in the **portfolio's working currency**. It is reconstructed from that day's close by subtracting later transactions on the same day in the full list order. Actual times are not always known, so the order within a day is approximate, not a bank statement. Search, filters and the five-row recent list do not reduce the history used or change a row's balance.
+
+The same line appears in recent-transaction widgets. It always refers to the **active portfolio**, including its independent origins in combined snapshots or linked portfolios; it is not a label subtotal. The monthly planner and goal-related movements do not show this balance.
+
+- A reconciliation applies on its **effective date**, not the day it was entered. It already includes that entire day; only later transactions are added using its gross/net convention. When reconstructing that day's transactions, any reconciliation difference is implicitly placed before them: its actual timing is unknown. Voided reconciliations are ignored.
 - Before an applicable reconciliation, **Relative** means accumulation from an estimated EUR 0. A later close is never used to invent an earlier balance. Import-derived opening balances and closes remain calculated, not independently verified bank balances.
 - In a linked or multi-origin portfolio, each recorded origin follows its own effective closes before the amounts are added. If an origin has no applicable close, the combined amount remains **Relative**. Unrecorded history cannot be reconstructed.
-- `—` replaces the close for future dates, unavailable history or sources, unknown cash flows, or unsafe totals. A later effective close can resolve earlier unknown flows from that date onward.
+- `—` replaces the balance for future dates, unavailable history or sources, unknown cash flows that prevent reconstruction, or unsafe totals. A later effective close can resolve earlier unknown flows from that date onward.
 
 Focus or tap the secondary line's information control for the calculation and its limitations. This uses saved records only: it is neither a live bank lookup nor the value of your investments.
+
+The latest transaction balance matches available cash only when there are no later reconciliations, later transactions or differences caused by currency conversion across dates.
 
 Read it as **liquidity, not income, spending or return**. Purchases reduce cash and sales increase it; a free securities receipt adds no cash. Transfers between your own recorded accounts cancel in the total only when both sides have been recorded, apart from any fees. Different posting dates can leave a temporary cash gap. A reconciliation can change the calculated balance without creating income or a transaction.
 
 ## Add or edit a transaction
 
-In **Transactions**, choose **Add** to enter a movement as shown on your statement. Amounts are recorded in euros; review or complete details before saving. To change an existing record, choose **Edit** on its row. The account origin and transaction identity cannot be changed in that form.
+In **Transactions**, choose **Add** to enter a movement as shown on your statement. Enter amounts in the portfolio currency; Brújula normalizes them to EUR and retains the original values. To change an existing record, choose **Edit** on its row: a foreign-currency record reopens with its original amounts. The account origin and transaction identity cannot be changed in that form.
 
 The form opens in a focused dialog. Cancel, Close or Escape returns to the list; if you changed the form, Brújula asks before discarding those changes.
 
@@ -66,9 +112,9 @@ The saved balance replaces the calculated position for that asset at the selecte
 ## Create a linked portfolio
 
 1. Open **Preferences → Portfolios → Create linked portfolio**.
-2. Name the link and select one or more portfolios you own. A linked portfolio cannot be used as a source.
+2. Name the link, choose its working currency and select one or more portfolios you own. A linked portfolio cannot be used as a source.
 3. Choose sources that represent non-overlapping accounts and transactions. Links do **not** copy or deduplicate records: selecting the same account or movement more than once counts it more than once and can overstate totals.
-4. Create the link. Transactions, cash balances and position adjustments are read from the sources. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio. Personal-finance classifications made in a source portfolio also apply in the linked view unless you classify the transaction there.
+4. Create the link. Transactions, cash balances and position adjustments are read from the sources and retain the canonical EUR calculation base before aggregation; the linked portfolio's currency provides consistent presentation. Editing or deleting a transaction in the linked view changes its source record; label changes sync with the sources. Monthly spending limits belong to the linked portfolio. Personal-finance classifications made in a source portfolio also apply in the linked view unless you classify the transaction there.
 5. To change sources later, open **Preferences → Portfolios → Manage source portfolios**. An unavailable-source warning appears above this section when applicable. Add an owned non-linked portfolio or remove a source; at least one source must remain. Removing a source leaves its transactions and labels in the original and removes them from the linked view. The linked portfolio's monthly limits are unchanged.
 6. To remove the link entirely, delete the linked portfolio. A source portfolio cannot be deleted while a link refers to it.
 
@@ -86,7 +132,7 @@ Cash balances and position adjustments are read-only in a linked portfolio; chan
 
 ## Combine two portfolios
 
-1. Select two nonempty portfolios you own.
+1. Select two nonempty portfolios you own and choose the result's working currency.
 2. Review whether they represent independent accounts or the same complete real account.
 3. Review the preview and warnings before confirmation.
 4. Create the combined portfolio and check its totals.
