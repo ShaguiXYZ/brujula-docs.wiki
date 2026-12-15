@@ -82,6 +82,12 @@ The economic class belongs to the label, not to each transaction. In **Preferenc
 
 Principal received or repaid is neither income nor consumption. Period debt is the cash inflows less outflows classified this way: **it is not the outstanding balance**. Use this class only when the entire transaction's cash is principal, with no mixed interest or fees. Investment tax is shown as outflows less refunds, separately from purchases and consumption. It does not automatically adjust performance, income or recorded surplus: check its nature and avoid double-counting withholding already included in another transaction. For a payment combining principal and interest, do not treat a single class as a breakdown; retain that limitation until verifiable amounts and a supported breakdown are available.
 
+To use a verifiable breakdown, open **Net worth → Loans and amortization**, record principal, interest and fees in the history, and reconcile that entry with its bank transaction. When the reconciliation remains valid and the breakdown is not estimated, Brújula counts principal as debt and interest and fees as consumption without duplicating the transaction. Individual exceptions take precedence and replace the entire split.
+
+A withdrawal with a loan-linked label that lacks a valid reconciliation or has an estimated breakdown awaits review and is excluded from consumption, spending limits and the planner; it is not assumed to be entirely spending. Check whether it really belongs to the loan: if it has another purpose, change its labels or assign an individual exception. These exclusions can make comparisons and forecasts partial. The planner's margin excludes principal flows and is not available cash.
+
+In **Personal analysis → Exceptions**, choose **All transactions** and search for the payment to see its recorded components. The breakdown is retained without saving anything. Only if the entire transaction needs different treatment, open **Change classification**, explicitly choose its class and save the exception: it replaces the split for the whole transaction. The partial-total notice offers **Go to net worth** to review loans.
+
 Update Brújula on all your devices before using the new classes or restoring backups. JSON backups containing them use version 16, which older versions cannot read.
 
 Without an economic class, a label is neutral for the personal analysis. Spending limits still count its outgoing payments, because the label already states what the payment was for.
