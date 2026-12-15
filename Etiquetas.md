@@ -178,7 +178,7 @@ En la lista de movimientos, usa las casillas de las filas o **Seleccionar filtra
 
 Seleccionar movimientos no altera el orden de la tabla. En el editor aparecen primero las etiquetas asignadas a todos o a algunos de los movimientos seleccionados, respetando el orden del catálogo dentro de cada grupo. Una casilla marcada indica que todos tienen la etiqueta; un guion indica que solo algunos. Al desmarcarla, se quita únicamente donde ya estaba asignada. Al marcar una etiqueta no asignada, se aplica a todos los movimientos seleccionados: puedes combinar altas y bajas en un mismo guardado. **Guardar + vincular** también aplica las etiquetas nuevas elegidas en esta edición a futuros movimientos del activo.
 
-Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. En local se guardan hasta 10.000 asignaciones por lote, en una transacción SQLite; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. El almacenamiento del navegador/PWA guarda hasta 10.000 asignaciones en un lote atómico; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
 
 ## Filtra movimientos por etiquetas
 

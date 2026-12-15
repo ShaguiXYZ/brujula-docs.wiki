@@ -178,7 +178,7 @@ In the transactions list, use row checkboxes or **Select filtered** in the selec
 
 Selecting transactions does not reorder the table. In the label editor, labels assigned to all or some of the selection appear first, with catalog order within each group. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
 
-Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Locally, up to 10,000 assignments are saved in one SQLite transaction per batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Browser/PWA storage saves up to 10,000 assignments in one atomic batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
 
 ## Filter transactions by labels
 

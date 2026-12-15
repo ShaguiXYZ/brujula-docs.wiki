@@ -14,7 +14,7 @@ Abre [brujulaxyz.web.app](https://brujulaxyz.web.app/) en Chrome, Edge o Safari.
 
 En **Preferencias → General**, abre **Ver instrucciones** para consultar los pasos de tu dispositivo. El botón **Instalar** aparece ahí solo cuando el navegador ofrece la instalación.
 
-Tras la primera carga completa, la aplicación instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina la base local de ese dispositivo.
+Tras la primera carga completa, la PWA instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina los datos locales de ese dispositivo.
 
 Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
 
@@ -30,7 +30,7 @@ La opción guardada **Sistema** sigue siendo automática cuando se incluye en un
 
 Abre **Preferencias → Datos y copias**, elige una frase de al menos 12 caracteres y conecta tu cuenta de Google; en un dispositivo sin vincular, un aviso descartable **Configurar copia** en la parte superior te lleva allí. Brújula cifra cada copia en el dispositivo antes de guardarla en el espacio privado de datos de aplicación de tu Drive. La sincronización automática está desactivada por defecto y puedes activarla si recuerdas la frase. Después de recargar, volver a abrir o caducar el acceso, **Reconectar con Google** solo renueva el permiso: pulsa **Sincronizar ahora** para sincronizar. Si activaste la sincronización automática, se reanuda tras el intervalo elegido y puede crear copias sin otra pulsación. Brújula nunca abre la ventana de Google en segundo plano ni combina copias distintas.
 
-Para trasladar una cartera existente a la aplicación unificada, exporta una copia JSON de Brújula desde la versión local o alojada anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia antigua. Las instantáneas existentes de Drive contienen el formato SQLite anterior y el navegador no puede restaurarlas automáticamente; conserva la instalación antigua hasta comprobar la migración JSON.
+Para trasladar una cartera existente al navegador/PWA, exporta una copia JSON de Brújula desde la versión anterior, abre la nueva dirección y pulsa **Importar copia**. Revisa la cartera activa y el informe antes de retirar o sobrescribir la copia anterior. Algunas instantáneas antiguas de Drive usan un formato que el navegador/PWA no puede restaurar directamente; exporta y verifica una copia JSON desde la versión anterior.
 
 ## 3. Conserva una segunda copia
 

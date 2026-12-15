@@ -14,7 +14,7 @@ Open [brujulaxyz.web.app](https://brujulaxyz.web.app/) in Chrome, Edge or Safari
 
 In **Preferences → General**, use **Show instructions** for your device. The **Install** button appears there only when the browser offers an installation prompt.
 
-After the first complete load, the installed application opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local database.
+After the first complete load, the installed PWA opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local data.
 
 When a new version is available, Brújula can offer **Update** or **Later**. Save unfinished work before updating. An older installation affected by a missing update notice may need one manual reload after the fix is published; do not clear site data.
 
@@ -30,7 +30,7 @@ The saved **System** option remains automatic when included in a restored copy: 
 
 Open **Preferences → Data & backups**, choose a passphrase of at least 12 characters and connect your Google account; on a device without a link, a dismissible **Set up backup** banner at the top takes you there. Brújula encrypts each copy on the device before saving it in the private app-data area of your Drive. Automatic synchronization is off by default and can be enabled if you remember the passphrase. After a reload, reopening or expiry, **Reconnect with Google** only renews access: select **Synchronize now** to sync. If automatic synchronization is enabled, it resumes after the selected interval and may create copies without another click. Brújula never opens Google's window in the background or merges different copies.
 
-To move an existing portfolio into the unified application, export a Brújula JSON backup from the previous local or hosted version, open the new address and use **Import backup**. Review the active portfolio and import report before removing or overwriting the old copy. Existing Drive snapshots contain the older SQLite format and cannot be restored automatically by the browser application; keep the old installation until the JSON migration has been verified.
+To move an existing portfolio into the browser/PWA, export a Brújula JSON backup from the previous version, open the new address and use **Import backup**. Review the active portfolio and import report before retiring or overwriting the previous copy. Some older Drive snapshots use a format that the browser/PWA cannot restore directly; export and verify a JSON backup from the previous version instead.
 
 ## 3. Keep a second backup
 
