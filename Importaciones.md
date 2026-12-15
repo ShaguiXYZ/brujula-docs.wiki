@@ -42,6 +42,10 @@ Con **Recordar ajustes y equivalencias en este navegador** activado (por defecto
 
 Las equivalencias no completan unidades, importes ni fechas, no evitan la validación del formato original ni reescriben movimientos guardados. Un extracto de efectivo sigue sin aportar las unidades necesarias para una compra o venta. Si cambiar el significado contradice una operación ya guardada, se mantiene la revisión de identidad existente. Las copias JSON de Brújula conservan sus tipos validados y no se reclasifican.
 
+En **Ajustar mapeo de columnas**, cada campo indica si es obligatorio para el formato, opcional o necesario según el movimiento. Las compras y ventas necesitan activo, unidades e importe o precio; un dividendo necesita activo e importe y una recepción gratuita necesita activo y unidades. El proveedor puede obtener algunos datos de otras columnas o completar el concepto de efectivo. Sus comprobaciones originales siguen vigentes.
+
+Si una fila no aporta datos válidos, abre **Datos que necesitan revisión** en el resumen para ver el tipo, la información ausente y las columnas relacionadas. Una misma fila puede aparecer en varios motivos; estos recuentos no se suman. Corrige el archivo o el mapeo y comprueba la vista previa actualizada. Las filas inválidas no se importan. En la importación universal, los motivos aparecen por fila en la revisión.
+
 Solo continúan las filas válidas; un tipo desconocido sin relacionar se excluye sin bloquear las compatibles. Nunca se adivina que un tipo desconocido significa «Otro». Las equivalencias son preferencias privadas de este dispositivo/navegador: no se comparten con colaboradores, se sincronizan con otros dispositivos ni se incluyen en las copias de cartera. Si no pueden leerse, puedes importar manualmente sin sobrescribir reglas ilegibles. Si falló su guardado después de guardar los movimientos, el resultado lo indica: revisa los tipos la próxima vez en lugar de repetir una importación ya completada.
 
 ## Reutiliza la configuración de importación de una cartera
