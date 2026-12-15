@@ -118,6 +118,8 @@ An older browser/mobile recovery operation may also show **Review pending repair
 
 Market provider and closing-price caches are gradually moved to this browser's local IndexedDB storage. An old cache is removed only after its copy is verified; if migration fails, it remains in place. These caches are not part of Drive backups and may need to be fetched again. Other caches and preferences may still occupy local storage.
 
+In **Preferences → Data & backups**, Brújula shows the browser's estimated local usage and, when supported, lets you request persistent device storage. A granted request reduces the chance that the browser evicts the local database, but it is not an online backup. Keep the independent JSON export and an encrypted Drive copy; storage estimates and persistence decisions can change with browser or device availability.
+
 If a browser/mobile restore remains pending, Brújula checks the restored data before resuming synchronization. Do not edit or clear the browser data while verification is pending. If prompted, enter the same passphrase and select **Check restore**, then authorize the linked Google account so Brújula can verify the encrypted history. If the recorded revision is missing, Brújula can use a uniquely matching current branch only after authenticating the complete history and matching the copy's contents. A historical restore also requires a matching authenticated base. This check does not upload or delete copies.
 
 When loading restored personal-finance preferences, Brújula waits for any ongoing private-cache refresh. A temporary refresh is not a damaged-copy diagnosis; genuine concurrent changes and storage failures still stop that load and require review.
