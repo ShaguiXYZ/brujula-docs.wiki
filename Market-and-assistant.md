@@ -34,11 +34,8 @@ results are already visible. This search is local and does not request market da
 
 ### Confirm an ISIN for a saved listing
 
-Before using this feature, update **every device** and keep an independent backup.
-Older desktop versions can omit these details when opening their local database
-and synchronizing; do not use them, even offline. Incompatible newer backups
-are rejected by older readers, but this does not protect against every old-client
-or concurrent-device scenario.
+Keep an independent backup and avoid editing the same data simultaneously on
+multiple devices.
 
 1. In **Market → Manage market assets → Manage saved assets**, choose **ISIN** beside the saved listing
    (or **ISIN · Undetermined** when applicability needs checking).

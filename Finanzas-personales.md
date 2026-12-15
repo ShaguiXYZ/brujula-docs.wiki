@@ -88,8 +88,6 @@ Un reintegro con una etiqueta vinculada a un préstamo que no tenga conciliació
 
 En **Análisis personal → Excepciones**, elige **Todos los movimientos** y busca la cuota para consultar sus componentes registrados. El desglose se mantiene sin guardar nada. Solo si necesitas tratar de otra forma el movimiento completo, abre **Cambiar clasificación**, elige expresamente su clase y guarda la excepción: esta sustituye el desglose para todo el movimiento. El aviso de importes parciales ofrece **Ir a patrimonio** para revisar los préstamos.
 
-Las nuevas clases requieren actualizar Brújula en todos tus dispositivos antes de usarlas o restaurar copias. Un JSON que las contiene usa la versión 16, no legible por versiones anteriores.
-
 Sin clase económica, una etiqueta es neutra para el análisis personal. Los límites de gasto sí cuentan sus pagos salientes, porque la etiqueta ya indica la finalidad del pago.
 
 Si un movimiento tiene etiquetas con clases distintas, por ejemplo *supermercado* (consumo) y *bróker* (transferencia propia), queda en **conflicto**: no cuenta en el análisis ni en ningún límite hasta que lo resuelvas. Procura una sola clase por movimiento: deja la clase en las etiquetas que describen la finalidad y las etiquetas descriptivas sin clase. Cuando un movimiento necesite de verdad un trato distinto, añade una excepción.
@@ -109,6 +107,8 @@ El análisis muestra también las rentas de inversión, las transferencias propi
 ## Resuelve conflictos con excepciones
 
 **Excepciones** muestra primero los conflictos de etiquetas y después las excepciones. Elige **Todos los movimientos** y busca por fecha, descripción, tipo, identificador o etiqueta para clasificar cualquier movimiento, incluso fuera del periodo y los filtros del panel. En cada movimiento, elige su clase económica y la dirección del efectivo y pulsa **Guardar excepción**; elige **Excluir del análisis** para dejarlo fuera. **Quitar excepción** recupera la excepción heredada o la clase de las etiquetas. Las excepciones de la cartera activa prevalecen sobre las heredadas y las clases de etiquetas; nunca cambian movimientos ni etiquetas.
+
+Los resultados se actualizan al dejar de escribir; pulsa Enter para actualizarlos sin esperar. La búsqueda no modifica las otras secciones del panel.
 
 La [revisión de efectivo](Mercado-y-asistente#cómo-se-conectan-las-clasificaciones) reutiliza estas excepciones, incluidas las de las fuentes en carteras vinculadas, para explicar propuestas de tratamiento de rentabilidad. No sobrescribe el análisis personal ni un tratamiento de rentabilidad guardado. Si la dirección de una excepción contradice el tipo original del movimiento, pide revisión en lugar de proponer un tratamiento.
 

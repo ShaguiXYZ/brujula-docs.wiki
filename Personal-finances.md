@@ -88,8 +88,6 @@ A withdrawal with a loan-linked label that lacks a valid reconciliation or has a
 
 In **Personal analysis → Exceptions**, choose **All transactions** and search for the payment to see its recorded components. The breakdown is retained without saving anything. Only if the entire transaction needs different treatment, open **Change classification**, explicitly choose its class and save the exception: it replaces the split for the whole transaction. The partial-total notice offers **Go to net worth** to review loans.
 
-Update Brújula on all your devices before using the new classes or restoring backups. JSON backups containing them use version 16, which older versions cannot read.
-
 Without an economic class, a label is neutral for the personal analysis. Spending limits still count its outgoing payments, because the label already states what the payment was for.
 
 If one transaction has labels with different classes, for example *groceries* (consumption) and *broker* (own transfer), it is in **conflict**: it does not count in the analysis or in any limit until you resolve it. Prefer one class per transaction: keep classes on the labels that describe purpose and leave descriptive labels without a class. When a transaction genuinely needs different treatment, add an exception.
@@ -109,6 +107,8 @@ The analysis also shows investment income, own transfers and how many transactio
 ## Resolve conflicts with exceptions
 
 **Exceptions** lists label conflicts first, then exceptions. Choose **All transactions** and search by date, description, type, ID or label to classify any transaction, including outside the dashboard period and filters. For each transaction, choose its economic class and cash direction and select **Save exception**; choose **Exclude from the analysis** to leave it out. **Remove exception** restores the inherited exception or label class. Active-portfolio exceptions take priority over inherited exceptions and label classes; they never change transactions or labels.
+
+Results update when you stop typing; press Enter to update them immediately. Searching does not change the other dashboard sections.
 
 The [cash-flow review](Market-and-assistant#how-the-classifications-connect) reuses these exceptions, including source exceptions in linked portfolios, to explain performance-treatment proposals. It does not overwrite your personal analysis or a saved performance treatment. If an exception's cash direction disagrees with the original movement type, it asks for review instead of proposing a treatment.
 

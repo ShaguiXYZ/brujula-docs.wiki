@@ -135,8 +135,6 @@ In manual mode, enter the saved balance and its date. To follow labels, choose o
 
 To follow an account, select its origin in the original portfolio. The link uses the origin name: edit the goal if it changes; if the name is reused, it will match records with that origin. The goal uses cash calculated from the latest reconciliation and subsequent movements, not a live bank connection. Without a reconciliation it is estimated from zero and identified as such; if the origin or its data is unavailable, or movements prevent calculation, the balance is unavailable. Account tracking is not available in linked portfolios: use the original portfolio. Any labels you add are context only. Switching from label or account tracking to manual copies the current calculated balance with today's date; if you switch back to labels, review that date, as movements on or before it will not be counted again.
 
-After updating from an earlier version, review automatic goals with multiple labels: previously any one label matched, so their calculated balances and progress may change. The update does not modify saved labels or transactions. Update every device used to view these goals: older versions continue to use the previous rule.
-
 Create or edit a goal in its focused dialog. The page stays in place while the dialog is open; scroll inside the dialog if needed. Cancel, Close or Escape returns to the balance sheet; if you changed the form, Brújula asks before discarding those changes.
 
 While saving, the dialog reports work on this device and temporarily blocks editing and dismissal to prevent duplicate changes. If saving fails, the form remains available and an error is shown. Subsequent synchronization can finish later and reports failures separately.

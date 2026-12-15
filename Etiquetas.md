@@ -128,6 +128,8 @@ Solo la instrucción (hasta 600 caracteres), el texto actual y su modo llegan al
 
 La vista previa indica coincidencias, posibles cambios, etiquetas que superarían el máximo y posibles conflictos entre clases. Las excepciones manuales pueden resolver esos conflictos. Muestra hasta cinco nombres, no modifica movimientos y utiliza los datos cargados, que pueden cambiar. Las reglas por nombre solo cambian el historial con **Aplicar a existentes**; los vínculos a activos solo afectan a nuevos movimientos. Para un vínculo puedes elegir una identidad cargada en la cartera activa o introducirla manualmente. Un vínculo sin ISIN solo coincide con movimientos sin ISIN del mismo nombre; si existe ISIN, se compara por ISIN.
 
+Al buscar un activo cargado, espera a que se actualice la lista antes de elegirlo; mientras tanto no se pueden seleccionar resultados anteriores.
+
 Cada ejemplo indica las etiquetas actuales, las incorporaciones, las omisiones, las reglas guardadas que se solapan y el posible conflicto de clases. Si el borrador está pausado, la vista previa explica qué pasaría al reanudarlo; no lo reanuda ni lo aplica.
 
 Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para acotar todo el catálogo, usa flechas y Enter para seleccionar o Escape para cerrar. Tras elegir se cierra el desplegable para no tapar Guardar.

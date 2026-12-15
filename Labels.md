@@ -128,6 +128,8 @@ Only your instruction (up to 600 characters) and the current text and mode reach
 
 The preview shows matches, potential changes, labels exceeding the five-label limit and possible class conflicts. Manual exceptions may resolve those conflicts. It displays up to five names, does not change transactions and uses loaded data, which may change. Name rules only change history through **Apply to existing**; asset links apply only to new transactions. For a link, choose an identity loaded in the active portfolio or enter one manually. A link without an ISIN matches only transactions without an ISIN and with the same name; when an ISIN exists, it is matched by ISIN.
 
+When searching loaded assets, wait for the list to update before choosing; previous results cannot be selected while it updates.
+
 Each preview example identifies its current labels, additions, omissions, overlapping saved rules and possible class conflict. Previewing a paused draft explains what would happen if it were resumed; it does not resume or apply it.
 
 Suggestions show up to twenty matches and exclude selected labels. Type to narrow the full catalog, use arrows and Enter to select, or Escape to close. The popup closes after selection so Save remains reachable.

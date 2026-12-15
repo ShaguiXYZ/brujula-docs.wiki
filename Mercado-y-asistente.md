@@ -36,11 +36,8 @@ visibles. Esta búsqueda es local y no consulta datos de mercado.
 
 ### Confirma el ISIN de una cotización guardada
 
-Antes de usar esta función, actualiza **todos los dispositivos** y conserva una
-copia independiente. Las versiones antiguas de escritorio pueden omitir estos
-datos al abrir su base local y sincronizar: no las uses, ni siquiera sin conexión.
-Los lectores anteriores rechazan las copias nuevas incompatibles, pero esto no
-protege frente a todos los clientes antiguos ni a la concurrencia entre dispositivos.
+Conserva una copia independiente y evita editar los mismos datos a la vez en
+varios dispositivos.
 
 1. En **Mercado → Gestionar activos de mercado → Gestionar activos guardados**, pulsa **ISIN** en la cotización guardada
    (o **ISIN · Sin determinar** cuando sea necesario comprobar si aplica).
