@@ -14,11 +14,27 @@ En **Movimientos → Organiza tus clasificaciones** encontrarás juntos los acce
 
 El tratamiento de rentabilidad se guarda para la cartera activa; la clase económica de una etiqueta se comparte entre tus carteras. Una transferencia propia puede ser externa a una cartera e interna a otra. Si faltan datos o hay conflictos, revísalos: la propuesta no inventa la respuesta.
 
+### Pide ayuda con un movimiento
+
+> **Próxima versión:** esta sugerencia local aún no está desplegada.
+
+Abre el editor de etiquetas de un movimiento, despliega **Ayuda para clasificar** y elige **Sugerir etiquetas**. Con el asistente autorizado y Gemini Nano preparado, Brújula envía únicamente la descripción y el tipo de ese movimiento y hasta 50 etiquetas existentes al modelo local; esta acción no utiliza un modelo en la nube. El modelo puede no sugerir nada o equivocarse, y su explicación no demuestra la finalidad del movimiento. Consulta el documento original cuando sea necesario.
+
+Elige una sugerencia para añadirla al borrador; después revisa y guarda expresamente las etiquetas. Cancelar no modifica el movimiento. Esta acción no aprende de las correcciones, no crea reglas ni concilia préstamos.
+
+### Revisa movimientos similares
+
+En el editor de etiquetas de un movimiento de la cartera original, selecciona etiquetas existentes y despliega **Revisar movimientos similares**. Pulsa **Guardar regla de revisión**: no cambia las etiquetas del movimiento. Guarda primero las etiquetas recién creadas.
+
+La regla privada reconoce el nombre, tipo y origen completo; la coincidencia del nombre ignora mayúsculas, acentos y espacios repetidos. En **Preferencias → Etiquetas → Automatización**, usa **Ver coincidencias** para examinarlas y **Aplicar a existentes** para añadir las etiquetas con confirmación. También puedes editar o eliminar la regla. Una descripción genérica no demuestra la finalidad: consulta el documento original. Las reglas de revisión son exclusivas de esa cartera y no etiquetan importaciones automáticamente; no están disponibles en carteras linkadas.
+
+Las reglas de revisión se conservan en copias cifradas de Drive, pero no en los archivos JSON de cartera o de etiquetas y reglas. Sincroniza antes de cambiar de dispositivo.
+
 ## Dos tareas, dos espacios
 
 | Catálogo | Automatización |
 | --- | --- |
-| Crea, encuentra, renombra o elimina tu vocabulario. | Define reglas por nombre o vínculos a activos para futuros movimientos. |
+| Crea, encuentra, renombra o elimina tu vocabulario. | Revisa reglas por cartera o define automatizaciones para futuros movimientos. |
 
 Abre **Preferencias → Etiquetas**. El catálogo ofrece búsqueda y páginas de veinte resultados; Automatización muestra diez resultados, permite filtrar por nombre o activo y buscar nombres, etiquetas e ISIN.
 
@@ -40,11 +56,11 @@ Usa las pestañas **Catálogo** y **Automatización** para cambiar de espacio. C
 
 Los recuentos corresponden a tus asignaciones, no a las de otros usuarios; incluyen anotaciones conservadas aunque hayas perdido acceso a una cartera.
 
-## Crea una regla automática
+## Crea una regla
 
 1. Crea antes en **Catálogo** las etiquetas que vayas a usar, sin escribir el prefijo visual `#`.
 2. En **Automatización**, pulsa **Nueva regla**. La regla se prepara en un diálogo organizado en pestañas.
-3. En **Coincidencia**, elige nombre de movimiento o activo e indica su identidad. Para un nombre, elige coincidencia exacta, contiene, empieza por, termina en o expresión regular avanzada.
+3. En **Coincidencia**, elige revisión para la cartera actual o automatización para todas tus carteras. Después elige nombre de movimiento o activo e indica su identidad. Los vínculos a activos siempre son automáticos.
 4. En **Etiquetas**, elige sugerencias o escribe nombres completos separados por comas y pulsa **Añadir** para incorporarlos. Puedes añadir hasta cinco etiquetas existentes y quitarlas individualmente. Si algún nombre no existe, está repetido o supera el límite, corrige el texto: no se añade ninguna de esa entrada. Antes de guardar o previsualizar, añade o borra el texto pendiente.
 5. Si lo necesitas, limita la regla en **Condiciones** y compruébala con casos de ejemplo en **Pruebas**.
 6. Usa **Vista previa** para simular el resultado sobre los datos cargados de la cartera activa; después pulsa **Crear regla**.
@@ -126,7 +142,7 @@ Pulsa **Ver coincidencias**, debajo de los criterios de una regla por nombre, pa
 
 Brújula elimina los filtros anteriores de movimientos, busca en todo el historial de la cartera activa y comprueba el nombre junto con cada condición configurada de tipo, cuenta, importe y fecha. En escritorio y móvil, **Coincidencias de la regla** muestra el patrón copiado y un resumen de estas condiciones. Conserva la regla tal como estaba al abrirla: vuelve a abrirla después de editarla. Si está pausada, muestra coincidencias potenciales sin reanudarla. Puedes acotar los resultados con los filtros de movimientos o pulsar **×** en el resumen de la regla para quitar ese conjunto de condiciones.
 
-En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre de movimiento. Brújula busca los movimientos de la cartera activa que la cumplen, indica cuántos coinciden y a cuántos les falta alguna de sus etiquetas, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las etiquetas se guardan en las carteras de origen. Si la operación se interrumpe, vuelve a aplicar la regla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
+En la lista de reglas, pulsa **Aplicar a existentes** junto a una regla por nombre. Brújula indica cuántos movimientos coinciden y a cuántos les falta alguna etiqueta, y pide confirmación. Solo añade las etiquetas que faltan: conserva las existentes. Si un movimiento ya tiene cinco etiquetas, las sobrantes se omiten y se avisa. En una cartera linkada, las reglas automáticas guardan las etiquetas en las carteras de origen. Si la operación se interrumpe, vuelve a aplicarla: los movimientos ya etiquetados no se modifican dos veces. Los vínculos a activos no participan en esta acción.
 
 Pulsa **Pausar** para detener una regla por nombre sin borrar su expresión, condiciones o etiquetas. Las asignaciones existentes no cambian. Pulsa **Reanudar** para volver a usarla en las coincidencias automáticas futuras; no reetiqueta el historial.
 
@@ -146,7 +162,7 @@ El historial de deshacer es información operativa privada, no una copia portabl
 
 En **Preferencias → Etiquetas → Catálogo**, pulsa **Exportar configuración** para descargar un JSON versionado o **Importar configuración** para seleccionar uno. Solo se aceptan archivos de configuración de etiquetas de Brújula de hasta 20 MB; antes de guardar se pide confirmación.
 
-El archivo contiene tu catálogo privado, las reglas automáticas por nombre y los vínculos a activos. Estos vínculos pueden incluir nombres de activos e ISIN; guarda el archivo de forma segura. **No** contiene clases económicas, asignaciones a movimientos, movimientos ni otros datos financieros. Para trasladar clases, asignaciones y datos de una cartera, usa la copia de seguridad compatible de la cartera.
+El archivo contiene tu catálogo privado, las reglas automáticas por nombre y los vínculos a activos. Estos vínculos pueden incluir nombres de activos e ISIN; guarda el archivo de forma segura. **No** contiene reglas privadas de revisión de cartera, clases económicas, asignaciones ni movimientos. Para trasladar clases, asignaciones y datos de una cartera, usa la copia de seguridad compatible de la cartera.
 
 La importación combina la configuración con la cuenta activa: añade etiquetas, reglas y vínculos nuevos y conserva las identidades existentes. Las reglas con identificador estable usan ese identificador, por lo que dos reglas distintas pueden compartir expresión; las antiguas conservan su identidad por nombre normalizado. Los vínculos usan la clave del activo. No reetiqueta el historial.
 

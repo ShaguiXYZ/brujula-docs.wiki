@@ -14,11 +14,27 @@ Open **Transactions → Organise your classifications** for connected access to 
 
 Performance treatments belong to the active portfolio; a label's economic class is shared across your portfolios. An own transfer can be external to one portfolio and internal to another. Review missing data and conflicts: proposals do not invent an answer.
 
+### Ask for help with one movement
+
+> **Next version:** this local suggestion is not deployed yet.
+
+Open a movement's label editor, expand **Classification help** and choose **Suggest labels**. With the assistant authorized and Gemini Nano prepared, Brújula sends only that movement's description and type and up to 50 existing labels to the local model; it does not use a cloud model for this action. The model may suggest nothing or be wrong, and its explanation is not proof of the transaction's purpose. Check the original record when necessary.
+
+Choose a suggestion to add it to the draft, then review and save the labels explicitly. Cancelling leaves the movement unchanged. This action does not learn from corrections, create rules or reconcile loans.
+
+### Review similar transactions
+
+In the label editor for a movement in the original portfolio, select existing labels and expand **Review similar transactions**. Choose **Save review rule**: this does not change the movement's labels. Save newly created labels first.
+
+The private rule matches the name, type and complete origin; name matching ignores case, accents and repeated spaces. In **Preferences → Labels → Automation**, choose **View matches** to inspect them and **Apply to existing** to add labels with confirmation. You can also edit or delete the rule. A generic description does not prove its purpose: check the original record. Review rules belong to that portfolio and never label imports automatically; they are unavailable in linked portfolios.
+
+Review rules are retained in encrypted Drive snapshots, but not in portfolio or label-settings JSON files. Sync before changing devices.
+
 ## Two tasks, two spaces
 
 | Catalog | Automation |
 | --- | --- |
-| Create, find, rename or delete your vocabulary. | Define name rules or asset links for future transactions. |
+| Create, find, rename or delete your vocabulary. | Review portfolio rules or define automation for future transactions. |
 
 Open **Preferences → Labels**. The catalog has search and twenty-result pages; Automation has ten-result pages, filters by movement name or asset, and searches names, labels and ISINs.
 
@@ -40,11 +56,11 @@ Use the **Catalog** and **Automation** tabs to switch between the two spaces. Wi
 
 Counts describe your assignments, not everyone else's, and include retained annotations for portfolios you can no longer access.
 
-## Create an automatic rule
+## Create a rule
 
 1. First create the labels you need in **Catalog**, entering each name without the display prefix `#`.
 2. In **Automation**, choose **New rule**. The rule is prepared in a dialog organised in tabs.
-3. In **Match**, choose movement name or asset and provide its identity. For a name, choose exact, contains, starts with, ends with or advanced regular expression.
+3. In **Match**, choose review for the current portfolio or automation for all your portfolios. Then choose movement name or asset and provide its identity. Asset links are always automatic.
 4. In **Labels**, choose suggestions or enter full names separated by commas, then choose **Add** to include them. You can add up to five existing labels and remove them individually. If a name does not exist, is duplicated or exceeds the limit, correct the text: none of that entry is added. Before saving or previewing, add or clear any pending text.
 5. If needed, narrow the rule in **Conditions** and check it against sample cases in **Tests**.
 6. Use **Preview** to simulate the result on the active portfolio's loaded data, then choose **Create rule**.
@@ -126,7 +142,7 @@ Choose **View matches**, below a name rule's criteria, to inspect matching trans
 
 Brújula clears previous transaction filters, searches the active portfolio's full history and checks the name together with every configured type, account, amount and date condition. On desktop and phone, **Rule matches** shows the copied pattern and a summary of these conditions. It keeps the rule as it was when opened: open it again after editing. A paused rule shows potential matches without resuming it. You can narrow the results with the transaction filters or use **×** in the rule summary to remove that condition set.
 
-In the rule list, select **Apply to existing** next to a movement-name rule. Brújula finds matching transactions in the active portfolio, shows how many match and how many are missing any of the rule's labels, and asks for confirmation. It only adds missing labels: existing labels are kept. If a transaction already has five labels, the extra labels are skipped and reported. In a linked portfolio, labels are saved in the source portfolios. If the operation is interrupted, apply the rule again: transactions already labelled are not changed twice. Asset links are not included in this action.
+In the rule list, select **Apply to existing** next to a name rule. Brújula shows how many transactions match and how many are missing labels, and asks for confirmation. It adds only missing labels and keeps existing ones. If a transaction already has five labels, extras are skipped and reported. In a linked portfolio, automatic rules save labels in the source portfolios. If interrupted, apply the rule again: already labelled transactions are not changed twice. Asset links are not included.
 
 Choose **Pause** to stop a name rule without deleting its expression, conditions or labels. Existing assignments remain unchanged. Choose **Resume** to use it again for future automatic matching; this does not relabel history.
 
@@ -146,7 +162,7 @@ Undo history is private operational data, not a portable backup. Portfolio/setti
 
 In **Preferences → Labels → Catalog**, choose **Export settings** to download a versioned JSON file, or **Import settings** to select one. Imports accept Brújula label-settings files up to 20 MB and ask for confirmation before saving.
 
-The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain economic classes, transaction label assignments, transactions or other financial records. To transfer classes, assignments and portfolio data, use a compatible portfolio backup instead.
+The file contains your private catalog, automatic name rules and asset links. Asset links can include asset names and ISINs, so keep the file safe. It does **not** contain private portfolio review rules, economic classes, assignments or transactions. To transfer classes, assignments and portfolio data, use a compatible portfolio backup instead.
 
 Import merges into the current user's existing settings: new labels, rules and asset links are added, while existing identities are kept. Rules with a stable ID use that ID, so two distinct rules can share an expression; older rules retain their normalized-name identity. Asset links use their asset key. The operation does not relabel transaction history.
 
