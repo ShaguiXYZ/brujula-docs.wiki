@@ -180,7 +180,7 @@ In **Period analysis**, expand **View monthly activity and breakdowns** to sort 
 
 ## Give each label an economic class
 
-In **Catalog**, use the row's **Class** selector to choose consumption, income, investment, investment income, own transfer or **No class**. The change is saved on selection and requires confirmation if transactions are assigned. It affects all your portfolios; manual exceptions take precedence. Personal finances uses it for personal analysis and spending limits; cash direction still comes from each transaction. An unclassified outgoing payment can also count towards a label limit.
+In **Catalog**, use the row's **Class** selector to choose consumption, income, investment, investment income, own transfer, debt principal, investment tax or **No class**. The change is saved on selection and requires confirmation if transactions are assigned. It affects all your portfolios; manual exceptions take precedence. Personal finances uses it for personal analysis and spending limits; cash direction still comes from each transaction. An unclassified outgoing payment can also count towards a label limit.
 
 Give a class to labels that describe a purpose (*groceries*, *salary*) and leave descriptive labels (*holiday*, *shared*) without one. If a transaction has labels with different classes, it is in conflict and does not count until you resolve it under **Personal finances → Exceptions**. See [Personal finances](Personal-finances).
 

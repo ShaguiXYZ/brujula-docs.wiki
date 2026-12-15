@@ -180,7 +180,7 @@ En **Análisis del periodo**, despliega **Ver actividad mensual y desgloses** pa
 
 ## Asigna una clase económica a cada etiqueta
 
-En **Catálogo**, usa el selector **Clase** de la fila para elegir consumo, ingreso, inversión, renta de inversión, transferencia propia o **Sin clase**. El cambio se guarda al elegirlo y, si hay movimientos asignados, requiere confirmación. Afecta a todas tus carteras; las excepciones manuales prevalecen. Finanzas personales lo usa para el análisis personal y los límites de gasto; la dirección del efectivo sigue saliendo de cada movimiento. Un pago saliente sin clasificar también puede contar en un límite de su etiqueta.
+En **Catálogo**, usa el selector **Clase** de la fila para elegir consumo, ingreso, inversión, renta de inversión, transferencia propia, principal de deuda, impuestos de inversión o **Sin clase**. El cambio se guarda al elegirlo y, si hay movimientos asignados, requiere confirmación. Afecta a todas tus carteras; las excepciones manuales prevalecen. Finanzas personales lo usa para el análisis personal y los límites de gasto; la dirección del efectivo sigue saliendo de cada movimiento. Un pago saliente sin clasificar también puede contar en un límite de su etiqueta.
 
 Asigna clase a las etiquetas que describen una finalidad (*supermercado*, *nómina*) y deja sin clase las descriptivas (*vacaciones*, *compartido*). Si un movimiento tiene etiquetas con clases distintas, queda en conflicto y no cuenta hasta que lo resuelvas en **Finanzas personales → Excepciones**. Consulta [Finanzas personales](Finanzas-personales).
 

@@ -56,15 +56,15 @@ If labels cannot be loaded, filtered flows and the label breakdown are unavailab
 
 Open **Spending by label** to see where the period's money goes. Its header summarises three figures:
 
-- **Period spending**: consumption net of refunds plus outflows that do not have an economic class yet. In EUR, it matches **Recorded consumption** in the personal analysis when every outflow is classified.
-- **Investment and transfers**: security purchases and transfers between your own accounts. They are cash outflows, but not spending, and are listed separately in a collapsed block.
+- **Consumption and unclassified outflows**: consumption net of refunds plus outflows that do not have an economic class yet. In EUR, it matches **Recorded consumption** in the personal analysis when every outflow is classified.
+- **Other classified outflows**: includes security purchases, transfers, debt repayments and investment taxes. They are not consumption; taxes are still a cost. They are listed separately in a collapsed block.
 - **Without economic class**: outflows that cannot be told apart yet and are cautiously counted as spending. Use **Classify labels** to open **Preferences → Labels** and assign them a class.
 
 Classification is the same as in the personal analysis: your exceptions first, then the labels' economic class and finally the transaction type. Each amount uses the transaction's cash, including fees and taxes under its account's gross or net convention. An inflow in a consumption label is treated as a refund and reduces its spending; unclassified inflows are never treated as refunds. A label with no net spending is not shown.
 
 The comparison uses the same calendar span of the previous period, not the same number of days: 1–26 November is compared with 1–26 October, a complete month with the complete previous month, and **Year to date** with the same span last year. **Rising the most** highlights up to three labels with the largest euro increase over that span. Use **Sort by** to show the highest spending first (the default), the largest increase, the most outflows or labels A–Z. The filter at the top also controls this breakdown and the spending-limit cards. Use **Clear labels** to restore all three views.
 
-A transaction with multiple labels appears under each matching label, so do not add label amounts together. Percentages use **Period spending**, which counts each transaction once. If economic classes are still loading or cannot be read, Brújula does not guess: it shows every outflow as **Unclassified outflows** and says so in a notice. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
+A transaction with multiple labels appears under each matching label, so do not add label amounts together. Percentages use **Consumption and unclassified outflows**, which counts each transaction once. If economic classes are still loading or cannot be read, Brújula does not guess: it shows every outflow as **Unclassified outflows** and says so in a notice. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
 
 ## Correct available cash
 
@@ -78,7 +78,11 @@ Saving a changed amount records a close for today, including transactions throug
 
 ## Classify with labels
 
-The economic class belongs to the label, not to each transaction. In **Preferences → Labels**, give each label a class: consumption, income, investment, investment income or own transfer. Every transaction with that label is then classified the same way, in every portfolio. Cash direction always comes from the transaction itself, so a refund labelled as consumption still reduces spending.
+The economic class belongs to the label, not to each transaction. In **Preferences → Labels**, give each label a class: consumption, income, investment, investment income, own transfer, debt principal or investment tax. Every transaction with that label is then classified the same way, in every portfolio. Cash direction always comes from the transaction itself, so a refund labelled as consumption still reduces spending.
+
+Principal received or repaid is neither income nor consumption. Period debt is the cash inflows less outflows classified this way: **it is not the outstanding balance**. Use this class only when the entire transaction's cash is principal, with no mixed interest or fees. Investment tax is shown as outflows less refunds, separately from purchases and consumption. It does not automatically adjust performance, income or recorded surplus: check its nature and avoid double-counting withholding already included in another transaction. For a payment combining principal and interest, do not treat a single class as a breakdown; retain that limitation until verifiable amounts and a supported breakdown are available.
+
+Update Brújula on all your devices before using the new classes or restoring backups. JSON backups containing them use version 16, which older versions cannot read.
 
 Without an economic class, a label is neutral for the personal analysis. Spending limits still count its outgoing payments, because the label already states what the payment was for.
 
@@ -94,11 +98,11 @@ Open **Personal analysis · optional** to see recorded income, consumption and t
 | Net investments | Investment purchases minus sales, separate from consumption. |
 | Coverage | Classification of available records, not proof that all household accounts were imported. |
 
-The analysis also shows investment income and own transfers, and how many transactions in the period have no economic class. Own transfers do not inflate income or consumption. Missing or ambiguous data produces partial or unavailable figures rather than zeros. Personal amounts remain recorded EUR even if the investment display currency changes.
+The analysis also shows investment income, own transfers and how many transactions in the period have no economic class. Debt and investment tax appear only when transactions of those classes match the selected period and filters. Own transfers do not inflate income or consumption. Missing or ambiguous data produces partial or unavailable figures rather than zeros. Transactions are recorded in EUR; when you change the display currency, historical totals use each transaction date's exchange rate.
 
 ## Resolve conflicts with exceptions
 
-**Exceptions** lists label conflicts first, then the exceptions you have saved. For each transaction, choose its economic class and cash direction and select **Save exception**; choose **Exclude from the analysis** to leave it out. **Remove exception** returns the transaction to its label classes. Exceptions take priority over label classes and never change transactions or labels.
+**Exceptions** lists label conflicts first, then exceptions. Choose **All transactions** and search by date, description, type, ID or label to classify any transaction, including outside the dashboard period and filters. For each transaction, choose its economic class and cash direction and select **Save exception**; choose **Exclude from the analysis** to leave it out. **Remove exception** restores the inherited exception or label class. Active-portfolio exceptions take priority over inherited exceptions and label classes; they never change transactions or labels.
 
 The [cash-flow review](Market-and-assistant#how-the-classifications-connect) reuses these exceptions, including source exceptions in linked portfolios, to explain performance-treatment proposals. It does not overwrite your personal analysis or a saved performance treatment. If an exception's cash direction disagrees with the original movement type, it asks for review instead of proposing a treatment.
 
@@ -129,11 +133,11 @@ The filter changes which cards are visible, not the amounts. Limits count consum
 
 Label plans are stored with the active portfolio and remain private to the user. Hosted mode stores them in the user's account; local mode stores them in the local database. Local JSON backups and encrypted Drive snapshots retain editing, pinning and exclusion decisions, not automatically calculated amounts. Older limits without identified decisions are treated as automatic: they remain in local history but are not included in new backups. Recalculate automatic amounts after restoring. Older Drive copies are unchanged.
 
-Local JSON backups with these decisions use version 15 and cannot be imported in hosted mode; update every local device before sharing them. Earlier JSON backups from version 11 include monthly history, fixed states and average provenance; version 10 has no fixed or average metadata. Version 9 seeds the current month and next month, without inventing earlier history. Earlier JSON versions do not contain label limits. Restoring a version 10 or later JSON backup replaces the months it contains and leaves other saved months unchanged. Renaming or deleting a label updates current and future plans, but leaves past-month history unchanged.
+Local JSON backups with these decisions use at least version 15 and cannot be imported in hosted mode; update every local device before sharing them. Earlier JSON backups from version 11 include monthly history, fixed states and average provenance; version 10 has no fixed or average metadata. Version 9 seeds the current month and next month, without inventing earlier history. Earlier JSON versions do not contain label limits. Restoring a version 10 or later JSON backup replaces the months it contains and leaves other saved months unchanged. Renaming or deleting a label updates current and future plans, but leaves past-month history unchanged.
 
 ## Protect your preferences
 
-Exceptions are private to the current browser, user and portfolio. They are not automatically synchronized or included in portfolio backups; export their file with **Export exceptions** before changing device or restoring. Label economic classes are private to your user and shared across your portfolios; they are included in Brújula JSON version 12 backups. Monthly limits by label are portfolio data and are included in supported Brújula backups.
+Exceptions are private to your user and portfolio; they are stored in the database and encrypted Drive backups. Portfolio JSON does not contain them: export them separately in **Settings → Data & backups**. Label economic classes are private to your user and shared across your portfolios; they are included in Brújula JSON backups from version 12. Monthly limits by label are portfolio data and are included in supported Brújula backups.
 
 Exact-name rules, category budgets, recurring payments and period comparisons were retired: label classes and spending limits by label replace them. Previous transaction classifications are kept as exceptions.
 **Related:** [Portfolio combinations](Portfolios) · [Privacy & backups](Privacy-and-backups)
