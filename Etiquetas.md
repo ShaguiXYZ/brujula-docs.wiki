@@ -138,8 +138,6 @@ Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Prefer
 
 ### Reintenta el autoetiquetado tras un fallo
 
-> **Próxima versión:** conservar reintentos al recargar aún no está desplegado.
-
 Si falla el autoetiquetado tras añadir o importar movimientos, los lotes confirmados se conservan. Pulsa **Reintentar autoetiquetado** en la cartera afectada. El reintento comprueba los movimientos, etiquetas guardadas y reglas actuales, y solo añade coincidencias que falten; omite movimientos eliminados. Si cambian las reglas, las coincidencias pueden ser diferentes.
 
 Los identificadores pendientes permanecen en este dispositivo, separados por usuario y cartera; no se incluyen en las copias de Drive ni en exportaciones JSON. Al recargar no se reintenta automáticamente. Restaurar una copia de Drive elimina la lista pendiente. Si el navegador no puede guardarla, el aviso indica que podría perderse al recargar. Una interrupción del navegador antes de registrar el fallo también puede dejar la operación sin aviso de reintento.

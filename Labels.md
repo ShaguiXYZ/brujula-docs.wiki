@@ -138,8 +138,6 @@ With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences
 
 ### Retry automatic labels after a failure
 
-> **Next version:** keeping retries after reload is not deployed yet.
-
 If automatic labeling fails after adding or importing transactions, confirmed batches remain saved. Choose **Retry automatic labels** in the affected portfolio. The retry checks current transactions, saved labels and rules, adding only missing matches; removed transactions are skipped. Changed rules may produce different matches.
 
 The pending transaction identifiers stay on this device, separately for each user and portfolio; they are not included in Drive backups or JSON exports. Reloading does not retry automatically. Restoring a Drive copy clears the pending list. If the browser cannot save it, the warning says it may be lost on reload. A browser interruption before a failure is recorded may also leave no retry notice.
