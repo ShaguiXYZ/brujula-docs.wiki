@@ -47,7 +47,21 @@ Que la privacidad esté activada se recuerda en este navegador del dispositivo y
 
 Es **privacidad visual, no un bloqueo de la aplicación, cifrado ni una exportación anonimizada**. Quien tenga acceso al navegador o a sus herramientas de desarrollo puede acceder a los datos cargados. Las exportaciones y copias conservan los originales; otras ventanas y archivos quedan fuera de la máscara. Este control no cambia qué puede enviar el asistente a servicios de IA: configúralo aparte en la privacidad del asistente.
 
-## Conserva dos tipos de copia
+## Copia cifrada independiente
+
+Esta copia es un archivo cifrado separado de Google Drive. Incluye todas las carteras existentes, sus vínculos duraderos, movimientos y ajustes compatibles, con el mismo alcance portátil que las instantáneas actuales de Drive. Excluye claves API, credenciales, autorizaciones, cachés, vistas temporales y diagnósticos. La copia JSON de una cartera no equivale a este archivo completo.
+
+1. En **Preferencias → Datos y copias → Copia cifrada independiente**, abre **Crear una copia**. Introduce y repite una frase de al menos 12 caracteres, elige **Crear copia** y, cuando esté preparada, **Descargar copia cifrada**.
+2. Comprueba que se haya guardado el archivo `.brujula-backup`. Guárdalo fuera del dispositivo y conserva la frase por separado: sin ella no se puede descifrar.
+3. En otro navegador con Brújula ya cargada y disponible sin conexión, abre **Restaurar una copia**, selecciona el archivo e introduce la frase. Cierra las demás pestañas de Brújula de ese dispositivo y revisa la única confirmación antes de restaurar.
+4. La restauración sustituye todas las carteras y ajustes compatibles del navegador, no los combina. Drive no se modifica y la sincronización automática queda pausada solo en este dispositivo; los demás dispositivos mantienen sus propios ajustes. Al sincronizar manualmente después, si existen copias en Drive tendrás que elegir; si el historial está vacío, puede crearse una copia nueva. Una operación de Drive pendiente impide restaurar hasta resolverla.
+5. Si necesitas volver atrás, usa **Recuperar versión anterior** en ese mismo navegador. Esta acción sustituye los datos activos por la versión compatible anterior y conserva a su vez la versión que estaba activa. La recuperación local no está cifrada y se pierde si se borran los datos del navegador; no sustituye al archivo independiente.
+
+Brújula valida el archivo y su integridad antes de activar los datos. Si la frase es incorrecta o el archivo está dañado, no se activa la copia. Si ocurre un fallo después de activarla, la aplicación lo indica tras recargar; revisa los datos y la recuperación antes de repetir. Un fallo anterior también puede dejar pausada la sincronización de Drive aunque no haya cambiado los datos activos.
+
+La instantánea admite hasta 256 MiB y necesita espacio adicional de almacenamiento temporal; la creación del archivo también utiliza memoria del dispositivo. Los datos temporales descifrados se eliminan al terminar, pero un cierre inesperado puede dejarlos hasta la siguiente operación y su eliminación no es un borrado seguro. La disponibilidad sin conexión requiere haber cargado previamente la aplicación y sus recursos en ese navegador.
+
+## Conserva otras copias
 
 1. Exporta los datos admitidos de la cartera desde **Preferencias → Datos y copias**, incluidas las etiquetas de movimientos y los límites mensuales por etiqueta.
 2. Exporta aparte las preferencias de finanzas personales desde su panel para tener una copia manual independiente. Las instantáneas cifradas actuales de Drive también incluyen los datos patrimoniales privados (incluidos los objetivos financieros) y las preferencias financieras duraderas.
@@ -60,7 +74,7 @@ La versión 15 de la copia JSON incluye decisiones de límites por etiqueta. La 
 
 Las copias locales conservan límites editados, fijados y excluidos, pero no importes calculados automáticamente; después de restaurar, vuelve a calcularlos en **Finanzas personales**. Los límites antiguos de origen incierto se conservan como excepción hasta su revisión. Actualiza todos los dispositivos locales antes de compartir copias con estas decisiones. Las revisiones antiguas de Drive no se borran automáticamente.
 
-Una exportación JSON de una cartera linkada contiene los registros visibles en esa vista, pero no conserva los vínculos con sus fuentes; al restaurarla no se recrea una cartera linkada. Usa una instantánea cifrada de Drive para conservar esas relaciones. Antes de depender de una recuperación entre dispositivos, restaura una instantánea en otro navegador/PWA y comprueba que la cartera linkada y sus fuentes estén disponibles.
+Una exportación JSON de una cartera linkada contiene los registros visibles en esa vista, pero no conserva los vínculos con sus fuentes; al restaurarla no se recrea una cartera linkada. Usa una copia cifrada independiente o una instantánea de Drive para conservar esas relaciones. Antes de depender de una recuperación entre dispositivos, restaura una copia en otro navegador/PWA y comprueba que la cartera linkada y sus fuentes estén disponibles.
 
 Al importar un JSON en otra cartera del navegador/PWA, Brújula asigna nuevos identificadores internos solo a los movimientos cuyo identificador ya pertenece a otra cartera. Conserva los datos y la identidad de origen para que reimportar la misma copia en el destino no añada duplicados. Los movimientos de la cartera original no se modifican; las etiquetas de la copia se vinculan con los movimientos guardados en el destino. Esto no cambia la restauración de Drive, que sustituye los datos completos del navegador en lugar de importar una cartera.
 

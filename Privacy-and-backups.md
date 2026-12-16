@@ -47,7 +47,21 @@ Whether screen privacy is currently on is remembered in this browser on this dev
 
 This is **visual privacy, not an application lock, encryption or anonymized export**. Someone with access to the browser or developer tools can still access loaded data. Exports and backups retain original data; external windows and files are outside the mask. Screen privacy does not change what the assistant may send to AI services: configure that separately in the assistant's privacy control.
 
-## Keep two kinds of backup
+## Independent encrypted backup
+
+This encrypted file is separate from Google Drive. It includes all existing portfolios, durable links, transactions and compatible settings, with the same portable scope as current Drive snapshots. It excludes API keys, credentials, authorizations, caches, temporary views and diagnostics. A single-portfolio JSON export is not equivalent to this complete file.
+
+1. Under **Preferences → Data & backups → Independent encrypted backup**, open **Create a backup**. Enter and repeat a passphrase of at least 12 characters, select **Create backup**, and once it is ready select **Download encrypted backup**.
+2. Check that the `.brujula-backup` file was saved. Keep it outside the device and store the passphrase separately: without it the file cannot be decrypted.
+3. On another browser where Brújula is already loaded and available offline, open **Restore a backup**, select the file and enter its passphrase. Close other Brújula tabs on that device and review the single confirmation before restoring.
+4. Restoring replaces all portfolios and compatible settings in the browser; it does not merge them. Drive is not changed and automatic synchronization is paused on this device only; other devices keep their own settings. When you next synchronize manually, you must choose if Drive contains copies; if its history is empty, a new copy may be created. A pending Drive operation blocks restoration until resolved.
+5. To undo, select **Recover previous version** in that same browser. This replaces active data with the previous compatible version and retains the version that was active in turn. Local recovery is unencrypted and is lost if browser data is cleared; it is not a substitute for the independent file.
+
+Brújula validates the file and its integrity before activating data. A wrong passphrase or damaged file does not activate the backup. If a failure occurs after activation, the application says so after reload; review the data and local recovery before retrying. An earlier failure may also leave Drive synchronization paused even if active data has not changed.
+
+The snapshot supports up to 256 MiB and requires additional temporary browser storage; creating the file also uses device memory. Temporary decrypted data is removed when the operation finishes, but an unexpected shutdown can leave it until the next operation, and deletion is not secure erasure. Offline use requires the application and its resources to have been loaded in that browser beforehand.
+
+## Keep other backups
 
 1. Use **Preferences → Data & backups** for the portfolio's supported data export, including transaction labels and monthly spending limits by label.
 2. Separately export personal-finance preferences from their panel for an independent manual copy. Current encrypted Drive snapshots also include durable private wealth (including financial goals) and finance preferences.
@@ -60,7 +74,7 @@ JSON backup version 15 includes label-limit decisions. Version 14 added the port
 
 Local backups retain edited, fixed and excluded limits, but not automatically calculated amounts; recalculate them in **Personal finances** after restoring. Older limits with uncertain origins are retained as an exception pending review. Update every local device before sharing backups with these decisions. Older Drive revisions are not deleted automatically.
 
-A JSON export from a linked portfolio contains the records shown in that view, but does not preserve the source links; restoring it does not recreate a linked portfolio. Use an encrypted Drive snapshot to retain those relationships. Before relying on cross-device recovery, restore a snapshot on another local device and confirm the linked portfolio and its sources are available.
+A JSON export from a linked portfolio contains the records shown in that view, but does not preserve the source links; restoring it does not recreate a linked portfolio. Use an independent encrypted backup or a Drive snapshot to retain those relationships. Before relying on cross-device recovery, restore a backup in another browser/PWA and confirm the linked portfolio and its sources are available.
 
 When importing JSON into another browser/PWA portfolio, Brújula assigns new internal transaction IDs only where an ID already belongs to another portfolio. Financial data and source identities are retained, so reimporting the same backup into the destination does not add duplicates. Original-portfolio transactions remain unchanged; backup labels are matched to the destination's saved transactions. This does not change Drive restoration, which replaces the complete browser dataset rather than importing a portfolio.
 
