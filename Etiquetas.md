@@ -136,6 +136,14 @@ Se muestran hasta veinte sugerencias, sin repetir las elegidas. Escribe para aco
 
 Con Gemini Nano preparado en un navegador compatible, autoriza la IA en **Preferencias → Asistente**; este permiso compartido también activa el chat. Sin una cuenta de Google vinculada se conserva para tu usuario en este navegador hasta que lo revoques; consulta [Mercado y asistente](Mercado-y-asistente) para conocer la autorización por cuenta y los límites de sincronización. Abre **Sugerir etiquetas con IA** e introduce el nombre de la regla o del activo para solicitar una propuesta local opcional. El modelo solo recibe ese nombre y las primeras 50 etiquetas disponibles y no seleccionadas del catálogo; puede proponer hasta tres. Elige una propuesta para añadirla al borrador y revisa la vista previa resultante antes de guardar. Las sugerencias pueden ser incorrectas, no crean etiquetas ni guardan reglas y no modifican movimientos. No se consultan fuentes externas; cancelar o revocar el permiso detiene la solicitud de Brújula y la generación puede tardar varios minutos.
 
+### Reintenta el autoetiquetado tras un fallo
+
+> **Próxima versión:** conservar reintentos al recargar aún no está desplegado.
+
+Si falla el autoetiquetado tras añadir o importar movimientos, los lotes confirmados se conservan. Pulsa **Reintentar autoetiquetado** en la cartera afectada. El reintento comprueba los movimientos, etiquetas guardadas y reglas actuales, y solo añade coincidencias que falten; omite movimientos eliminados. Si cambian las reglas, las coincidencias pueden ser diferentes.
+
+Los identificadores pendientes permanecen en este dispositivo, separados por usuario y cartera; no se incluyen en las copias de Drive ni en exportaciones JSON. Al recargar no se reintenta automáticamente. Restaurar una copia de Drive elimina la lista pendiente. Si el navegador no puede guardarla, el aviso indica que podría perderse al recargar. Una interrupción del navegador antes de registrar el fallo también puede dejar la operación sin aviso de reintento.
+
 ## Etiqueta movimientos existentes con una regla
 
 > **Próxima versión:** la consulta de movimientos coincidentes con una regla aún no está desplegada.

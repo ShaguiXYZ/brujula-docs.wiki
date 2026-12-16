@@ -136,6 +136,14 @@ Suggestions show up to twenty matches and exclude selected labels. Type to narro
 
 With Gemini Nano prepared in a compatible browser, authorize AI in **Preferences → Assistant**; this shared permission also enables chat. Without a linked Google account it remains for your user in this browser until you revoke it; see [Market and assistant](Market-and-assistant) for account authorization and its synchronization limits. Expand **Suggest labels with AI** for an optional local suggestion and enter a rule or asset name. The model sees only that name and the first 50 available, unselected catalog labels; it can suggest up to three. Select a proposal to add it to the draft and review the resulting preview before saving. Suggestions may be incorrect, do not create labels or save rules, and do not change transactions. No external source is contacted; cancellation or revocation stops Brújula's request and generation may take several minutes.
 
+### Retry automatic labels after a failure
+
+> **Next version:** keeping retries after reload is not deployed yet.
+
+If automatic labeling fails after adding or importing transactions, confirmed batches remain saved. Choose **Retry automatic labels** in the affected portfolio. The retry checks current transactions, saved labels and rules, adding only missing matches; removed transactions are skipped. Changed rules may produce different matches.
+
+The pending transaction identifiers stay on this device, separately for each user and portfolio; they are not included in Drive backups or JSON exports. Reloading does not retry automatically. Restoring a Drive copy clears the pending list. If the browser cannot save it, the warning says it may be lost on reload. A browser interruption before a failure is recorded may also leave no retry notice.
+
 ## Label existing transactions with a rule
 
 > **Next version:** viewing transactions matching a rule is not deployed yet.
