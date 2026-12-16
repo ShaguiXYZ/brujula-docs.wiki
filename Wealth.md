@@ -56,9 +56,9 @@ The simulation shows estimated payments and interest through maturity or payoff,
 
 ### Compare loan scenarios
 
-Under **Loan simulation and estimated payments**, open **Loan scenario studio**. Each alternative has its own assumptions and can use any currency available in Brújula.
+Under **Loan simulation and estimated payments**, open **Loan scenario studio**. Each alternative has its own assumptions and uses the active portfolio's currency.
 
-1. Review the recorded debt, date and estimated status. Later payments are not included automatically. Select the loan currency and enter the balance, first future payment and payment day in that currency. **Changing currency does not convert amounts**; also check the payment copied from the euro-denominated profile. A default 120-month term is only an example when the maturity is missing.
+1. Review the recorded debt, date and estimated status. Later payments are not included automatically. Enter the balance and payment in the portfolio currency, together with the first future payment date and payment day. For a non-EUR portfolio, the balance stored internally in EUR is converted using the rate on the debt date, and the payment using the latest suitable rate. If a rate is unavailable, enter the missing amount manually. Verify the values with the lender. A default 120-month term is only an example when the maturity is missing.
 2. Enter the term and nominal rate. Enter a payment or calculate it for the term. Under **Future changes and optional costs**, add dated rate revisions with a direct rate or an index assumption and margin; future indices are neither fetched nor predicted.
 3. Optionally add monthly or one-off extra repayments, fees per payment, a one-off fee or initial interest-only months. One-off repayments must fall on a scheduled payment date and follow that payment. Choose whether to keep the payment or recalculate it over the remaining term.
 4. Confirm that you reviewed the inputs and choose **Save scenario**. You can edit, duplicate or delete it; each loan supports up to 20. Form changes are not automatically saved as a scenario: wait for confirmation.

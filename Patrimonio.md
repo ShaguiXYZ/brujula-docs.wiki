@@ -56,9 +56,9 @@ La simulación muestra hasta el vencimiento o liquidación los pagos y los inter
 
 ### Compara escenarios del préstamo
 
-En **Simulación y cuotas estimadas**, abre **Estudio de escenarios**. Cada alternativa tiene sus propias hipótesis y puede utilizar cualquiera de las divisas disponibles en Brújula.
+En **Simulación y cuotas estimadas**, abre **Estudio de escenarios**. Cada alternativa tiene sus propias hipótesis y usa la divisa de la cartera activa.
 
-1. Revisa la deuda registrada, su fecha y si es estimada. No incorpora pagos posteriores. Selecciona la divisa del préstamo e introduce en esa divisa el capital, la primera cuota futura y el día de pago. **Cambiar la divisa no convierte los importes**; verifica también la cuota, que procede de la ficha en euros. Un plazo de 120 meses mostrado por defecto es solo un ejemplo si falta el vencimiento.
+1. Revisa la deuda registrada, su fecha y si es estimada. No incorpora pagos posteriores. Introduce el capital y la cuota en la divisa de la cartera, junto con la fecha de la primera cuota futura y el día de pago. Cuando la divisa no es EUR, el saldo guardado internamente en EUR se convierte con el cambio de la fecha de la deuda y la cuota con el último cambio adecuado. Si falta un cambio, introduce manualmente el importe que falta. Contrasta los valores con la entidad. Un plazo de 120 meses mostrado por defecto es solo un ejemplo si falta el vencimiento.
 2. Indica el plazo y el tipo nominal. Introduce una cuota o elige calcularla para el plazo. En **Cambios futuros y costes opcionales** puedes añadir varias revisiones por fecha, con tipo directo o hipótesis de índice y diferencial; no se consultan ni predicen índices.
 3. Añade, si corresponde, amortizaciones mensuales o puntuales, gastos por cuota, comisión puntual o meses iniciales pagando solo intereses. Las amortizaciones puntuales deben coincidir con una fecha de cuota y se aplican después de ella. Elige mantener la cuota o recalcularla para el plazo restante.
 4. Confirma que has revisado los datos y pulsa **Guardar escenario**. Puedes editarlo, duplicarlo o eliminarlo; hay un máximo de 20 por préstamo. Los cambios del formulario no se guardan automáticamente como escenario: espera a la confirmación.
