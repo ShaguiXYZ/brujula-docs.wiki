@@ -2,11 +2,9 @@
 
 [Home](Home) · **English** · [Español](Carteras)
 
-## Create and share deliberately
+## Create a portfolio
 
-Manage portfolios in **Preferences → Portfolios**. A new portfolio starts private and becomes active after successful creation. Sharing is a separate owner-controlled action; application access does not imply access to every portfolio.
-
-Members may see the portfolio's financial records according to their role. Your labels remain private to you.
+Manage portfolios in **Preferences → Portfolios**. A new portfolio is stored locally and becomes active after successful creation.
 
 ## Rename and describe a portfolio
 
@@ -14,7 +12,7 @@ Members may see the portfolio's financial records according to their role. Your 
 2. As its owner, edit the name (1–80 characters) and add an optional **Description for analysis**, up to 1,000 characters.
 3. Choose **Save changes**. If another session changed those details, Brújula does not overwrite them: keep your draft and reload to review.
 
-Describe its purpose, horizon or constraints; for example, “Long-term savings, quarterly reviews and a focus on diversification.” The name and description are visible to that portfolio's members. Do not include credentials or sensitive data. Changes do not affect transactions, sources, permissions or currency.
+Describe its purpose, horizon or constraints; for example, “Long-term savings, quarterly reviews and a focus on diversification.” Do not include credentials or sensitive data. Changes do not affect transactions, sources or currency.
 
 AI can use the **active portfolio's** description as declared context, not verified financial facts or instructions. It does not replace the structured risk, horizon and objective profile. Widget-scoped analyses do not include this additional context. With local AI it stays on-device; Gemini API receives it only with your authorization and **minimal** privacy. It is omitted under **balanced** and **high** privacy; **maximum** privacy keeps external AI blocked. Saving does not start an analysis or authorize a transfer.
 
@@ -132,7 +130,7 @@ Confirmations are private to your user and linked portfolio. An encrypted Drive 
 
 **Preferences → Data & backups** does not show **Delete this portfolio’s data** for a linked portfolio. Removing the link does not erase its source records.
 
-Cash balances and position adjustments are read-only in a linked portfolio; change them in their source portfolio. In hosted mode, every member must have access to every source, and the linked portfolio cannot grant more access than its sources. Before adding a source to a shared portfolio, check that its members have access.
+Cash balances and position adjustments are read-only in a linked portfolio; change them in their source portfolio.
 
 ## Combine two portfolios
 
@@ -147,7 +145,7 @@ Use same-account mode only when the sources really describe the same complete ac
 
 ## Add another source without another portfolio
 
-Select an owned combined portfolio, then use **Preferences → Portfolios → Add portfolio to this combination**. Review the incoming source before confirming. The destination keeps its identity, settings and sharing; the source stays unchanged.
+Select a combined portfolio, then use **Preferences → Portfolios → Add portfolio to this combination**. Review the incoming source before confirming. The destination keeps its identity and settings; the source stays unchanged.
 
 If the destination is shared, its existing members can see added financial records. Repeated sources and ambiguous overlaps may be blocked.
 
@@ -157,7 +155,7 @@ If the destination is shared, its existing members can see added financial recor
 - Account cash closes, holdings adjustments and cost conventions remain independent.
 - Review transfers between your own accounts; do not treat them as new income or consumption.
 - Combining keeps the personal-finance exceptions of both sources; extending preserves the destination's exceptions. Label economic classes belong to your user and apply to every portfolio.
-- Avoid editing sources or the destination during review/confirmation. Large hosted operations may be rejected by safety limits.
+- Avoid editing sources or the destination during review/confirmation.
 
 > If a warning says data was saved but opening or preference saving failed, reload and inspect the destination. **Do not repeat the combination/addition.**
 

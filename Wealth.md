@@ -150,7 +150,7 @@ Goals are not added to net worth and do not change portfolio balances. An accoun
 2. Choose **View movements** on the goal to review matching transactions in a dialog without expanding the card. The list shows recorded amounts, including movements outside the calculation period; load more when needed. Close the dialog or press Escape to return to the goal.
 3. Edit the goal to change or remove its labels. If a label is renamed, merged or deleted, select the appropriate current label yourself; missing labels are identified on the goal.
 
-The association uses each label's name. If a label is deleted and later recreated with the same name, it matches again. Labels and assignments are private to you, including in shared portfolios. Review the matches: linked portfolios may contain overlapping records, and a tagged amount does not prove available savings. If any selected label or portfolio data is unavailable, the automatic balance is unavailable rather than falling back to a partial result or the opening balance.
+The association uses each label's name. If a label is deleted and later recreated with the same name, it matches again. Labels and assignments are private to you. Review the matches: linked portfolios may contain overlapping records, and a tagged amount does not prove available savings. If any selected label or portfolio data is unavailable, the automatic balance is unavailable rather than falling back to a partial result or the opening balance.
 
 ## Set a target portfolio allocation
 

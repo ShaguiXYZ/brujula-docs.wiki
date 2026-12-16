@@ -2,23 +2,9 @@
 
 [Home](Home) · **English** · [Español](Ayuda)
 
-## I was approved, but I still cannot enter
-
-Use the offered access-check/retry control or sign in again with the approved Google account. Authorization does not mean an invitation email was sent, nor does it automatically share an existing portfolio.
-
-## Where is Administration?
-
-Open **Settings → Administration**. This tab is available only in hosted mode to active application administrators, including those without a portfolio. It is not shown in local mode or to regular or disabled users; owning a portfolio does not grant administrator access.
-
-Invitations, access authorizations and user permissions work as before. Administration does not share portfolios or grant access to other people's private data.
-
 ## A combined portfolio does not reflect an original's changes
 
 This is expected: combinations are snapshots. Import subsequent records into the correct origin of the combined portfolio. Read [Portfolios](Portfolios) before adding another source.
-
-## I cannot see another member's labels
-
-Labels are private per user. Shared financial records do not make personal labels visible.
 
 ## Figures are partial or unavailable
 
@@ -59,9 +45,11 @@ A hidden, optional analyzer helps investigate slow screens without adding artifi
 
 The translucent panel keeps at most 120 samples in memory and shows the 12 slowest. Only technical categories and timings are retained: no URLs, portfolio identifiers, financial values or request bodies. Measurements are not uploaded or backed up. Only the enabled/disabled preference survives reloads in the same tab; samples start afresh. With the panel closed, no analyzer observers, sampling timers or captures run.
 
-**Interpret the figures carefully:** document loading excludes asynchronous portfolio data; request spans finish at the Response, before JSON parsing; screen-render spans exclude later layout and paint. Hosted Firebase requests appear as generic network resources, not named portfolio operations. Browser support, caching, hidden-tab throttling and the small cost of measurement affect the results. Tasks over 50 ms indicate main-thread work, not necessarily a specific widget; this is a diagnostic aid, not a complete page-load score.
+**Interpret the figures carefully:** document loading excludes asynchronous portfolio data; request spans finish at the Response, before JSON parsing; screen-render spans exclude later layout and paint. Browser support, caching, hidden-tab throttling and the small cost of measurement affect the results. Tasks over 50 ms indicate main-thread work, not necessarily a specific widget; this is a diagnostic aid, not a complete page-load score.
 
 ## What survives a refresh?
+
+If Brújula cannot open local data on startup, it shows the error and offers **Reload** and the guide. If the problem persists, keep your backups and do not clear browser data.
 
 Within the same browser tab, Brújula restores screen filters, selected tabs and expanded information sections for the same user and portfolio. Unfinished manual transaction entries and edits are also restored; saving or cancelling clears that draft. Imported files, credentials and transaction checkboxes are not restored. Date-period controls default to **Year to date** (1 January through today), unless a saved choice is restored. In the full Transactions view, the default dates appear below the search controls; other date selections appear among the active filters. Choose **All history** to include earlier records; around New Year, a longer period can give a more useful view.
 

@@ -31,7 +31,7 @@ Reúne tus registros, comprende qué significa cada cifra y mantén el control d
 
 - Coste registrado, valor de mercado y efectivo son cifras distintas.
 - No se inventan cotizaciones ausentes ni costes desconocidos.
-- Las etiquetas son personales, también en carteras compartidas.
+- Las etiquetas son privadas y se reutilizan entre tus carteras.
 - Las carteras combinadas son instantáneas, no enlaces vivos a las originales.
 
 ---

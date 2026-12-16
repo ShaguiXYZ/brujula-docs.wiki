@@ -156,7 +156,7 @@ Pulsa **Deshacer última aplicación** y revisa la única confirmación. Brújul
 
 Se restauran las etiquetas previas exactas solo si la asignación no ha cambiado después. Se omiten las ediciones posteriores, incluso quitar y volver a añadir las mismas etiquetas o renombrar/eliminar una etiqueta, los movimientos desaparecidos y las fuentes no disponibles. Nunca se descartan etiquetas existentes para forzar la restauración. En carteras linkadas se cuentan las asignaciones de origen: un movimiento visible puede representar varias.
 
-Revisa los recuentos restaurados, omitidos y pendientes. Si queda trabajo, vuelve a pulsar deshacer para procesar el siguiente lote; los fallos no revierten los lotes confirmados. Cada lote admite hasta 10.000 asignaciones en local o 100 en la versión con cuentas alojada por cuenta propia. Una vez iniciado el deshacer, un reintento antiguo no puede volver a aplicar esa ejecución.
+Revisa los recuentos restaurados, omitidos y pendientes. Si queda trabajo, vuelve a pulsar deshacer para procesar el siguiente lote; los fallos no revierten los lotes confirmados. Cada lote admite hasta 10.000 asignaciones. Una vez iniciado el deshacer, un reintento antiguo no puede volver a aplicar esa ejecución.
 
 El historial de deshacer es información operativa privada, no una copia portable. Las importaciones de carteras/configuración no lo trasladan; restaurar una copia de Drive del navegador elimina el punto de deshacer local.
 
@@ -174,11 +174,11 @@ Actualiza todas las instalaciones participantes antes de trasladar reglas con pa
 
 En **Movimientos**, pulsa **+ Etiqueta** y selecciona una etiqueta existente. Busca una o varias separando los términos con comas; se muestran las coincidencias de cualquiera de ellos para que puedas seleccionarlas. Para crear una etiqueta que falte, busca su nombre sin comas y elige **Crear y asignar**; la etiqueta nueva y la asignación se guardan juntas al pulsar **Guardar etiquetas**. Si cancelas, no se guarda. Desmarcar quita la asignación, no la entrada del catálogo. Cada movimiento admite hasta cinco etiquetas.
 
-En la lista de movimientos, usa las casillas de las filas o **Seleccionar filtrados** en la barra de selección para elegir hasta **10.000 movimientos en local** o **200 en la web alojada**. La barra muestra cuántos has seleccionado; pulsa **Etiquetar selección** para editar sus etiquetas o **Limpiar selección** para desmarcarlos. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
+En la lista de movimientos, usa las casillas de las filas o **Seleccionar filtrados** en la barra de selección para elegir hasta **10.000 movimientos**. La barra muestra cuántos has seleccionado; pulsa **Etiquetar selección** para editar sus etiquetas o **Limpiar selección** para desmarcarlos. La selección incluye las filas que coinciden con los filtros aunque aún no se hayan mostrado en la lista. Si superas el límite, acota los filtros; no se hace una selección parcial silenciosa.
 
 Seleccionar movimientos no altera el orden de la tabla. En el editor aparecen primero las etiquetas asignadas a todos o a algunos de los movimientos seleccionados, respetando el orden del catálogo dentro de cada grupo. Una casilla marcada indica que todos tienen la etiqueta; un guion indica que solo algunos. Al desmarcarla, se quita únicamente donde ya estaba asignada. Al marcar una etiqueta no asignada, se aplica a todos los movimientos seleccionados: puedes combinar altas y bajas en un mismo guardado. **Guardar + vincular** también aplica las etiquetas nuevas elegidas en esta edición a futuros movimientos del activo.
 
-Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. El almacenamiento del navegador/PWA guarda hasta 10.000 asignaciones en un lote atómico; en alojado se mantienen los lotes de 200. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan estos mismos tamaños. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
+Las tarjetas del desglose por activo permiten conjuntos mayores, previa confirmación si superan el tamaño de lote. El almacenamiento del navegador/PWA guarda hasta 10.000 asignaciones en un lote atómico. El autoetiquetado, la recuperación de asignaciones de una copia y la importación del catálogo usan este mismo tamaño. Varios lotes no forman una única operación atómica: si uno falla, revisa el progreso y reintenta lo pendiente.
 
 ## Filtra movimientos por etiquetas
 
@@ -210,6 +210,6 @@ La [revisión de efectivo](Mercado-y-asistente#cómo-se-conectan-las-clasificaci
 
 Renombrar/eliminar desde Catálogo afecta a tus asignaciones en todas las carteras, aunque la búsqueda esté filtrada. Elige **Combinar** y selecciona una etiqueta de destino; escribir un nombre existente al renombrar no combina automáticamente. Antes de combinar o eliminar, revisa en la confirmación los movimientos y carteras afectados, las reglas y vínculos a activos, los límites actuales, las referencias de planes actuales/futuros y la clase resultante. Si una regla o vínculo se queda sin etiquetas, se elimina. En una combinación prevalecen las clases y los límites del destino cuando existen; el historial pasado se conserva. Eliminar una etiqueta no elimina movimientos.
 
-Las etiquetas son privadas por usuario, también en carteras compartidas; el vocabulario se reutiliza entre tus carteras. Si una operación termina parcialmente, lo guardado se conserva y **Reintentar lo pendiente** continúa lo que falta.
+Las etiquetas son privadas y el vocabulario se reutiliza entre tus carteras. Si una operación termina parcialmente, lo guardado se conserva y **Reintentar lo pendiente** continúa lo que falta.
 
 **Relacionado:** [Importaciones](Importaciones) · [Privacidad](Privacidad-y-copias)

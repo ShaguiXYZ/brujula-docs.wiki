@@ -156,7 +156,7 @@ Choose **Undo last application** and review the single confirmation. Brújula re
 
 Undo restores the exact previous labels only where no later assignment change occurred. It skips subsequent edits, including removing and re-adding the same labels or renaming/deleting a label, missing transactions and unavailable sources. Existing labels are never discarded to force an undo. In linked portfolios, the count refers to source assignments: one displayed transaction can represent several.
 
-Review the restored, skipped and remaining counts. If work remains, choose undo again to process the next batch; failures leave confirmed batches saved. Each batch handles up to 10,000 assignments locally or 100 in the self-hosted account version. Once undo begins, a stale application retry cannot reapply that run.
+Review the restored, skipped and remaining counts. If work remains, choose undo again to process the next batch; failures leave confirmed batches saved. Each batch handles up to 10,000 assignments. Once undo begins, a stale application retry cannot reapply that run.
 
 Undo history is private operational data, not a portable backup. Portfolio/settings imports do not transfer it; restoring a browser Drive copy clears the local undo point.
 
@@ -174,11 +174,11 @@ Keep all participating installations updated before transferring rules with paus
 
 In **Transactions**, use **+ Label** and select an existing label. Search one or more labels by separating terms with commas; matches for any term remain available to select. To create a missing label, search for its name without a comma and choose **Create and assign**; the new label and assignment are saved together when you select **Save labels**. Cancel discards the unsaved label. Unchecking removes an assignment, not the catalog entry. Each transaction can have up to five labels.
 
-In the transactions list, use row checkboxes or **Select filtered** in the selection bar to select up to **10,000 transactions locally** or **200 in the hosted web app**. The bar shows the selected count; choose **Label selection** to edit labels or **Clear selection** to deselect. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
+In the transactions list, use row checkboxes or **Select filtered** in the selection bar to select up to **10,000 transactions**. The bar shows the selected count; choose **Label selection** to edit labels or **Clear selection** to deselect. Selection includes matching transactions even if their rows have not yet been displayed. If the limit is exceeded, narrow the filters; the app does not silently select only part of the result.
 
 Selecting transactions does not reorder the table. In the label editor, labels assigned to all or some of the selection appear first, with catalog order within each group. A checked box means all selected transactions have the label; a dash means only some do. Unchecking removes the label only where it is assigned. Checking an unassigned label applies it to every selected transaction, so one save can add and remove different labels. **Save + link** also applies labels newly selected in this edit to future transactions for the asset.
 
-Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Browser/PWA storage saves up to 10,000 assignments in one atomic batch; hosted batches remain at 200. Automatic labelling, restoring backup assignments and importing the catalog use the same batch sizes. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
+Asset-breakdown cards allow larger sets, with confirmation when the batch size is exceeded. Browser/PWA storage saves up to 10,000 assignments in one atomic batch. Automatic labelling, restoring backup assignments and importing the catalog use the same batch size. Multiple batches are not a single atomic operation: if one fails, review progress and retry the remaining work.
 
 ## Filter transactions by labels
 
@@ -210,6 +210,6 @@ The [cash-flow review](Market-and-assistant#how-the-classifications-connect) als
 
 Renaming/deleting in Catalog affects your assignments across portfolios, even when search is filtered. Choose **Merge** and select a destination to combine labels; renaming to an existing label is not an implicit merge. Before either merging or deleting, review the confirmation's transaction and portfolio counts, affected rules and asset links, current budgets, current/future plan references, and resulting class. A rule or link left without labels is deleted. Existing destination classes and limits take precedence on merge; past budget history is retained. Deleting a label does not delete transactions.
 
-Labels are private per user, including shared portfolios; the vocabulary is reusable across your portfolios. If a batch partially succeeds, saved changes remain and **Retry remaining changes** continues the unfinished work.
+Labels are private and the vocabulary is reusable across your portfolios. If a batch partially succeeds, saved changes remain and **Retry remaining changes** continues the unfinished work.
 
 **Related:** [Imports](Imports) · [Privacy](Privacy-and-backups)

@@ -24,7 +24,7 @@ If an asset name or transaction description exceeds 200 characters, Brújula sho
 
 In **Messages**, open the report and select **Edit adjusted transactions** to review each saved transaction that can be linked to an adjusted row. The link opens its editor; deleted or unlinked transactions require a manual statement review.
 
-If an import fails unexpectedly, check **Messages → Application errors** and select **Copy diagnostic**. The report includes the stage, recognized provider, version and runtime mode, but not the file name, original messages, traces, identities or financial data. You can add reproduction steps without personal data. If saving failed, check your transactions before retrying: a hosted import may have been partly saved.
+If an import fails unexpectedly, check **Messages → Application errors** and select **Copy diagnostic**. The report includes the stage, recognized provider, version and runtime mode, but not the file name, original messages, traces, identities or financial data. You can add reproduction steps without personal data. If saving failed, check your transactions before retrying.
 
 > Brújula does not ask for broker credentials or connect unofficially to your bank to complete missing records.
 
@@ -117,7 +117,7 @@ Choose ING's original `.xls` export; renaming another format does not convert it
 - **No invented closing balance.** Row balances support matching, not a document-level cash declaration. Expected cash starts blank; enter it only when you can verify the selected origin's current total, following the shared reconciliation below.
 - **Reimport consistently.** Matches use date, normalized description, signed amount, balance and occurrence count. Changing a bank category or comment does not create another movement. Identical rows are retained separately; incomplete or overlapping exports may still skip a distinct occurrence. Reuse the same account nickname and prefer the complete statement.
 
-The free XLS reader runs locally and is downloaded only when a binary XLS is opened. No bank credentials or file upload are required for parsing. Saving uses your existing local or hosted portfolio. The import form links to the reader's license.
+The free XLS reader runs locally and is downloaded only when a binary XLS is opened. No bank credentials or file upload are required for parsing. Saving uses your existing local portfolio. The import form links to the reader's license.
 
 ## Banco Santander account statements · XLSX
 
@@ -147,7 +147,7 @@ The report is processed locally in your browser. Expected cash stays blank until
 
 Reimports use available identities and conservative matching. Exports without stable transaction identifiers can be ambiguous, especially when they overlap only partly. Prefer the complete original statement and follow duplicate warnings rather than changing the account reference to bypass them.
 
-Matching is scoped to the portfolio, account origin, provider and account reference; it does not identify the same operation across different sources. In browser/PWA and hosted storage, every provider receives the same preflight: a matching identity with conflicting financial data is marked **suspicious**, shown for review, and omitted after explicit confirmation while the safe remainder imports. Existing records are never replaced and the action appears in **Messages**. Notes are not part of the comparison; saved notes are retained. The older EUR record shape without currency metadata remains compatible with the new EUR evidence when all canonical financial fields agree. USD evidence or a genuine amount/rate difference is never treated as the old record. Correct the source rows and retry only the affected movements.
+Matching is scoped to the portfolio, account origin, provider and account reference; it does not identify the same operation across different sources. Every provider receives the same preflight: a matching identity with conflicting financial data is marked **suspicious**, shown for review, and omitted after explicit confirmation while the safe remainder imports. Existing records are never replaced and the action appears in **Messages**. Notes are not part of the comparison; saved notes are retained. The older EUR record shape without currency metadata remains compatible with the new EUR evidence when all canonical financial fields agree. USD evidence or a genuine amount/rate difference is never treated as the old record. Correct the source rows and retry only the affected movements.
 
 For ING, Openbank, Santander and BBVA, a row with the same date, description, type and amount as a saved transaction in the same account, but a different source fingerprint, is presented for review before saving. For example, Santander or BBVA may amend an exported operation's value date or running balance. Select only rows you want to import; the others are skipped without changing existing transactions or labels. Exact identity matches are still skipped automatically: a partial statement can hide a genuinely separate operation. If there are more than 500 possible matches, split the statement for review. If you skip any, expected-cash reconciliation cannot run for that import; review the statement or leave the target empty. Additional identical bank rows also require checking that they represent real movements before continuing.
 
@@ -194,7 +194,6 @@ Choose **Import status → New only** next to the label filter to find marked re
 
 On narrow screens, the filters and bulk labelling tools stack vertically.
 
-If a hosted import fails after some batches were saved, confirmed batches are marked; an uncertain response may have saved transactions without a mark. If saving marks fails, Brújula warns separately and the imported transactions remain saved. Check the portfolio before retrying.
 
 ## Browse history by date
 

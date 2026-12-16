@@ -2,23 +2,9 @@
 
 [Inicio](Inicio) · [English](Help) · **Español**
 
-## Aprobaron mi acceso, pero no puedo entrar
-
-Utiliza el control de comprobación/reintento o inicia sesión con la cuenta de Google autorizada. Aprobar el acceso no significa enviar un correo de invitación ni compartir automáticamente una cartera existente.
-
-## Dónde está Administración
-
-Abre **Preferencias → Administración**. La pestaña solo está disponible en modo alojado para administradores activos de la aplicación, incluso si no tienen cartera. No aparece en modo local ni para usuarios normales o desactivados; ser propietario de una cartera no concede acceso de administrador.
-
-Las invitaciones, autorizaciones de acceso y permisos de usuario conservan su funcionamiento. Administración no comparte carteras ni concede acceso a los datos privados de otras personas.
-
 ## La cartera combinada no refleja cambios en una original
 
 Es lo esperado: las combinaciones son instantáneas. Importa los registros posteriores en el origen correcto de la cartera combinada. Consulta [Carteras](Carteras) antes de añadir otro origen.
-
-## No veo las etiquetas de otro miembro
-
-Las etiquetas son privadas por usuario. Compartir registros financieros no hace visibles las etiquetas personales.
 
 ## Las cifras son parciales o no están disponibles
 
@@ -59,9 +45,11 @@ Un analizador oculto y opcional permite investigar pantallas lentas sin añadir 
 
 El panel translúcido conserva hasta 120 muestras en memoria y muestra las 12 más lentas. Solo retiene categorías técnicas y tiempos: no guarda URL, identificadores de cartera, cifras financieras ni cuerpos de peticiones. No envía ni incluye las medidas en copias. Únicamente la preferencia de activación sobrevive a las recargas en la misma pestaña; las muestras empiezan de nuevo. Cerrado el panel, no funcionan observadores, temporizadores de muestreo ni capturas del analizador.
 
-**Interpreta las cifras con cautela:** la carga del documento no incluye los datos asíncronos de la cartera; las peticiones se miden hasta Response, antes de leer el JSON; el renderizado no incluye la disposición ni el pintado posteriores. Las peticiones alojadas de Firebase aparecen como recursos de red genéricos, no como operaciones de cartera identificadas. La compatibilidad del navegador, la caché, la ralentización de pestañas ocultas y el pequeño coste de medir afectan al resultado. Las tareas de más de 50 ms indican trabajo del hilo principal, no necesariamente de un widget concreto; es una ayuda diagnóstica, no una puntuación completa de carga.
+**Interpreta las cifras con cautela:** la carga del documento no incluye los datos asíncronos de la cartera; las peticiones se miden hasta Response, antes de leer el JSON; el renderizado no incluye la disposición ni el pintado posteriores. La compatibilidad del navegador, la caché, la ralentización de pestañas ocultas y el pequeño coste de medir afectan al resultado. Las tareas de más de 50 ms indican trabajo del hilo principal, no necesariamente de un widget concreto; es una ayuda diagnóstica, no una puntuación completa de carga.
 
 ## ¿Qué se conserva al recargar?
+
+Si Brújula no puede abrir los datos locales al arrancar, muestra el error y ofrece **Recargar** y la guía. Si persiste, conserva tus copias y no borres los datos del navegador.
 
 En la misma pestaña del navegador, Brújula recupera filtros, pestañas seleccionadas y secciones desplegadas para el mismo usuario y cartera. También restaura los borradores sin terminar de movimientos manuales y ediciones; guardar o cancelar los elimina. No recupera archivos importados, credenciales ni casillas de selección de movimientos. Los selectores de fechas muestran por defecto **En lo que va de año** (desde el 1 de enero hasta hoy), salvo que se restaure una elección guardada. En la vista completa de Movimientos, las fechas predeterminadas aparecen bajo los controles de búsqueda; las demás selecciones se muestran entre los filtros activos. Elige **Todo el historial** para incluir registros anteriores; a principios de año puede resultar más útil un periodo más largo.
 

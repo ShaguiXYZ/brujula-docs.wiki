@@ -150,7 +150,7 @@ Los objetivos no se suman al patrimonio neto ni modifican saldos de la cartera. 
 2. Pulsa **Ver movimientos** en el objetivo para revisar las coincidencias en un diálogo sin expandir la tarjeta. La lista muestra los importes registrados, también de movimientos fuera del periodo de cálculo; carga más si lo necesitas. Cierra el diálogo o pulsa Escape para volver al objetivo.
 3. Edita el objetivo para cambiar o quitar etiquetas. Si renombras, fusionas o eliminas alguna, selecciona tú la actual correspondiente; el objetivo avisa si falta alguna.
 
-La asociación usa el nombre de cada etiqueta: si la eliminas y vuelves a crear otra con el mismo nombre, coincidirá de nuevo. Las etiquetas y asignaciones son privadas para ti, también en carteras compartidas. Comprueba las coincidencias: las carteras linkadas pueden contener registros solapados y un importe etiquetado no demuestra que sea ahorro disponible. Si falta alguna etiqueta seleccionada o los datos de la cartera no están disponibles, el saldo automático aparece como no disponible en lugar de mostrar un resultado parcial o el saldo inicial.
+La asociación usa el nombre de cada etiqueta: si la eliminas y vuelves a crear otra con el mismo nombre, coincidirá de nuevo. Las etiquetas y asignaciones son privadas para ti. Comprueba las coincidencias: las carteras linkadas pueden contener registros solapados y un importe etiquetado no demuestra que sea ahorro disponible. Si falta alguna etiqueta seleccionada o los datos de la cartera no están disponibles, el saldo automático aparece como no disponible en lugar de mostrar un resultado parcial o el saldo inicial.
 
 ## Define una asignación objetivo
 

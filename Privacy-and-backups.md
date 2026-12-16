@@ -56,7 +56,7 @@ This is **visual privacy, not an application lock, encryption or anonymized expo
 
 Backups can contain sensitive financial information. Browser-private personal-finance exceptions require their separate exceptions file. Label economic classes (version 12) and monthly spending limits by label are included in supported Brújula backups; they are not part of that exceptions file. Drive excludes personal API keys, short-lived authorization and consent, caches, temporary view state and diagnostics.
 
-JSON backup version 15 includes local label-limit decisions and cannot be imported in hosted mode. Version 14 added the portfolio description; versions 2–13 remain importable, but do not contain it. Monthly label limits were added in version 10, and market identifiers in version 13. When restoring a version 14 or later backup, the owner can explicitly choose to replace the active portfolio's description; otherwise it is left unchanged. The portfolio name is never changed by a JSON restore, and choosing an empty backup description clears the active description. Current Drive snapshots use a versioned format: they include durable portfolio records and relationships, cash balances, position adjustments, labels and limit decisions, market and assistant preferences, and durable private wealth (including goals), finance and display preferences. Browser/PWA restores them into IndexedDB. Older supported browser snapshots remain readable. If an older Drive revision cannot be restored, use a verified JSON backup from the previous version.
+JSON backup version 15 includes label-limit decisions. Version 14 added the portfolio description; versions 2–13 remain importable, but do not contain it. Monthly label limits were added in version 10, and market identifiers in version 13. When restoring a version 14 or later backup, the owner can explicitly choose to replace the active portfolio's description; otherwise it is left unchanged. The portfolio name is never changed by a JSON restore, and choosing an empty backup description clears the active description. Current Drive snapshots use a versioned format: they include durable portfolio records and relationships, cash balances, position adjustments, labels and limit decisions, market and assistant preferences, and durable private wealth (including goals), finance and display preferences. Browser/PWA restores them into IndexedDB. Older supported browser snapshots remain readable. If an older Drive revision cannot be restored, use a verified JSON backup from the previous version.
 
 Local backups retain edited, fixed and excluded limits, but not automatically calculated amounts; recalculate them in **Personal finances** after restoring. Older limits with uncertain origins are retained as an exception pending review. Update every local device before sharing backups with these decisions. Older Drive revisions are not deleted automatically.
 
@@ -64,7 +64,7 @@ A JSON export from a linked portfolio contains the records shown in that view, b
 
 When importing JSON into another browser/PWA portfolio, Brújula assigns new internal transaction IDs only where an ID already belongs to another portfolio. Financial data and source identities are retained, so reimporting the same backup into the destination does not add duplicates. Original-portfolio transactions remain unchanged; backup labels are matched to the destination's saved transactions. This does not change Drive restoration, which replaces the complete browser dataset rather than importing a portfolio.
 
-Browser/PWA label assignments are restored in batches of up to 10,000; hosted assignments use batches of up to 200. The maximum of five labels per transaction still applies. Restoration can finish partially across different data types or batches: read every warning before retrying.
+Browser/PWA label assignments are restored in batches of up to 10,000. The maximum of five labels per transaction still applies. Restoration can finish partially across different data types or batches: read every warning before retrying.
 
 ## Optional encrypted Google Drive copy
 
@@ -152,7 +152,7 @@ Financial ledgers survive supported backups, but combination source-history rece
 
 ## Diagnostics and external pages
 
-Some unexpected failures can generate a limited diagnostic for administrators. Diagnostics exclude financial records and original error messages; delivery depends on your mode and availability. This is not a guarantee that every failure is captured.
+Some unexpected failures can generate a limited diagnostic stored in this browser. Diagnostics exclude financial records and original error messages and are not sent automatically. This is not a guarantee that every failure is captured.
 
 The guide opens on GitHub in another tab. GitHub has its own privacy policy and may record visits; the app does not attach your records or identity to the guide URL.
 

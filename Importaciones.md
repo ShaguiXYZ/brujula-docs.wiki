@@ -24,7 +24,7 @@ Si un nombre de activo o una descripción supera los 200 caracteres, Brújula lo
 
 En **Mensajes**, abre el informe y selecciona **Editar movimientos ajustados** para revisar cada movimiento guardado que pueda vincularse con una fila modificada. El enlace abre su edición; los movimientos eliminados o no vinculados requieren una revisión manual del extracto.
 
-Si una carga falla de forma inesperada, revisa **Mensajes → Errores de la aplicación** y utiliza **Copiar diagnóstico**. El aviso incluye la fase, el proveedor reconocido, la versión y el modo, pero no el nombre del archivo, mensajes originales, trazas, identidades ni datos financieros. Puedes añadir pasos para reproducirlo sin datos personales. Si falló el guardado, comprueba los movimientos antes de reintentar: una carga alojada puede haberse guardado parcialmente.
+Si una carga falla de forma inesperada, revisa **Mensajes → Errores de la aplicación** y utiliza **Copiar diagnóstico**. El aviso incluye la fase, el proveedor reconocido, la versión y el modo, pero no el nombre del archivo, mensajes originales, trazas, identidades ni datos financieros. Puedes añadir pasos para reproducirlo sin datos personales. Si falló el guardado, comprueba los movimientos antes de reintentar.
 
 > Brújula no solicita credenciales del bróker ni se conecta extraoficialmente a tu banco para completar registros.
 
@@ -117,7 +117,7 @@ Selecciona el `.xls` original de ING; renombrar otro formato no lo convierte. Br
 - **Sin inventar un cierre.** El saldo por fila ayuda a comparar movimientos, pero no declara el efectivo global. El objetivo queda vacío; indícalo solo si puedes comprobar el total actual del origen seleccionado, siguiendo la conciliación común explicada abajo.
 - **Reimporta con coherencia.** Las coincidencias usan fecha, descripción normalizada, importe firmado, saldo y número de apariciones. Cambiar una categoría o comentario bancario no crea otro movimiento. Las filas idénticas se conservan por separado; un archivo parcial o solapado aún puede omitir una aparición distinta. Reutiliza el mismo alias y prefiere el extracto completo.
 
-El lector XLS es gratuito, funciona localmente y solo se descarga al abrir un XLS binario. Analizar el archivo no requiere credenciales ni subirlo al banco o a un servicio externo. El guardado utiliza tu cartera local o alojada existente. El formulario enlaza la licencia del lector.
+El lector XLS es gratuito, funciona localmente y solo se descarga al abrir un XLS binario. Analizar el archivo no requiere credenciales ni subirlo al banco o a un servicio externo. El guardado utiliza tu cartera local. El formulario enlaza la licencia del lector.
 
 ## Extractos de Banco Santander · XLSX
 
@@ -147,7 +147,7 @@ El informe se procesa localmente en el navegador. El efectivo esperado queda vac
 
 La reimportación utiliza las identidades disponibles y comparaciones conservadoras. Los extractos sin identificadores estables pueden ser ambiguos, sobre todo si solo se solapan parcialmente. Prefiere el extracto original completo; no cambies la referencia para eludir avisos.
 
-Las coincidencias se limitan a la cartera, origen contable, proveedor y referencia de cuenta; no identifican una misma operación entre fuentes diferentes. En navegador/PWA y en alojado, todos los proveedores aplican la misma revisión previa: una identidad coincidente con datos financieros contradictorios queda marcada como sospechosa, se muestra para revisión y se omite solo tras tu confirmación mientras se importa el resto seguro. Los registros existentes no se sustituyen y el resultado queda en **Mensajes**. Las notas no forman parte de la comparación y se conservan. El formato EUR anterior, sin metadatos de moneda, sigue siendo compatible cuando coinciden todos los campos canónicos; USD o una diferencia real de importe/cambio nunca se considera equivalente. Corrige los movimientos afectados y vuelve a importarlos después.
+Las coincidencias se limitan a la cartera, origen contable, proveedor y referencia de cuenta; no identifican una misma operación entre fuentes diferentes. Todos los proveedores aplican la misma revisión previa: una identidad coincidente con datos financieros contradictorios queda marcada como sospechosa, se muestra para revisión y se omite solo tras tu confirmación mientras se importa el resto seguro. Los registros existentes no se sustituyen y el resultado queda en **Mensajes**. Las notas no forman parte de la comparación y se conservan. El formato EUR anterior, sin metadatos de moneda, sigue siendo compatible cuando coinciden todos los campos canónicos; USD o una diferencia real de importe/cambio nunca se considera equivalente. Corrige los movimientos afectados y vuelve a importarlos después.
 
 En ING, Openbank, Santander y BBVA, si una fila tiene fecha, concepto, tipo e importe coincidentes con un movimiento guardado de la misma cuenta, pero una huella distinta, Brújula pide revisarla antes de guardar. Puede ocurrir, por ejemplo, si Santander o BBVA modifica la fecha valor o el saldo de una operación ya exportada. Marca únicamente las filas que quieras incorporar; las demás se omiten, sin modificar los movimientos ni etiquetas existentes. Las identidades exactamente coincidentes siguen omitiéndose automáticamente: un extracto parcial puede ocultar una operación realmente distinta. Si hay más de 500 posibles coincidencias, divide el extracto para revisarlas. Si omites alguna, no se puede conciliar el efectivo esperado en esa carga; revisa el extracto o deja el objetivo vacío. Las apariciones adicionales de filas bancarias idénticas también requieren revisar que sean movimientos reales antes de continuar.
 
@@ -194,7 +194,6 @@ Elige **Estado de importación → Solo nuevos** junto al filtro de etiquetas pa
 
 En pantallas estrechas, los filtros y las herramientas para etiquetar varios movimientos se colocan uno debajo de otro.
 
-Si una importación alojada falla tras guardar algunos lotes, se marcan los lotes confirmados; una respuesta incierta puede haber guardado movimientos sin marca. Si falla el guardado de las marcas, Brújula avisa por separado y los movimientos importados siguen guardados. Revisa la cartera antes de reintentar.
 
 ## Recorre el historial por fecha
 

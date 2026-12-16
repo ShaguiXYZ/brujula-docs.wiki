@@ -31,7 +31,7 @@ Bring your records together, understand what each figure means, and keep control
 
 - Recorded cost, market value and cash are different figures.
 - Missing quotes or unknown costs are not invented.
-- Labels remain personal, including in shared portfolios.
+- Labels remain private and can be reused across your portfolios.
 - Combined portfolios are snapshots, not live links to their originals.
 
 ---

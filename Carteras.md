@@ -2,11 +2,9 @@
 
 [Inicio](Inicio) · [English](Portfolios) · **Español**
 
-## Crea y comparte de forma consciente
+## Crea una cartera
 
-Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva empieza privada y queda activa tras crearse correctamente. Compartirla es una acción independiente de su propietario; acceder a la aplicación no da acceso a todas las carteras.
-
-Los miembros ven los registros financieros según su rol. Tus etiquetas siguen siendo privadas.
+Gestiona las carteras en **Preferencias → Carteras**. Una cartera nueva se guarda localmente y queda activa tras crearse correctamente.
 
 ## Cambia el nombre y describe la cartera
 
@@ -14,7 +12,7 @@ Los miembros ven los registros financieros según su rol. Tus etiquetas siguen s
 2. Como propietario, modifica el nombre (1–80 caracteres) y añade una **Descripción para el análisis** opcional, de hasta 1.000 caracteres.
 3. Pulsa **Guardar cambios**. Si otra sesión ha cambiado esos datos, Brújula no los sobrescribe: conserva tu borrador y recarga para revisar.
 
-Describe su finalidad, horizonte o restricciones; por ejemplo: «Ahorro a largo plazo, revisión trimestral y prioridad a la diversificación». El nombre y la descripción son visibles para los miembros de esa cartera. No incluyas credenciales ni datos sensibles. Cambiarlos no modifica movimientos, fuentes, permisos ni moneda.
+Describe su finalidad, horizonte o restricciones; por ejemplo: «Ahorro a largo plazo, revisión trimestral y prioridad a la diversificación». No incluyas credenciales ni datos sensibles. Cambiarlos no modifica movimientos, fuentes ni moneda.
 
 La IA puede usar la descripción de la **cartera activa** como contexto declarado, no como hechos financieros verificados ni instrucciones. No sustituye al perfil estructurado de riesgo, horizonte y objetivo. Los análisis acotados a un widget no incorporan este contexto adicional. Con IA local permanece en el dispositivo; Gemini API solo la recibe con tu autorización y privacidad **mínima**. Se omite en privacidad **equilibrada** y **alta**; la privacidad **máxima** mantiene bloqueada la IA externa. Guardarla no inicia un análisis ni autoriza un envío.
 
@@ -132,7 +130,7 @@ Las confirmaciones son privadas para tu usuario y cartera linkada. Una copia cif
 
 **Preferencias → Datos y copias** no muestra **Borrar datos de esta cartera** en una cartera linkada. Eliminar el vínculo no borra los registros de origen.
 
-Los saldos de efectivo y las regularizaciones son de solo lectura en una cartera linkada; cámbialos en su cartera de origen. En el modo alojado, cada miembro debe tener acceso a todas las fuentes y la cartera linkada no puede conceder más acceso que ellas. Antes de añadir una fuente a una cartera compartida, comprueba el acceso de sus miembros.
+Los saldos de efectivo y las regularizaciones son de solo lectura en una cartera linkada; cámbialos en su cartera de origen.
 
 ## Combina dos carteras
 
@@ -149,7 +147,7 @@ Usa el modo de misma cuenta solo si realmente representan esa cuenta completa. L
 
 Selecciona una cartera combinada propia y abre **Preferencias → Carteras → Añadir cartera a esta combinación**. Revisa el origen entrante y confirma. El destino conserva identidad, configuración y permisos; el origen no cambia.
 
-Si el destino está compartido, sus miembros verán los registros financieros añadidos. Los orígenes repetidos y solapamientos ambiguos pueden bloquearse.
+Los orígenes repetidos y solapamientos ambiguos pueden bloquearse.
 
 ## Mantén la coherencia futura
 
@@ -157,7 +155,7 @@ Si el destino está compartido, sus miembros verán los registros financieros a�
 - Los cierres de efectivo, ajustes de posiciones y convenciones de coste siguen separados por cuenta.
 - Revisa las transferencias propias: no deben inflar ingresos ni consumo.
 - Combinar conserva las excepciones de finanzas personales de ambos orígenes; ampliar conserva las del destino. Las clases económicas de las etiquetas pertenecen a tu usuario y se aplican en todas las carteras.
-- Evita editar las carteras durante la revisión y confirmación. Las operaciones alojadas grandes pueden superar los límites de seguridad.
+- Evita editar las carteras durante la revisión y confirmación.
 
 > Si un aviso indica que los datos se guardaron pero falló la apertura o una preferencia, recarga y revisa el destino. **No repitas la combinación ni la ampliación.**
 
