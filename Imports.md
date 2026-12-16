@@ -44,6 +44,8 @@ Equivalences do not supply missing units, amounts or dates, bypass the provider'
 
 Under **Adjust column mapping**, each field is marked required for the format, optional or dependent on the movement. Purchases and sales need an asset, units and an amount or price; dividends need an asset and amount, and free receipts need an asset and units. A provider may obtain some values from other columns or supply a cash description. Its original format checks still apply.
 
+Free receipts add units at zero cost and do not change cash. Their amount, fees and taxes are not applied to cost or cash, even if some details are retained on the movement. The review warns about this treatment; check the original statement before importing any charges separately to avoid omissions or duplicates. The app does not infer the tax treatment of a corporate action.
+
 If a row lacks valid data, open **Data needing review** in the summary to see the movement type, missing information and related columns. A row can appear under more than one reason, so do not add these counts together. Correct the file or mapping and check the updated preview. Invalid rows are not imported. Universal import displays reasons by row in its review.
 
 Only valid rows continue; an unknown type left unassigned is excluded without blocking compatible rows. No unknown label is silently guessed to be “Other”. Meanings are private device/browser preferences, not shared with portfolio collaborators, synced to other devices or included in portfolio backups. If preferences cannot be read, manual import remains available without overwriting unread rules. If saving meanings fails after transactions are saved, the result says so: review the types next time rather than repeating an already completed import.
