@@ -66,6 +66,8 @@ Pulsa la lupa de la cabecera o **Alt + Shift + F** para buscar en la cartera act
 
 > **Próxima corrección:** el buscador espera a que los datos privados terminen de actualizarse antes de indexar el patrimonio y descarta lecturas pendientes si cambias de cartera o sesión. Una actualización temporal no se trata como un fallo de almacenamiento; los fallos reales siguen mostrando el aviso de búsqueda parcial.
 
+> **Próxima versión:** la búsqueda también encuentra secciones de la aplicación y apartados disponibles por su título o por términos relacionados en español e inglés. Los resultados identifican su tipo y muestran la ubicación de cada sección; los títulos exactos aparecen primero. Se omiten los apartados que dependen de datos o permisos no disponibles. Abre un resultado para seleccionar su pestaña y desplegar su contenido. Consulta **¿Qué puedo encontrar?** para conocer el alcance del índice.
+
 Abre un resultado para ir a su información. En movimientos, **Volver** recupera la vista y los filtros anteriores. En el buscador, usa el control de privacidad junto a **Cerrar** para ajustar la privacidad de pantalla, o despliega **Atajo de teclado** para cambiar la combinación o recuperar la predeterminada. Se guarda solo en este navegador; el navegador o el sistema pueden reservar algunas combinaciones.
 
 **Después:** [Importar tus primeros registros](Importaciones) · [Privacidad y copias](Privacidad-y-copias)
