@@ -131,7 +131,7 @@ In Overview, **Purchase activity** shows the six calendar months through today, 
 
 ### Explore portfolio composition
 
-In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only. With comparison enabled, open **Configure** to choose the source in a panel inside the widget; close it with the close button or Escape.
+In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only. With comparison enabled, open **Configure** to choose the source in a panel inside the widget. Its header offers privacy options and a close button; you can also close it with Escape.
 
 1. Choose **Current portfolio cash** to compare valued positions with the portfolio's calculated cash. Its source icon explains any estimated opening balances.
 2. Alternatively, choose **Label savings**, select an existing label, and enter an **Opening balance** and **Opening balance date** in the portfolio currency. Select **Compare**. The reference folds away after applying it; expand it to revise the inputs.

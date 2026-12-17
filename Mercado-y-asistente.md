@@ -134,7 +134,7 @@ En el Resumen, **Actividad de compra** muestra los seis meses naturales hasta ho
 
 ### Explora la composición de tu cartera
 
-En **Resumen → Resumen**, el widget de composición **Valor de mercado** ofrece **Comparar con efectivo**. La vista predeterminada sigue mostrando solo inversiones. Con la comparación activa, abre **Configurar** para elegir la fuente en un panel dentro del widget; ciérralo con el botón de cerrar o la tecla Escape.
+En **Resumen → Resumen**, el widget de composición **Valor de mercado** ofrece **Comparar con efectivo**. La vista predeterminada sigue mostrando solo inversiones. Con la comparación activa, abre **Configurar** para elegir la fuente en un panel dentro del widget. En su cabecera puedes consultar las opciones de privacidad o cerrar el panel; también puedes cerrarlo con Escape.
 
 1. Elige **Efectivo actual de la cartera** para comparar las posiciones valoradas con su efectivo calculado. El icono de origen explica los saldos iniciales estimados cuando los hay.
 2. Como alternativa, elige **Ahorro por etiqueta**, selecciona una etiqueta existente e introduce **Saldo inicial** y **Fecha del saldo inicial** en la moneda de la cartera. Pulsa **Comparar**. La referencia se pliega al aplicarla; despliega el encabezado para revisarla.
