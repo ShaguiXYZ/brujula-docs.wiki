@@ -66,6 +66,8 @@ La comparación usa el mismo tramo del calendario del periodo anterior, no el mi
 
 Un movimiento con varias etiquetas aparece en cada una de las que coincidan, por lo que los importes por etiqueta no se deben sumar. El porcentaje se calcula sobre **Consumo y salidas sin clase**, que cuenta cada movimiento una sola vez. Si las clases económicas todavía se están cargando o no se pueden leer, Brújula no adivina: muestra todas las salidas como **Salidas sin clasificar** y lo indica con un aviso. **Ver en Movimientos** abre la lista con ese periodo y etiqueta aplicados; en **Análisis del periodo** puedes ordenar el desglose por volumen, flujo neto absoluto, número de movimientos o nombre.
 
+En el resumen, el porcentaje con flecha del widget de gasto por etiqueta compara el gasto neto con el periodo comparable anterior; su tooltip indica las fechas y el importe anterior. El otro porcentaje es la parte de **Consumo y salidas sin clase** correspondiente a la etiqueta. La longitud de la barra compara su importe con la etiqueta de mayor gasto (100 %; ancho mínimo visual del 4 %).
+
 ## Corrige el efectivo disponible
 
 Consulta el [saldo estimado tras cada movimiento](Carteras#consulta-el-saldo-estimado-tras-cada-movimiento) de la cartera activa en **Movimientos**.

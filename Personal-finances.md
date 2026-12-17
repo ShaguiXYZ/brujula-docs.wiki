@@ -66,6 +66,8 @@ The comparison uses the same calendar span of the previous period, not the same 
 
 A transaction with multiple labels appears under each matching label, so do not add label amounts together. Percentages use **Consumption and unclassified outflows**, which counts each transaction once. If economic classes are still loading or cannot be read, Brújula does not guess: it shows every outflow as **Unclassified outflows** and says so in a notice. **View in Transactions** opens the list with that period and label applied; in **Period analysis**, you can sort the breakdown by volume, absolute net flow, transaction count or name.
 
+In the dashboard overview's spending-by-label widget, the arrow percentage compares net spending with the comparable previous period; its tooltip gives the dates and previous amount. The other percentage is the label's share of **Consumption and unclassified outflows**. Bar length compares its amount with the highest-spending label (100%; 4% minimum visual width).
+
 ## Correct available cash
 
 See the active portfolio's [estimated cash after each transaction](Portfolios#read-estimated-cash-after-each-transaction) in **Transactions**.
