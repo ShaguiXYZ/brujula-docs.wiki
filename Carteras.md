@@ -18,11 +18,13 @@ La IA puede usar la descripción de la **cartera activa** como contexto declarad
 
 ## Elige la moneda de la cartera
 
-Al crear una cartera normal, linkada o combinada, selecciona su **moneda de uso**. Se usa en formularios, resúmenes y presentaciones. Brújula normaliza internamente los cálculos financieros a EUR y conserva por movimiento el importe original, la divisa, el tipo usado y su fecha.
+Al crear una cartera normal, linkada o combinada, selecciona su **moneda de uso**, actualmente EUR o USD. Se usa en formularios, resúmenes y presentaciones. Los movimientos conservan su contabilidad EUR y sus importes originales, divisa, tipo usado y fecha.
 
 Consulta la moneda en **Preferencias → Carteras → Moneda de la cartera**. Es fija desde la creación: este bloque informativo ya no está en las preferencias generales y no permite reinterpretar los datos cambiando de moneda.
 
-Un movimiento USD no se convierte con el cambio de hoy: usa el tipo aplicable a su fecha. Si no existe un tipo fiable y suficientemente reciente, no guarda un movimiento parcialmente convertido ni fabrica un total. Las cotizaciones, efectivo, costes y rentabilidad se convierten antes de sumarse; no se mezclan directamente EUR y USD. La moneda de la cartera cambia con ella al navegar, por lo que los totales comparados mantienen un criterio coherente.
+Un movimiento usa su importe original si su divisa coincide con la cartera; en caso contrario, se convierte en su fecha. El efectivo se reconstruye por cuenta y divisa y después se valora en la fecha mostrada. Los costes usan las fechas de adquisición y las cotizaciones sus fechas de cierre. Si faltan datos o cambios necesarios, el importe afectado no está disponible; no se fabrica un total.
+
+Las carteras linkadas mantienen separadas sus fuentes y convierten cada componente a la moneda de la linkada antes de sumarlo. Por ejemplo, EUR 100 más USD 110 a 2 USD por EUR son **USD 310**, o **EUR 155**. USD 110 siguen siendo USD 110 sin nuevos movimientos: no se convierten en USD 200 al reconvertir una antigua cifra contable EUR. Cambiar de cartera cambia la moneda de uso, sin reescribir los registros de origen.
 
 Los datos originales aparecen en la explicación del importe cuando no estaban en EUR. Las copias y restauraciones conservan esta trazabilidad.
 
@@ -70,7 +72,7 @@ En **Cartera → Detalle de la cartera**, despliega **Salud de la cartera**. Es 
 
 Para una diferencia de efectivo, compara las fechas y los saldos con tus extractos; revisa después los movimientos entre ambas fechas, sus comisiones e impuestos y el criterio bruto o neto. **Revisar movimientos** abre la lista: ajusta las fechas y los demás filtros para evitar que oculten registros. **Abrir saldos de efectivo** abre el registro de conciliaciones. Si la cartera es linkada, los saldos se corrigen en su cartera de origen.
 
-La comparación usa importes convertidos a EUR en la fecha de cada registro: una variación del tipo de cambio también puede producir diferencias y esta revisión no separa su efecto. El primer cierre de una cuenta no tiene un cierre anterior registrado con el que compararse; puedes consultar esos puntos de partida por separado. Estas comprobaciones no verifican los extractos, no garantizan que el historial esté completo y no consultan nuevos precios. La revisión de históricos solo muestra exclusiones del histórico ya cargado; el análisis de rentabilidad puede usar una cobertura distinta.
+Los cierres consecutivos se comparan dentro de la misma cuenta y divisa original: el cambio de moneda por sí solo no crea discrepancias de efectivo. Los importes mostrados se convierten en sus fechas. Cada cuenta/divisa necesita su propio saldo inicial: un cierre EUR no confirma el bolsillo USD. El primer cierre no tiene otro anterior con el que compararse. Estas comprobaciones no verifican extractos, no garantizan un historial completo ni consultan precios nuevos. La revisión de históricos solo muestra exclusiones de los datos cargados; la rentabilidad puede usar otra cobertura.
 
 Si una inversión no tiene un histórico fiable, **Revisar selección histórica** abre una [exclusión voluntaria y reversible](Mercado-y-asistente#excluye-temporalmente-una-inversión-del-histórico); no modifica la valoración actual ni los registros.
 

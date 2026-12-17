@@ -6,16 +6,18 @@
 
 The **Overview** tab shows a compact **Net worth on record** card. Choose **View full balance sheet** or open the **Net worth** tab to review and edit its entries.
 
-The figure is the active portfolio plus the external assets you record, minus the outstanding debts you record. If you have not added external balances, it shows only the active portfolio. Values are recorded in EUR and displayed in your selected currency; this is not investment performance or a complete household balance sheet, and external valuations may be from different dates.
+The figure is the active portfolio plus the external assets you record, minus the outstanding debts you record. If you have not added external balances, it shows only the active portfolio. It uses the portfolio currency; this is not investment performance or a complete household balance sheet, and external valuations may be from different dates.
 
 Read the notes alongside the balance and history for valuation dates, estimates and the limits of each figure.
 
-With USD selected, the portfolio's forms, external balances, cash, goals, label limits, monthly planner and loan workflows use USD. Each entered amount is normalized to EUR with the rate for its relevant date before storage; forecasts and scenarios use the latest suitable rate only as an estimate and do not predict future rates. The portfolio card and active portfolio in the balance sheet convert investment components at their valuation dates, using the current rate for cost-based estimates. Historical personal-finance and planner totals convert every movement on its own date before calculating totals or averages. Snapshots, goal movements and loan events also use their own dates. A dash means no suitable rate is available; a history chart is unavailable if any displayed event lacks one. Changes between dated balances can include exchange-rate effects. Calculations and backups retain a canonical EUR basis plus the original evidence; USD-origin transactions keep their original amount and currency.
+Cash, external balances, goals, limits and loan records retain their nominal amount and currency. Displaying a USD debt in EUR does not change its USD principal or instalments. The portfolio currency sets presentation: cash is valued by account/currency, quotes at their closing dates and remaining acquisition cost at acquisition dates. Forecasts convert nominal commitments with the latest suitable rate only as an estimate; they do not predict future FX.
+
+Snapshots record their currency and date. Their history converts each snapshot at its recorded date when necessary; a change between valued snapshots may include FX and is not investment return. Historical personal-finance and planner amounts use each transaction's date. Missing necessary data or rates leave affected amounts unavailable, with an explanation; no zero value is invented. Private exports and optional encrypted Drive copies preserve original denominations alongside EUR transaction bookkeeping.
 
 ## Add assets and debts
 
 1. In **Net worth**, choose **Add an external asset** for property, savings, a pension, a vehicle or another asset that is not already represented in the active portfolio.
-2. In the dialog, enter its current value in the active portfolio currency and the date that value applies to, then save. Brújula converts it to EUR for storage. Use **Edit** on the entry when you have a more recent valuation.
+2. In the dialog, enter its current value in the active portfolio currency and the date that value applies to, then save. Brújula preserves that amount and currency. Use **Edit** on the entry when you have a more recent valuation.
 3. Choose **Add an external liability** and enter the amount still owed in its dialog, using its current value date. For a mortgage, use the lender's current outstanding principal, not the original loan or the sum of past instalments. A reviewed statement import can update it to that statement's latest outstanding principal; labelled withdrawals can also support an estimated evolution under the assumptions below.
 
 The dialog leaves the balance sheet in place. Choose **Cancel**, close it, or press Escape to return; if you changed the form, confirm whether to discard the unsaved changes.
@@ -106,7 +108,7 @@ The label plus recorded loan history is sufficient for batch matching; contractu
 
 ## Understand the portfolio value
 
-The active portfolio uses calculated cash and available market prices. A position without a usable quote may use known invested cost, which is not market value. Check quote dates in **Portfolio**. If cash is ambiguous, position sales are unresolved or a value cannot be calculated safely, the total is unavailable rather than a guessed zero. Without a confirmed cash close, cash may start from an estimated EUR 0 plus recorded movements.
+The active portfolio uses calculated cash and available market prices. A position without a usable quote may use known invested cost, which is not market value. Check quote dates in **Portfolio**. If cash is ambiguous, position sales are unresolved or a value cannot be calculated safely, the total is unavailable rather than a guessed zero. Without a confirmed close for an account/currency, its cash may start from an estimated zero plus recorded movements.
 
 If the active portfolio is linked, its source records are already included; do not add or sum those balances separately. Overlapping records between linked sources are not deduplicated.
 

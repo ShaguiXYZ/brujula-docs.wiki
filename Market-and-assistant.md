@@ -113,7 +113,7 @@ For these currencies Brújula queries Frankfurter: it prefers ECB rates and may 
 
 When rates are missing for only some dates, compatible closes remain usable and the app warns that the history is incomplete. Whole-portfolio returns remain unavailable until coverage is complete; check the date of the latest valued close.
 
-These are **reference estimates**, not necessarily simultaneous with the close or equal to the broker's executed exchange rate. Coverage depends on dates and available sources; not every currency is guaranteed. Saved closes keep their original currency; recorded transactions, amounts and cash balances remain in EUR. The display currency remains EUR or USD, and live portfolio comparison remains limited to EUR positions. Check the coverage count: holdings without compatible data are excluded, not valued at zero.
+These are **reference estimates**, not necessarily simultaneous with the close or equal to the broker's executed exchange rate. Coverage depends on dates and available sources; not every currency is guaranteed. Saved closes keep their original currency. Nominal cash is preserved by account/currency alongside EUR transaction bookkeeping. The portfolio currency remains EUR or USD, and live portfolio comparison remains limited to EUR positions. Check the coverage count: holdings without compatible data are excluded, not valued at zero.
 
 Choose the comparison period in **Market** to update the chart. In the dashboard's detailed market analysis, **Loaded period** instead analyses only already-loaded data; its actual observation dates and exclusions are shown nearby.
 
@@ -131,19 +131,17 @@ In Overview, **Purchase activity** shows the six calendar months through today, 
 
 ### Explore portfolio composition
 
-**Version availability:** the cash comparison below is part of version 0.21.0, pending production deployment.
-
 In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only.
 
 1. Choose **Current portfolio cash** to compare valued positions with the portfolio's calculated cash. Its source icon explains any estimated opening balances.
 2. Alternatively, choose **Label savings**, select an existing label, and enter an **Opening balance** and **Opening balance date** in the portfolio currency. Select **Compare**. The reference folds away after applying it; expand it to revise the inputs.
 3. Review **Valued investments**, the selected cash amount and **Compared total**. Cash has its own neutral ring segment and list row; each percentage uses valued investments plus the selected cash. **Investments only** returns to the original view.
 
-Label savings use the opening amount plus labelled cash inflows minus outflows **after** the opening date through today; movements on the opening date are excluded. Each movement follows its account's gross/net cash convention. Enter zero only when labelled history is complete since that date. A label does not verify available bank funds. The source tooltip explains the reference and movement count. Opening amounts use their date's exchange rate before internal EUR normalization; the resulting cash uses today's suitable rate, while investments retain their valuation-date rates.
+Label savings use the opening amount plus labelled cash inflows minus outflows **after** the opening date through today; movements on the opening date are excluded. Each movement follows its account's gross/net cash convention and converts at its date when currencies differ. Enter zero only when labelled history is complete since that date. A label does not verify available bank funds. The source tooltip explains the reference and movement count. The opening amount keeps its recorded currency and is valued on the comparison date; investments retain their valuation-date rates.
 
 The two sources are alternatives, never added together. Unpriced positions remain excluded and closing dates can differ; the calculation icon explains the percentage denominator. Missing cash, labels, necessary exchange rates or ambiguous movements leave the comparison unavailable rather than zero. Negative balances are shown but are not plotted as investable cash; zero cash has no ring segment. Without compatible market values, cost is not mixed with cash. This comparison neither buys investments nor changes records, cash or returns.
 
-The comparison view, source and selected label are saved privately for each portfolio. Opening balances and dates are saved when you select **Compare**, not while editing a draft. Reloading or returning to the portfolio restores the choice and recalculates the amounts from its current records and prices; calculated cash and totals are never saved. Opening balances are stored internally in EUR so the reference can follow the portfolio currency. A missing required exchange rate or a removed label is explained rather than replaced.
+The comparison view, source and selected label are saved privately for each portfolio. Opening amounts, their currency and dates are saved when you select **Compare**, not while editing a draft. Reloading or returning restores the choice and recalculates from current records and prices; calculated cash and totals are never saved. A missing required exchange rate or a removed label is explained rather than replaced.
 
 These preferences are included in your optional **encrypted Google Drive copy**. Restoring that copy on another device restores the choice alongside the portfolio. This does not activate Drive, create a hosted account or provide real-time collaboration; it follows the existing copy/synchronization settings and conflict safeguards. Without Drive, the choice remains on this browser/device. If saving fails, the widget reports it explicitly and keeps the current selection in the session so you can retry.
 
@@ -191,7 +189,7 @@ Read the coverage count: positions excluded by your selection, unlinked or unsup
 
 This chart uses the same vertical guide and shared comparison card, showing remaining net cost, market value and estimated difference for the selected observation. The cost line remains dashed and the market-value fill is subtle. Unknown costs and differences remain **Unknown**, with no zero-cost marker or line connecting missing costs. Pointer and keyboard controls work as described above.
 
-In **Gains and losses by position**, the summary stays visible. Expand **View results by position** and use **Sort by** to show the highest monetary result first (the default), the highest return, or positions A–Z. Bars keep a shared monetary scale. The percentage compares known value and cost in EUR, not flow-adjusted historical return; displayed amounts convert both at the closing-date rate. When sorting by return, unavailable percentages follow available ones; positions without enough data remain visible and are not treated as a zero result.
+In **Gains and losses by position**, the summary stays visible. Expand **View results by position** and use **Sort by** to show the highest monetary result first (the default), the highest return, or positions A–Z. Bars keep a shared monetary scale. Value and acquisition cost are calculated in the portfolio currency before profit/loss and its percentage: quotes use closing dates and cost uses acquisition dates. This can include currency effects; it is not flow-adjusted historical return. When sorting by return, unavailable percentages follow available ones; positions without enough data remain visible and are not treated as a zero result.
 
 ### Analyse cash flows and whole-portfolio performance
 

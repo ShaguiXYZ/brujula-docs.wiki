@@ -10,7 +10,9 @@ Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y
 
 Al abrir el planificador, un indicador centrado informa de su carga. Si no puede cargarse, puedes reintentarlo desde la misma pestaña.
 
-Con USD seleccionado, los flujos de efectivo y los totales del análisis personal suman los movimientos convertidos al cambio de su fecha; los saldos de efectivo usan la fecha de cierre. Las variaciones pueden incluir el efecto de la divisa. Si falta un cambio necesario, el importe o el histórico de efectivo afectado no está disponible, en vez de mostrar un total parcial. El gasto por etiqueta, sus límites y comparaciones siguen en EUR registrados. Los formularios y los datos guardados también permanecen en EUR.
+Los totales del análisis personal, el gasto por etiqueta, las comparaciones y el planificador usan la moneda de la cartera activa. Los importes originales se usan directamente cuando coinciden las divisas; los demás movimientos se convierten en sus fechas antes de sumar o calcular medias. El efectivo se reconstruye por cuenta/divisa y se valora en la fecha de cada saldo mostrado. Las variaciones entre saldos valorados pueden incluir FX. La falta de datos o cambios necesarios se explica expresamente.
+
+Los límites y compromisos conservan su importe y moneda de registro. Mostrar un límite USD en otra cartera EUR no lo reescribe; las comparaciones convierten ambos lados con un criterio coherente. Una conversión no disponible no equivale a gasto cero ni a un límite sin consumir.
 
 Despliega **Previsión de efectivo · Compromisos previstos** y añade un pago o cobro previsto para estimar el efectivo a 30 y 90 días. Incluye todos los conceptos previstos de la cartera activa y no depende del periodo de actividad ni de los filtros de etiquetas. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
@@ -26,7 +28,7 @@ La pestaña **Planificador mensual** muestra un calendario de 12 meses del año 
 
 El planificador se carga al abrirlo por primera vez. Si falla la carga, pulsa **Reintentar**; cambiar de pestaña no descarta un filtro de etiquetas sin terminar.
 
-En la vista **Futuro** del planificador, las previsiones usan el último cambio adecuado como estimación; las referencias históricas permanecen en EUR. El resumen general, el calendario, el pasado y la estacionalidad siguen mostrando EUR registrados. No se predicen cambios futuros.
+El resumen, calendario, pasado y estacionalidad usan la moneda de la cartera, con referencias históricas convertidas en sus fechas. La vista **Futuro** valora los compromisos nominales con el último cambio adecuado como estimación. No se predicen tipos futuros.
 
 Cada mes promedia el mismo mes del calendario en años anteriores, de modo que se conservan los gastos estacionales. Elige **Histórico usado** (12 meses, 2 años o 3 años; también 5 o 10 años cuando el historial completo disponible lo permite): se recomiendan tres años porque suaviza los eventos puntuales sin mezclar hábitos antiguos. Las opciones de 5 y 10 años no se muestran si faltan meses completos. Con menos histórico, Brújula usa el disponible e indica cuántos meses ha usado. Si un mes no tiene histórico, se muestra el mes típico. Solo cuentan los meses completos con movimientos clasificados; se omiten el mes en curso y el primer mes de datos importados. Asigna una clase económica a tus etiquetas en **Preferencias → Etiquetas** para obtener cifras con sentido. Las medias son estimaciones, no garantías ni asesoramiento financiero.
 

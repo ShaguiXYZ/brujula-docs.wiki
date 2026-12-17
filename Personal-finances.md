@@ -10,7 +10,9 @@ Switch between **Overview**, **Net worth**, **Market**, **Personal finances** an
 
 When opening the planner, a centered indicator shows that it is loading. If it cannot load, you can retry in the same tab.
 
-With USD selected, cash flows and personal-analysis totals add movements converted at each movement's date; cash balances use their closing date. Changes can include exchange-rate effects. If a necessary rate is unavailable, the affected amount or cash history is unavailable rather than a partial total. Spending by label, spending limits and their comparisons remain in recorded EUR. Forms and saved data also remain in EUR.
+Personal-analysis totals, label spending, comparisons and the planner use the active portfolio currency. Original transaction amounts are used directly when currencies match; other movements convert at their dates before totals or averages are calculated. Cash is reconstructed by account/currency and valued at each displayed balance date. Changes between valued balances may include FX effects. Missing data or necessary rates remain explicit.
+
+Limits and planned items keep their entered amount and currency. Display conversion does not rewrite a saved USD limit when another portfolio uses EUR; comparisons convert both sides consistently. An unavailable conversion is not treated as zero spending or an unused limit.
 
 Expand **Cash outlook · Upcoming commitments** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
@@ -26,7 +28,7 @@ The **Monthly planner** tab shows a 12-month calendar for the year you choose. E
 
 The planner loads when you first open it. If loading fails, choose **Retry**; switching tabs does not discard an unfinished label filter.
 
-In the planner's **Future** view, forecasts use the latest suitable rate as an estimate; historical references remain in EUR. The overall summary, calendar, past audit and seasonality still show recorded EUR. No future exchange rate is predicted.
+The summary, calendar, past audit and seasonality use the portfolio currency, with historical references converted at their dates. The **Future** view values nominal commitments using the latest suitable rate as an estimate. No future exchange rate is predicted.
 
 Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years; also 5 or 10 years when the complete available history allows it): three years is recommended because it smooths one-off events without mixing in outdated habits. The 5- and 10-year options stay hidden when complete months are missing. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.
 

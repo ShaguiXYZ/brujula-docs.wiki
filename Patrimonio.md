@@ -6,16 +6,18 @@
 
 La pestaña **Resumen** muestra una tarjeta compacta con el **Patrimonio neto registrado**. Pulsa **Ver balance completo** o abre la pestaña **Patrimonio** para consultar y editar sus registros.
 
-La cifra suma la cartera activa y los activos externos que registres, y resta las deudas pendientes que registres. Si todavía no has añadido saldos externos, muestra solo la cartera activa. Los valores se registran en EUR y se muestran en la moneda elegida; no es una rentabilidad ni un balance completo de la economía doméstica y las valoraciones externas pueden ser de fechas distintas.
+La cifra suma la cartera activa y los activos externos que registres, y resta las deudas pendientes que registres. Si todavía no has añadido saldos externos, muestra solo la cartera activa. Usa la moneda de la cartera; no es una rentabilidad ni un balance completo de la economía doméstica y las valoraciones externas pueden ser de fechas distintas.
 
 Consulta las notas junto al balance y al histórico para conocer fechas de valoración, estimaciones y límites de cada cifra.
 
-Con USD seleccionado, los formularios de la cartera, los saldos externos, el efectivo, los objetivos, los límites por etiqueta, el planificador mensual y los préstamos funcionan en USD. Cada importe introducido se normaliza a EUR con el cambio de su fecha relevante antes de guardarse; las previsiones y simulaciones usan el último cambio adecuado solo como estimación y no predicen tipos futuros. La tarjeta de cartera y la cartera activa del balance convierten las inversiones con el cambio de su fecha de valoración y usan el actual para las estimaciones basadas en coste. Los históricos de Finanzas personales y del planificador convierten cada movimiento en su propia fecha antes de calcular totales o medias. Las fotografías, los movimientos de objetivos y los registros de préstamos también usan su fecha. Un guion indica que falta un cambio; un gráfico histórico no se muestra si falta para algún registro. La variación entre saldos con fecha puede incluir el efecto de la divisa. Los cálculos y las copias conservan una base canónica EUR y los movimientos originados en USD mantienen su importe y moneda originales.
+El efectivo, saldos externos, objetivos, límites y registros de préstamos conservan su importe nominal y moneda. Mostrar una deuda USD en EUR no cambia su principal ni cuotas USD. La moneda de la cartera define la presentación: efectivo por cuenta/divisa, cotizaciones en sus cierres y coste restante en las fechas de adquisición. Las previsiones convierten compromisos nominales con el último cambio adecuado solo como estimación, sin predecir FX futuro.
+
+Las fotografías registran su moneda y fecha. El histórico convierte cada fotografía en su fecha de registro cuando hace falta; una variación entre fotografías valoradas puede incluir FX y no es rentabilidad. Los históricos de Finanzas personales y del planificador usan las fechas de los movimientos. Si faltan datos o cambios necesarios, los importes afectados no están disponibles y se explica el motivo, sin inventar ceros. Las exportaciones privadas y copias cifradas opcionales de Drive conservan las denominaciones originales junto con la contabilidad EUR de los movimientos.
 
 ## Añade activos y deudas
 
 1. En **Patrimonio**, elige **Añadir un activo externo** para registrar una vivienda, ahorro, plan de pensiones, vehículo u otro activo que no esté ya representado en la cartera activa.
-2. En el diálogo, introduce su valor actual en la moneda de la cartera y la fecha a la que corresponde, y guarda. Brújula lo convierte a EUR para almacenarlo. Usa **Editar** en el registro cuando tengas una valoración más reciente.
+2. En el diálogo, introduce su valor actual en la moneda de la cartera y la fecha a la que corresponde, y guarda. Brújula conserva ese importe y moneda. Usa **Editar** en el registro cuando tengas una valoración más reciente.
 3. Elige **Añadir una deuda externa** e introduce en el diálogo el importe pendiente actual y su fecha. Para una hipoteca, usa el principal que queda según el banco, no el préstamo original ni la suma de las cuotas pagadas. Una importación revisada del extracto puede actualizarla al último capital pendiente que figure en él; los cargos etiquetados también permiten proponer una evolución estimada bajo las condiciones descritas más abajo.
 
 El diálogo mantiene el balance en su sitio. Pulsa **Cancelar**, ciérralo o utiliza Escape para volver; si has modificado el formulario, confirma si quieres descartar los cambios sin guardar.
@@ -106,7 +108,7 @@ La etiqueta y el historial registrado bastan para buscar coincidencias por lotes
 
 ## Entiende el valor de la cartera
 
-La cartera activa usa el efectivo calculado y los precios de mercado disponibles. Una posición sin cotización utilizable puede usar el coste invertido conocido, que no equivale al valor de mercado. Revisa las fechas de cotización en **Cartera**. Si el efectivo es ambiguo, hay ventas de posiciones sin resolver o un importe no se puede calcular de forma segura, el total queda no disponible en lugar de sustituirse por un cero estimado. Sin un cierre de efectivo confirmado, puede partir de 0 EUR estimados más los movimientos registrados.
+La cartera activa usa el efectivo calculado y los precios de mercado disponibles. Una posición sin cotización utilizable puede usar el coste invertido conocido, que no equivale al valor de mercado. Revisa las fechas de cotización en **Cartera**. Si el efectivo es ambiguo, hay ventas de posiciones sin resolver o un importe no se puede calcular de forma segura, el total queda no disponible en lugar de sustituirse por un cero estimado. Sin un cierre confirmado por cuenta/divisa, su efectivo puede partir de cero estimado más los movimientos registrados.
 
 Si la cartera activa es linkada, los datos de sus fuentes ya están incluidos; no añadas ni sumes sus saldos por separado. Los registros solapados entre fuentes no se deduplican.
 

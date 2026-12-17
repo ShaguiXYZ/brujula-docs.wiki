@@ -18,11 +18,13 @@ AI can use the **active portfolio's** description as declared context, not verif
 
 ## Choose the portfolio currency
 
-When creating a regular, linked or combined portfolio, select its **working currency**. It is used in forms, summaries and presentation. Brújula internally normalizes financial calculations to EUR and retains each transaction's original amount, currency, rate and date.
+When creating a regular, linked or combined portfolio, select its **working currency**, currently EUR or USD. It is used in forms, summaries and presentation. Transactions retain EUR bookkeeping and their original amounts, currency, rate and date.
 
 Check it under **Preferences → Portfolios → Portfolio currency**. It is fixed at creation: this informational block is no longer in general preferences and does not allow reinterpreting records by changing currency.
 
-A USD movement is not converted using today's rate: it uses the rate applicable to its date. When a reliable, sufficiently recent rate is unavailable, Brújula does not save a partly converted movement or invent a total. Quotes, cash, costs and returns are converted before aggregation; EUR and USD are never added directly. Switching portfolios also switches the working currency so comparisons stay consistent.
+A transaction uses its original amount when its currency matches the portfolio; otherwise it converts at its own date. Cash is reconstructed separately for each account and currency, then valued at the date being shown. Acquisition costs use acquisition dates; quotes use closing dates. Missing necessary data or rates leave the affected value unavailable rather than inventing a total.
+
+Linked portfolios keep their sources separate and convert each component into the linked portfolio's currency before adding it. For example, EUR 100 plus USD 110 at 2 USD per EUR is **USD 310**, or **EUR 155**. USD 110 stays USD 110 without new movements; it does not become USD 200 because an old EUR bookkeeping amount is converted again. Switching portfolios also switches the working currency; it does not rewrite source records.
 
 Original values appear in the amount explanation when the source was not EUR. Backups and restores retain this evidence.
 
@@ -70,7 +72,7 @@ In **Portfolio → Portfolio details**, expand **Portfolio health**. This option
 
 For a cash difference, compare the dates and balances with your statements, then review transactions between those dates, their fees and taxes, and the gross/net convention. **Review transactions** opens the list: adjust the dates and other filters so they do not hide records. **Open cash balances** opens the reconciliation log. In a linked portfolio, balances are corrected in the source portfolio.
 
-The comparison uses amounts converted to EUR on each record's date: exchange-rate changes can also create differences, and this check does not isolate their effect. An account's first close has no earlier recorded close to compare; you can inspect these starting points separately. These checks do not verify statements, guarantee complete history or request new prices. History coverage only reports exclusions from already loaded history; performance analysis may use different coverage.
+Consecutive closes are compared within the same account and original currency, so exchange-rate changes alone do not create cash discrepancies. Displayed amounts convert at their dates. Each account/currency needs its own starting balance: a EUR close does not confirm its USD pocket. A first close has no earlier close to compare. These checks do not verify statements, guarantee complete history or request new prices. History coverage only reports exclusions from already loaded history; performance analysis may use different coverage.
 
 If an investment has no reliable history, **Review historical selection** opens a [voluntary, reversible exclusion](Market-and-assistant#temporarily-exclude-an-investment-from-history); it does not change current valuation or records.
 

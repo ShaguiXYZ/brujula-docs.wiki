@@ -77,9 +77,9 @@ For introductory rows, Brújula suggests a likely header and detects the CSV sep
 
 ### Read an optional balance cell
 
-For a universal `.xlsx` import, open **Cash reconciliation · optional** in the final step. Enter a reference such as **C5** in **Balance cell in this sheet**, then choose **Read balance cell**. The reference belongs to the selected worksheet and uses the original Excel coordinates, including cells above the headers. The source sheet, cell and amount in the detected file currency appear beside the populated **Expected cash after import** field. You can edit or clear that field. Brújula normalizes the target on import; reading a cell does not save transactions or create a cash close.
+For a universal `.xlsx` import, open **Cash reconciliation · optional** in the final step. Enter a reference such as **C5** in **Balance cell in this sheet**, then choose **Read balance cell**. The reference belongs to the selected worksheet and uses the original Excel coordinates, including cells above the headers. The source sheet, cell and amount in the detected file currency appear beside the populated **Expected cash after import** field. You can edit or clear that field. The target is in the file currency; reading a cell does not save transactions or create a cash close.
 
-Check that this is the **current cash total of the entire selected account origin**, including existing transactions, not the file's movement total or a historical running balance. A provider/account nickname does not create an independent cash account. Normal reconciliation validation and confirmation still apply before any adjustment; see the reconciliation section below.
+Check that this is the **current cash total of the selected account origin in the file currency**, including existing transactions, not the file's movement total or a historical running balance. A provider/account nickname does not create an independent cash account. Normal reconciliation validation and confirmation still apply before any adjustment; see the reconciliation section below.
 
 In a configured universal import, invalid movements and footer totals are excluded automatically and can be reviewed by original row number and reason. The single final confirmation lists up to 30 exclusions (with a count of any remaining ones), the expected cash, the calculated close preview and any closes being replaced. Only valid movements are imported: **matching the balance does not recover excluded movements or guarantee a complete history**. Leave expected cash blank to import without reconciliation. Other dedicated importers retain their exclusion safeguards.
 
@@ -161,18 +161,20 @@ The same cash section is available for every provider and backup import.
 
 *The common import form. This example uses synthetic data; entering a target does not certify the document's historical balance.*
 
-1. **Check the scope.** Enter the current cash of the entire selected account origin, including transactions already saved through today. Without separate origins, this is the whole portfolio. The provider/account nickname identifies imports; it does not create a separate cash ledger.
+1. **Check the scope.** Enter current cash in the file currency for the selected account origin, including transactions already saved in that currency through today. Without separate origins, this is the portfolio's cash in that currency. The provider/account nickname identifies imports; it does not create a separate cash ledger.
 2. **Enter or review the target.** A supported document-level EUR balance prefills the field, for example an Openbank header balance. Without it, or for another currency, the field stays blank. Check its date and coverage, then correct or clear it. A row's running balance is not used. Blank skips reconciliation; **zero is a valid target**.
 3. **Choose gross or net amounts.** Gross deducts fees and taxes separately; net assumes they are already included. This also affects purchase costs and reported results. Follow the document's convention, not a guess.
-4. **Review and confirm.** Brújula lists active closes on or after the earliest imported date in this origin. In a configured universal import, the same confirmation includes accepted exclusions and the calculated close preview, without counting existing identities twice. Any position-balance overlap warning is included in that confirmation too. Continuing voids those reviewed closes and saves the calculated replacement; cancelling makes no financial changes. Other origins and earlier closes are preserved.
+4. **Review and confirm.** Brújula lists active closes on or after the earliest imported date in this origin and currency. In a configured universal import, the same confirmation includes accepted exclusions and the calculated close preview, without counting existing identities twice. Any position-balance overlap warning is included in that confirmation too. Continuing voids those reviewed closes and saves the calculated replacement; cancelling makes no financial changes. Other origins, other currency pockets and earlier closes are preserved.
 
 ### Why the closing amount can differ from your target
 
-The closing date is the **earliest imported day**, including duplicate rows. The close includes that whole day and earlier activity; only later saved, deduplicated flows through today are added.
+The closing date is the **earliest imported day in that account/currency**, including duplicate rows. The close includes that whole day and earlier activity; only later saved, deduplicated nominal flows in the same currency through today are added.
 
 **Calculated close = expected cash − later cash flows.**
 
 For example, with a EUR 69.10 target and a later EUR 30.90 withdrawal, the earliest-day close is EUR 100.00. Adding that later withdrawal reaches EUR 69.10 without counting first-day activity twice.
+
+For USD cash, the target and later flows stay in USD even when their exchange rates differ. Only the calculated close is converted to EUR bookkeeping at its closing date; its original USD amount is retained. A nonzero foreign close requires reliable dated FX; a known zero does not. Final verification compares nominal cash in the selected currency, not historical EUR totals. Files containing several currencies cannot use this single optional target: import without reconciliation and confirm each cash denomination separately.
 
 This works in an existing portfolio too. It is a calculated reconciliation, not a bank-certified historical balance. Configured universal imports allow explicitly accepted exclusions with the warning above; other importers still block invalid or skipped rows. Unknown later cash flows, invalid or future imported dates and unsafe closing replacements still prevent reconciliation. The close is recalculated from saved, deduplicated transactions and final cash is checked against the target. Do not edit the account during review and saving.
 
