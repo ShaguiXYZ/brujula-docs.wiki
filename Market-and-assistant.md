@@ -131,7 +131,7 @@ In Overview, **Purchase activity** shows the six calendar months through today, 
 
 ### Explore portfolio composition
 
-In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only.
+In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only. With comparison enabled, open **Configure** to choose the source in a panel inside the widget; close it with the close button or Escape.
 
 1. Choose **Current portfolio cash** to compare valued positions with the portfolio's calculated cash. Its source icon explains any estimated opening balances.
 2. Alternatively, choose **Label savings**, select an existing label, and enter an **Opening balance** and **Opening balance date** in the portfolio currency. Select **Compare**. The reference folds away after applying it; expand it to revise the inputs.
@@ -142,6 +142,8 @@ Label savings use the opening amount plus labelled cash inflows minus outflows *
 The two sources are alternatives, never added together. Unpriced positions remain excluded and closing dates can differ; the calculation icon explains the percentage denominator. Missing cash, labels, necessary exchange rates or ambiguous movements leave the comparison unavailable rather than zero. Negative balances are shown but are not plotted as investable cash; zero cash has no ring segment. Without compatible market values, cost is not mixed with cash. This comparison neither buys investments nor changes records, cash or returns.
 
 The comparison view, source and selected label are saved privately for each portfolio. Opening amounts, their currency and dates are saved when you select **Compare**, not while editing a draft. Reloading or returning restores the choice and recalculates from current records and prices; calculated cash and totals are never saved. A missing required exchange rate or a removed label is explained rather than replaced.
+
+The legend shows each holding's name, symbol, closing date, percentage and amount. Its information icon reveals the ISIN and market; a manually confirmed or missing ISIN is indicated alongside the holding.
 
 These preferences are included in your optional **encrypted Google Drive copy**. Restoring that copy on another device restores the choice alongside the portfolio. This does not activate Drive, create a hosted account or provide real-time collaboration; it follows the existing copy/synchronization settings and conflict safeguards. Without Drive, the choice remains on this browser/device. If saving fails, the widget reports it explicitly and keeps the current selection in the session so you can retry.
 

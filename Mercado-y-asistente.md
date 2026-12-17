@@ -134,7 +134,7 @@ En el Resumen, **Actividad de compra** muestra los seis meses naturales hasta ho
 
 ### Explora la composición de tu cartera
 
-En **Resumen → Resumen**, el widget de composición **Valor de mercado** ofrece **Comparar con efectivo**. La vista predeterminada sigue mostrando solo inversiones.
+En **Resumen → Resumen**, el widget de composición **Valor de mercado** ofrece **Comparar con efectivo**. La vista predeterminada sigue mostrando solo inversiones. Con la comparación activa, abre **Configurar** para elegir la fuente en un panel dentro del widget; ciérralo con el botón de cerrar o la tecla Escape.
 
 1. Elige **Efectivo actual de la cartera** para comparar las posiciones valoradas con su efectivo calculado. El icono de origen explica los saldos iniciales estimados cuando los hay.
 2. Como alternativa, elige **Ahorro por etiqueta**, selecciona una etiqueta existente e introduce **Saldo inicial** y **Fecha del saldo inicial** en la moneda de la cartera. Pulsa **Comparar**. La referencia se pliega al aplicarla; despliega el encabezado para revisarla.
@@ -145,6 +145,8 @@ El ahorro por etiqueta suma el saldo inicial y las entradas de efectivo etiqueta
 Las dos fuentes son alternativas: nunca se suman. Las posiciones sin valoración siguen excluidas y las fechas de cierre pueden diferir; el icono de cálculo explica el denominador de los porcentajes. Si faltan efectivo, etiquetas, cambios necesarios o hay movimientos ambiguos, la comparación no está disponible, en lugar de mostrar cero. Los saldos negativos se indican pero no se representan como efectivo invertible; un saldo cero no ocupa un sector. Sin valoraciones de mercado compatibles, no se mezcla el coste con efectivo. No se compran inversiones ni se modifican registros, efectivo o rentabilidades.
 
 La vista, fuente y etiqueta seleccionada se guardan de forma privada por cartera. El saldo inicial, su moneda y fecha se guardan al pulsar **Comparar**, no mientras editas un borrador. Al recargar o volver a la cartera se recupera la elección y se recalculan los importes con los registros y precios actuales; no se guardan el efectivo calculado ni los totales. Si falta un cambio necesario o se ha eliminado la etiqueta, se explica sin sustituir el dato.
+
+La leyenda muestra el nombre, símbolo, fecha de cierre, porcentaje e importe de cada posición. El icono de información permite consultar su ISIN y mercado; cuando el ISIN se confirmó manualmente o falta, se indica junto a la posición.
 
 Estas preferencias se incluyen en la **copia cifrada opcional de Google Drive**. Al restaurarla en otro dispositivo se recupera la elección junto con la cartera. No se activa Drive, no se crea una cuenta alojada ni se añade colaboración en tiempo real: se respetan la configuración de copia/sincronización y sus protecciones frente a conflictos. Sin Drive, la elección permanece en este navegador/dispositivo. Si falla el guardado, el widget lo indica y conserva la selección en la sesión para poder reintentar.
 
