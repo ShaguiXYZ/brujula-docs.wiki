@@ -131,6 +131,18 @@ In Overview, **Purchase activity** shows the six calendar months through today, 
 
 ### Explore portfolio composition
 
+**Version availability:** the cash comparison below is part of version 0.21.0, pending production deployment.
+
+In **Summary → Overview**, the **Market value** composition widget offers **Compare with cash**. The default view still shows investments only.
+
+1. Choose **Current portfolio cash** to compare valued positions with the portfolio's calculated cash. Its source icon explains any estimated opening balances.
+2. Alternatively, choose **Label savings**, select an existing label, and enter an **Opening balance** and **Opening balance date** in the portfolio currency. Select **Compare**. The reference folds away after applying it; expand it to revise the inputs.
+3. Review **Valued investments**, the selected cash amount and **Compared total**. Cash has its own neutral ring segment and list row; each percentage uses valued investments plus the selected cash. **Investments only** returns to the original view.
+
+Label savings use the opening amount plus labelled cash inflows minus outflows **after** the opening date through today; movements on the opening date are excluded. Each movement follows its account's gross/net cash convention. Enter zero only when labelled history is complete since that date. A label does not verify available bank funds. The source tooltip explains the reference and movement count. Opening amounts use their date's exchange rate before internal EUR normalization; the resulting cash uses today's suitable rate, while investments retain their valuation-date rates.
+
+The two sources are alternatives, never added together. Unpriced positions remain excluded and closing dates can differ; the calculation icon explains the percentage denominator. Missing cash, labels, necessary exchange rates or ambiguous movements leave the comparison unavailable rather than zero. Negative balances are shown but are not plotted as investable cash; zero cash has no ring segment. Without compatible market values, cost is not mixed with cash. This comparison neither buys investments nor changes records, cash or returns. Its reference stays only in the current application session and resets when the portfolio or display currency changes; it is not included in backups.
+
 Move the pointer over a position in a composition list to emphasize its ring segment: the segment gently thickens, the remaining segments soften and the matching row gains a colour accent. Moving over a ring segment highlights its position in return and smoothly brings the row into view inside the list, without moving the page.
 
 The centre temporarily shows that position's percentage and amount. When both the pointer and keyboard focus leave the chart, the total returns. Use **Tab** to inspect segments and positions without a mouse; scrolling beneath a stationary pointer does not override keyboard selection.

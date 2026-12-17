@@ -134,6 +134,18 @@ En el Resumen, **Actividad de compra** muestra los seis meses naturales hasta ho
 
 ### Explora la composición de tu cartera
 
+**Disponibilidad:** la comparación con efectivo descrita a continuación forma parte de la versión 0.21.0, pendiente de despliegue en producción.
+
+En **Resumen → Resumen**, el widget de composición **Valor de mercado** ofrece **Comparar con efectivo**. La vista predeterminada sigue mostrando solo inversiones.
+
+1. Elige **Efectivo actual de la cartera** para comparar las posiciones valoradas con su efectivo calculado. El icono de origen explica los saldos iniciales estimados cuando los hay.
+2. Como alternativa, elige **Ahorro por etiqueta**, selecciona una etiqueta existente e introduce **Saldo inicial** y **Fecha del saldo inicial** en la moneda de la cartera. Pulsa **Comparar**. La referencia se pliega al aplicarla; despliega el encabezado para revisarla.
+3. Consulta **Inversiones valoradas**, el efectivo seleccionado y **Total comparado**. El efectivo tiene su propio sector neutro y fila; cada porcentaje usa las inversiones valoradas más ese efectivo. **Solo inversiones** recupera la vista inicial.
+
+El ahorro por etiqueta suma el saldo inicial y las entradas de efectivo etiquetadas, y resta sus salidas **posteriores** a la fecha inicial hasta hoy; no incluye movimientos de la fecha inicial. Cada movimiento conserva la convención bruta o neta de su cuenta. Introduce cero solo si el historial etiquetado está completo desde esa fecha. Una etiqueta no acredita dinero disponible en el banco. El tooltip de origen explica la referencia y el número de movimientos. El saldo inicial usa el cambio de su fecha antes de normalizarse internamente a EUR; el efectivo resultante usa el cambio adecuado de hoy y las inversiones mantienen el de su fecha de valoración.
+
+Las dos fuentes son alternativas: nunca se suman. Las posiciones sin valoración siguen excluidas y las fechas de cierre pueden diferir; el icono de cálculo explica el denominador de los porcentajes. Si faltan efectivo, etiquetas, cambios necesarios o hay movimientos ambiguos, la comparación no está disponible, en lugar de mostrar cero. Los saldos negativos se indican pero no se representan como efectivo invertible; un saldo cero no ocupa un sector. Sin valoraciones de mercado compatibles, no se mezcla el coste con efectivo. No se compran inversiones ni se modifican registros, efectivo o rentabilidades. La referencia dura solo durante la sesión de la aplicación y se reinicia al cambiar de cartera o moneda; no se incluye en las copias.
+
 Pasa el ratón por una posición de la lista de composición para destacar su sector del anillo: el sector aumenta suavemente de grosor, los demás se atenúan y la fila correspondiente muestra un acento de color. Al recorrer un sector del anillo se destaca su posición y la lista se desplaza suavemente para mostrarla, sin mover la página.
 
 El centro muestra temporalmente el porcentaje y el importe de esa posición. Cuando tanto el ratón como el foco del teclado salen del gráfico, vuelve el total. Usa **Tab** para recorrer sectores y posiciones sin ratón; el desplazamiento bajo un puntero inmóvil no sustituye la selección del teclado.
