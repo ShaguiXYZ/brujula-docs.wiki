@@ -68,6 +68,8 @@ El buscador espera a que los datos privados terminen de actualizarse antes de in
 
 La búsqueda también encuentra secciones indexadas de la aplicación y apartados disponibles por su título o por términos relacionados en español e inglés. Los resultados identifican su tipo y muestran la ubicación de cada sección; los títulos exactos aparecen primero. Se omiten los apartados que dependen de datos o permisos no disponibles. Abre un resultado para seleccionar su pestaña y desplegar su contenido. Consulta **¿Qué puedo encontrar?** para conocer el alcance del índice.
 
+> **Próxima actualización:** el resultado seleccionado muestra un indicador discreto mientras se prepara su destino.
+
 Abre un resultado para ir a su información. En movimientos, **Volver** recupera la vista y los filtros anteriores. En el buscador, usa el control de privacidad junto a **Cerrar** para ajustar la privacidad de pantalla, o despliega **Atajo de teclado** para cambiar la combinación o recuperar la predeterminada. Se guarda solo en este navegador; el navegador o el sistema pueden reservar algunas combinaciones.
 
 **Después:** [Importar tus primeros registros](Importaciones) · [Privacidad y copias](Privacidad-y-copias)

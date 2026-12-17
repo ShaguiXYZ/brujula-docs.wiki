@@ -68,6 +68,8 @@ Search waits for private data updates before indexing wealth and discards pendin
 
 Search also finds indexed application sections and available subsections by title or related English and Spanish terms. Results identify their type and show the section's location; exact titles appear first. Sections that depend on unavailable data or permissions are omitted. Open a section result to select its tab and reveal its contents. Choose **What can I find?** for the indexed scope.
 
+> **Next update:** the selected result shows a subtle opening indicator while its destination is prepared.
+
 Open a result to go to its information. For transactions, **Return** restores your previous view and filters. In the search dialog, use the privacy control beside **Close** to adjust screen privacy, or expand **Keyboard shortcut** to change the combination or restore the default. The shortcut is saved in this browser only; browser or system shortcuts may take precedence.
 
 **Next:** [Import your first records](Imports) · [Understand privacy and backups](Privacy-and-backups)
