@@ -58,6 +58,8 @@ Los cambios de mes se marcan dentro de la fecha de la primera fila visible, por 
 
 ## Confirma el historial desde la apertura
 
+En **Cartera → Análisis de efectivo**, despliega **Cómo se calcula el efectivo** para leer el método junto a los importes y avisos. En la tarjeta de posiciones, **Cómo se valoran las posiciones** explica su valoración junto al listado.
+
 Si una cuenta empezó con efectivo cero y has registrado **todos** sus movimientos desde la apertura, puedes declarar esa base en vez de introducir un saldo de extracto:
 
 1. Abre la cartera de origen editable y entra en **Cartera → Análisis de efectivo → Confirmar historial desde apertura**. En una cartera linkada, hazlo en la cartera fuente.

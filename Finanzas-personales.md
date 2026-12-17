@@ -28,6 +28,8 @@ La pestaña **Planificador mensual** muestra un calendario de 12 meses del año 
 
 El planificador se carga al abrirlo por primera vez. Si falla la carga, pulsa **Reintentar**; cambiar de pestaña no descarta un filtro de etiquetas sin terminar.
 
+Despliega la explicación de los cálculos para leerla junto al planificador y sus avisos.
+
 El resumen, calendario, pasado y estacionalidad usan la moneda de la cartera, con referencias históricas convertidas en sus fechas. La vista **Futuro** valora los compromisos nominales con el último cambio adecuado como estimación. No se predicen tipos futuros.
 
 Cada mes promedia el mismo mes del calendario en años anteriores, de modo que se conservan los gastos estacionales. Elige **Histórico usado** (12 meses, 2 años o 3 años; también 5 o 10 años cuando el historial completo disponible lo permite): se recomiendan tres años porque suaviza los eventos puntuales sin mezclar hábitos antiguos. Las opciones de 5 y 10 años no se muestran si faltan meses completos. Con menos histórico, Brújula usa el disponible e indica cuántos meses ha usado. Si un mes no tiene histórico, se muestra el mes típico. Solo cuentan los meses completos con movimientos clasificados; se omiten el mes en curso y el primer mes de datos importados. Asigna una clase económica a tus etiquetas en **Preferencias → Etiquetas** para obtener cifras con sentido. Las medias son estimaciones, no garantías ni asesoramiento financiero.

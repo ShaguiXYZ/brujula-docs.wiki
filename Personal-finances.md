@@ -28,6 +28,8 @@ The **Monthly planner** tab shows a 12-month calendar for the year you choose. E
 
 The planner loads when you first open it. If loading fails, choose **Retry**; switching tabs does not discard an unfinished label filter.
 
+Expand the calculation explanation to read it alongside the planner and its notices.
+
 The summary, calendar, past audit and seasonality use the portfolio currency, with historical references converted at their dates. The **Future** view values nominal commitments using the latest suitable rate as an estimate. No future exchange rate is predicted.
 
 Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years; also 5 or 10 years when the complete available history allows it): three years is recommended because it smooths one-off events without mixing in outdated habits. The 5- and 10-year options stay hidden when complete months are missing. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.

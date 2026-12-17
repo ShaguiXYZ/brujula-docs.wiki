@@ -58,6 +58,8 @@ Month changes are marked within the first visible row's date, for example **JAN 
 
 ## Confirm history since opening
 
+In **Portfolio → Cash analysis**, expand **How cash is calculated** to read the method alongside the cash figures and notices. In the positions card, **How positions are valued** explains the valuation alongside the holdings.
+
 If an account started with zero cash and you have recorded **all** its transactions since opening, you can declare that starting point instead of entering a statement balance:
 
 1. Open the editable source portfolio and choose **Portfolio → Cash analysis → Confirm history since opening**. For a linked portfolio, do this in its source portfolio.
