@@ -47,6 +47,8 @@ El panel translúcido conserva hasta 120 muestras en memoria y muestra las 12 m�
 
 **Interpreta las cifras con cautela:** la carga del documento no incluye los datos asíncronos de la cartera; las peticiones se miden hasta Response, antes de leer el JSON; el renderizado no incluye la disposición ni el pintado posteriores. La compatibilidad del navegador, la caché, la ralentización de pestañas ocultas y el pequeño coste de medir afectan al resultado. Las tareas de más de 50 ms indican trabajo del hilo principal, no necesariamente de un widget concreto; es una ayuda diagnóstica, no una puntuación completa de carga.
 
+Para investigar una pausa al navegar, repite el mismo recorrido varias veces sin cambiar de cartera, periodo ni filtros. Distingue la primera visita de las siguientes y mantén la pestaña en primer plano. Compara los tiempos con la misma cantidad de datos; no borres tus registros ni las copias para intentar acelerar la aplicación.
+
 ## ¿Qué se conserva al recargar?
 
 Si Brújula no puede abrir los datos locales al arrancar, muestra el error y ofrece **Recargar** y la guía. Si persiste, conserva tus copias y no borres los datos del navegador.

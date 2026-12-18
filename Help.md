@@ -47,6 +47,8 @@ The translucent panel keeps at most 120 samples in memory and shows the 12 slowe
 
 **Interpret the figures carefully:** document loading excludes asynchronous portfolio data; request spans finish at the Response, before JSON parsing; screen-render spans exclude later layout and paint. Browser support, caching, hidden-tab throttling and the small cost of measurement affect the results. Tasks over 50 ms indicate main-thread work, not necessarily a specific widget; this is a diagnostic aid, not a complete page-load score.
 
+To investigate a navigation pause, repeat the same route several times without changing portfolios, periods or filters. Distinguish the first visit from later visits and keep the tab in the foreground. Compare timings with the same amount of data; do not delete records or backups to try to speed up the app.
+
 ## What survives a refresh?
 
 If Brújula cannot open local data on startup, it shows the error and offers **Reload** and the guide. If the problem persists, keep your backups and do not clear browser data.
