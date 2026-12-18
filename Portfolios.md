@@ -56,6 +56,10 @@ In **Transactions** and **Summary → Recent transactions**, **Cash amount** sho
 
 Month changes are marked within the first visible row's date, for example **JAN 2026 · 16**, without extra headings, rows or spacing. The actual day is retained: this means the start of a month in the displayed list, not necessarily its first calendar day. The same cue follows filters and continued loading in transaction widgets and related-movement lists; planner lists keep their compact dates.
 
+## Compare open positions
+
+In **Portfolio → Portfolio details → Open positions**, each holding shows its average cost per unit alongside invested cost and its latest close per unit alongside market value. Both use the portfolio currency and divide the underlying unrounded totals by the open quantity. Average cost may include fees; it is not necessarily the price of an individual purchase. The close includes its date and is not a live quote. If cost, price or a required exchange rate is missing, `—` is shown.
+
 ## Confirm history since opening
 
 In **Portfolio → Cash analysis**, expand **How cash is calculated** to read the method alongside the cash figures and notices. In the positions card, **How positions are valued** explains the valuation alongside the holdings.

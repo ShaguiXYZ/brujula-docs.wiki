@@ -56,6 +56,10 @@ En **Movimientos** y en **Resumen → Últimos movimientos**, **Efectivo** muest
 
 Los cambios de mes se marcan dentro de la fecha de la primera fila visible, por ejemplo **ENE 2026 · 16**, sin añadir cabeceras, filas ni separaciones. Se conserva el día real: indica dónde empieza un mes en la lista mostrada, no necesariamente su primer día de calendario. La misma señal respeta los filtros y la carga continuada en los widgets y las listas de movimientos relacionados; el planificador conserva sus fechas compactas.
 
+## Compara las posiciones abiertas
+
+En **Cartera → Detalle de la cartera → Posiciones abiertas**, cada posición muestra el coste medio por unidad junto al coste invertido y el último cierre por unidad junto al valor de mercado. Ambos se expresan en la moneda de la cartera y se obtienen dividiendo el coste y el valor sin redondear entre las unidades abiertas. El coste medio puede incluir comisiones; no es necesariamente el precio de una compra concreta. El cierre indica su fecha y no es una cotización en tiempo real. Si falta el coste, la cotización o el cambio necesario, se muestra `—`.
+
 ## Confirma el historial desde la apertura
 
 En **Cartera → Análisis de efectivo**, despliega **Cómo se calcula el efectivo** para leer el método junto a los importes y avisos. En la tarjeta de posiciones, **Cómo se valoran las posiciones** explica su valoración junto al listado.
