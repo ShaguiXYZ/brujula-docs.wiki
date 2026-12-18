@@ -86,6 +86,8 @@ When Gemini Nano is available, authorize AI in **Preferences → Assistant** to 
 
 The complete application is available on phones and tablets. Use the side navigation to open Summary, Portfolio, Market, Transactions and Preferences; expand it when you need the labels. On narrow screens, open **Header options** for language and backup export. Search and screen privacy remain in the header.
 
+In **Latest transactions**, dates, types and economic classes align with the description, leaving the icon in its own column. On the narrowest screens, amounts move below the details so the description retains readable space; no records or calculations change.
+
 While a destination loads, light follows its outline and gently illuminates its label and count; the indicator remains visible when the navigation is collapsed. Reduced-motion preferences are respected.
 As the sidebar opens or closes, its icons, labels, counts and account details move together. On desktop, the privacy notice appears or disappears without reflowing its text during the transition.
 In spending-limit cards, actions also highlight on hover or keyboard focus; removing a limit uses a distinct warning treatment.

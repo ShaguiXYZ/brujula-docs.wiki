@@ -86,6 +86,8 @@ Si Gemini Nano está disponible, autoriza la IA en **Preferencias → Asistente*
 
 La aplicación completa está disponible en teléfonos y tabletas. Usa la navegación lateral para abrir Resumen, Cartera, Mercado, Movimientos y Preferencias; amplíala cuando necesites ver los nombres. En pantallas estrechas, abre **Opciones de cabecera** para cambiar el idioma o exportar una copia. La búsqueda y la privacidad de pantalla permanecen en la cabecera.
 
+En **Últimos movimientos**, las fechas, los tipos y las clases económicas se alinean con la descripción, dejando el icono en su propia columna. En las pantallas más estrechas, los importes pasan debajo de los detalles para conservar espacio de lectura; no cambian los registros ni los cálculos.
+
 Mientras se carga un destino, una luz recorre su contorno e ilumina suavemente el texto y el contador; el indicador sigue visible con la navegación plegada. Se respeta la preferencia de movimiento reducido.
 Al abrir o plegar la barra, sus iconos, nombres, contadores y datos de cuenta se reorganizan de forma coordinada. En escritorio, el aviso de privacidad aparece o desaparece sin reajustar su texto durante la transición.
 En las tarjetas de límites de gasto, las acciones también se resaltan al pasar el cursor o enfocarlas con el teclado; eliminar un límite usa un tratamiento de advertencia diferenciado.
