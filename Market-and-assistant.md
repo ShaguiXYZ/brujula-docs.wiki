@@ -159,7 +159,7 @@ These highlights do not change holdings or valuations. If your device requests r
 2. For **estimated historical performance**, open **Summary → Market → View historical portfolio return** or the equivalent section in Market. To compare the current composition as a fixed basket, open **View loaded market comparison · current composition**.
 3. Read the included-position count, the common interval and the percentage changes. The Summary uses the same period, display currency and comparison calculation as Market, without requesting more data.
 
-In Market, **Period and references** comes before the charts. The period also controls your investment story; references affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
+In Market, **Period and references** comes before the charts. The period also controls your investment story when its **Chart period** is set to **Market period**; **My story** uses its own trade-based interval by default. References affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
 
 Comparison charts show a compact tooltip beside the nearest point, with its date, series, value and available context. Click or tap the chart to keep the detail open; select **Compare** to read every series at that date. Click outside or press **Escape** to dismiss it. With keyboard focus in the chart, use **Left/Right** to change date, **Up/Down** to change series and **Enter** to toggle the full comparison. Detail cards share the investment-story tooltip styling and respect reduced-transparency preferences.
 
@@ -171,13 +171,24 @@ Choose a series directly from the selector to inspect it alone without aiming at
 
 ### Explore your investment story
 
-In **Market → Every purchase has a story**, search by name, symbol or ISIN and filter by open or closed positions. Choose an investment from the selector or use the previous and next buttons to explore one story at a time, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
+In **Market → Every purchase has a story**, use the single **Investment** field to search by name, symbol, exchange or ISIN, then choose a suggestion. The autocomplete works like labels: combine words in any order, with or without accents; use the arrow keys and **Enter** to choose, or **Escape** to dismiss suggestions. Suggestions include available identifiers to distinguish equal names. Typing alone does not change the chart; an unmatched search keeps the current investment and explains that there are no matches.
 
-The line shows daily closes; circles with a plus mark purchases and circles with a minus mark sales. These are recorded execution prices, which may differ from the close. Hover over or focus a marker for its details and the estimated realized result of a sale, if available. Expand **Trade history** for dates, quantities, prices per unit, recorded fees and each sale's realized result, including trades outside the chart interval.
+Filter by open positions or **No open position**, or use the previous and next buttons to explore one story at a time, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
 
-Select a marker with a mouse, touch or keyboard to open and highlight its trade in the history. If markers overlap, review each trade directly in that list.
+Under **Chart period**, choose:
 
-The chart uses the shared Market period, already loaded closes and the portfolio currency. Opening the card makes no data request. On narrow screens, scroll the chart horizontally. If an investment is not linked, link it in **Manage market assets**; for sold investments use **Load historical closes** in the historical evolution. At least two compatible closes are required and the provider may limit the available interval. Trades without a price or compatible exchange rate are not plotted; a dash indicates an unavailable value.
+- **My story** (default): from your first recorded purchase or sale, with a small context margin. Open positions extend through today; other stories end after the last trade plus context, never in the future.
+- **Market period**: use the period selected in **Period and references**, independently of your trade dates.
+
+The context margin is 5% of the time between the first and last recorded trades, rounded up to whole days, with a minimum of 7 and maximum of 30 days. The information button beside the interval explains this rule. The chart axes show the first and last compatible closes actually available within that interval, not necessarily its full requested bounds.
+
+The line shows daily closes; circles with a plus mark purchases and circles with a minus mark sales. These are recorded execution prices, which may differ from the close. Hover over or focus a marker for its details and the estimated realized result of a sale, if available. Expand **Trade history** for dates, quantities, prices per unit, recorded fees and each sale's realized result, including trades outside the chart interval. The history shows ten trades per page, with the current page and visible range; changing page does not change the chart or remove its markers.
+
+Select a marker with a mouse, touch or keyboard to open the corresponding history page and highlight and focus its trade. If markers overlap, review each trade directly in that list.
+
+The chart uses already loaded closes and the portfolio currency. Opening the card or choosing a story makes no data request. If the available interval does not cover all trades, the notice keeps the limitation explicit and **View all trades** opens the complete paginated history. In **Market period**, **View my story** returns to the trade-based interval; it cannot recover prices that have not been loaded. Missing execution prices or compatible exchange rates are explained separately.
+
+On narrow screens, scroll the chart horizontally. If an investment is not linked, link it in **Manage market assets**; for sold investments use **Load historical closes** in the historical evolution. At least two compatible closes are required and the provider may limit the available interval. Trades without a price or compatible exchange rate are not plotted; a dash indicates an unavailable value.
 
 Lines connect observations without filling missing closes. Execution prices exclude fees and are not adjusted for corporate actions; provider closes may be adjusted, which limits comparability. Conversions use available historical rates. The chart provides context, not performance or trading advice.
 
