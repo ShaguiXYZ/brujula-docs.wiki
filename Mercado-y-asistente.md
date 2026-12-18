@@ -164,9 +164,11 @@ Este resaltado no modifica posiciones ni valoraciones. Si tu dispositivo solicit
 
 En Mercado, **Periodo y referencias** aparece antes de las gráficas. El periodo también controla tu historia inversora; las referencias solo afectan a las comparaciones. Despliega **Elegir referencias de comparación** para marcarlas o desmarcarlas; esto no modifica las inversiones de tu cartera, aunque las fechas comunes pueden cambiar. En directo se oculta la rentabilidad histórica hasta detenerlo; la historia inversora sigue disponible con los cierres históricos cargados.
 
+Las gráficas comparativas muestran un tooltip compacto junto al punto más cercano, con su fecha, serie, valor y contexto disponible. Haz clic o toca la gráfica para mantener el detalle abierto; selecciona **Comparar las series** para consultar todos los valores de esa fecha. Haz clic fuera o pulsa **Escape** para cerrarlo. Con el foco en la gráfica, usa **Izquierda/Derecha** para cambiar de fecha, **Arriba/Abajo** para cambiar de serie e **Intro** para alternar la comparación completa. Los detalles comparten el estilo de los tooltips de la historia inversora y respetan la preferencia de transparencia reducida.
+
 ### Descubre tu historia inversora
 
-En **Mercado → Cada compra cuenta una historia**, busca por nombre, símbolo o ISIN y filtra por posiciones abiertas o sin posición abierta. Despliega una inversión para ver sus compras y ventas junto a los cierres disponibles; también aparecen inversiones que ya has vendido. Desde una posición abierta en **Cartera**, selecciona **Historia inversora** para abrir directamente esa inversión en Mercado.
+En **Mercado → Cada compra cuenta una historia**, busca por nombre, símbolo o ISIN y filtra por posiciones abiertas o sin posición abierta. Elige una inversión en el selector o usa los botones anterior y siguiente para explorar una historia cada vez, también de inversiones que ya has vendido. Desde una posición abierta en **Cartera**, selecciona **Historia inversora** para abrir directamente esa inversión en Mercado.
 
 La línea representa cierres diarios; los círculos con un signo más indican compras y los que tienen un signo menos, ventas. Son precios de ejecución registrados, que pueden ser distintos del cierre. Sitúa el puntero o el foco sobre un marcador para ver sus detalles y, en una venta, el resultado realizado estimado si está disponible. Despliega **Historial de operaciones** para consultar fecha, unidades, precio por unidad, comisión registrada y resultado realizado de cada venta, incluso fuera del intervalo del gráfico.
 

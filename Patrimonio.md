@@ -48,7 +48,11 @@ Si la deuda registrada y el último registro difieren en saldo o fecha, el aviso
 
 La gráfica de saldo muestra la variación del historial, no una rentabilidad de inversión. La gráfica de composición compara capital, intereses y gastos de hasta los últimos 24 pagos y amortizaciones extra. Pasa el cursor, toca o enfoca cada gráfica y usa las flechas, Inicio y Fin para consultar sus puntos. Se identifican los desgloses estimados. Los puntos se espacian por igual, no según el tiempo transcurrido; la escala del saldo se ajusta al historial y puede no empezar en cero. En **Historial registrado**, consulta los registros más recientes primero, en páginas de diez, con **Anterior** y **Siguiente**. El indicador muestra el intervalo y el total; cambiar de página no altera los totales ni las gráficas.
 
+Las gráficas del historial, amortización, composición de pagos y escenarios añaden fechas intermedias cuando hay espacio: hasta tres, cinco o siete referencias en tarjetas amplias y solo los extremos en las estrechas. Las fechas proceden de los registros o proyecciones representados; se omiten las demasiado próximas para evitar solapamientos. No cambian el espaciado ni los cálculos. Los detalles aparecen en tooltips compactos: haz clic o toca para mantener uno abierto, selecciona **Comparar las series** para consultar el desglose completo y haz clic fuera o pulsa **Escape** para cerrarlo. Usa **Izquierda/Derecha** para las fechas, **Arriba/Abajo** para las series e **Intro** para la comparación completa.
+
 Se admiten hasta 2.000 filas por préstamo y un registro de cada tipo por fecha; agrupa amortizaciones extra del mismo día antes de importar. Los registros del mismo día siguen el descenso del saldo y se comprueba que cuadren, sin asumir que la cuota precede siempre a la amortización extra. Los calendarios futuros, filas incompletas no omitidas, divisas no admitidas, aumentos de deuda por nuevas disposiciones o gastos capitalizados e historiales incoherentes se rechazan, no se estiman. Si no hay una fila de saldo inicial, no se inventa una.
+
+El tooltip sigue a su punto al desplazar la página y se abre encima o debajo según el espacio visible. Si la comparación es demasiado alta, desplaza su contenido para consultar todas las series. Se cierra cuando su punto sale de la pantalla.
 
 ### Consulta la simulación del préstamo
 

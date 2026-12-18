@@ -48,6 +48,10 @@ If the recorded debt and latest history differ in balance or date, choose **Revi
 
 The balance chart shows change across the history, not investment return. The composition chart compares principal, interest and fees for up to the latest 24 payments and extra repayments. Hover, tap or focus either chart and use the arrow keys, Home and End to inspect its points. Estimated breakdowns are identified. Points are equally spaced rather than positioned by elapsed time; the balance scale fits the history and may not start at zero. In **Recorded history**, browse ten records per page, newest first, with **Previous** and **Next**. The indicator shows the range and total; changing pages does not affect totals or charts.
 
+Loan history, amortization, payment-composition and scenario charts show intermediate dates when space allows: up to three, five or seven references on wider cards, with endpoints only on narrow cards. Dates come from the displayed records or projections; closely grouped dates are omitted rather than overlapped. This does not change the charts' spacing or calculations. Point details use compact tooltips: click or tap to keep one open, choose **Compare all** for the complete breakdown and click outside or press **Escape** to close. Use **Left/Right** for dates, **Up/Down** for series and **Enter** for the full comparison.
+
+The tooltip follows its point while scrolling and opens above or below it according to the visible space. If the comparison is too tall, scroll inside the tooltip to read all series. It closes when its point leaves the screen.
+
 At most 2,000 rows per loan are supported, with one event of each type per date; combine same-day extra repayments before importing. Same-day events follow their decreasing outstanding balances, with reconciliation checked rather than assuming an instalment always precedes an extra repayment. Future schedules, non-omitted incomplete rows, unsupported currencies, debt increases from new drawdowns/capitalized charges and inconsistent histories are rejected rather than guessed. If no opening-balance row is present, none is inferred.
 
 ### Explore the loan simulation

@@ -161,9 +161,11 @@ These highlights do not change holdings or valuations. If your device requests r
 
 In Market, **Period and references** comes before the charts. The period also controls your investment story; references affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
 
+Comparison charts show a compact tooltip beside the nearest point, with its date, series, value and available context. Click or tap the chart to keep the detail open; select **Compare all** to read every series at that date. Click outside or press **Escape** to dismiss it. With keyboard focus in the chart, use **Left/Right** to change date, **Up/Down** to change series and **Enter** to toggle the full comparison. Detail cards share the investment-story tooltip styling and respect reduced-transparency preferences.
+
 ### Explore your investment story
 
-In **Market → Every purchase has a story**, search by name, symbol or ISIN and filter by open or closed positions. Expand an investment to see its purchases and sales alongside available closes, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
+In **Market → Every purchase has a story**, search by name, symbol or ISIN and filter by open or closed positions. Choose an investment from the selector or use the previous and next buttons to explore one story at a time, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
 
 The line shows daily closes; circles with a plus mark purchases and circles with a minus mark sales. These are recorded execution prices, which may differ from the close. Hover over or focus a marker for its details and the estimated realized result of a sale, if available. Expand **Trade history** for dates, quantities, prices per unit, recorded fees and each sale's realized result, including trades outside the chart interval.
 
