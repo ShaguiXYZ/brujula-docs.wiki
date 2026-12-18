@@ -159,7 +159,21 @@ These highlights do not change holdings or valuations. If your device requests r
 2. For **estimated historical performance**, open **Summary → Market → View historical portfolio return** or the equivalent section in Market. To compare the current composition as a fixed basket, open **View loaded market comparison · current composition**.
 3. Read the included-position count, the common interval and the percentage changes. The Summary uses the same period, display currency and comparison calculation as Market, without requesting more data.
 
-In Market, **Period and references** comes before both charts because its controls affect both. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Historical performance appears next, followed by the current-composition comparison. Live mode hides historical performance until stopped.
+In Market, **Period and references** comes before the charts. The period also controls your investment story; references affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
+
+### Explore your investment story
+
+In **Market → Every purchase has a story**, search by name, symbol or ISIN and filter by open or closed positions. Expand an investment to see its purchases and sales alongside available closes, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
+
+The line shows daily closes; circles with a plus mark purchases and circles with a minus mark sales. These are recorded execution prices, which may differ from the close. Hover over or focus a marker for its details and the estimated realized result of a sale, if available. Expand **Trade history** for dates, quantities, prices per unit, recorded fees and each sale's realized result, including trades outside the chart interval.
+
+Select a marker with a mouse, touch or keyboard to open and highlight its trade in the history. If markers overlap, review each trade directly in that list.
+
+The chart uses the shared Market period, already loaded closes and the portfolio currency. Opening the card makes no data request. On narrow screens, scroll the chart horizontally. If an investment is not linked, link it in **Manage market assets**; for sold investments use **Load historical closes** in the historical evolution. At least two compatible closes are required and the provider may limit the available interval. Trades without a price or compatible exchange rate are not plotted; a dash indicates an unavailable value.
+
+Lines connect observations without filling missing closes. Execution prices exclude fees and are not adjusted for corporate actions; provider closes may be adjusted, which limits comparability. Conversions use available historical rates. The chart provides context, not performance or trading advice.
+
+The **realized result** sums all recorded sales of the investment, not just those in the chart interval. It estimates average acquisition cost per account and net sale proceeds, applying recorded charges according to the account's gross or net convention; gross is assumed if unconfirmed. It may include currency effects and excludes dividends and unrealized gains. It is not a tax calculation. If any sale lacks known cost, sufficient holdings or a compatible rate, or cash settings cannot be loaded, the total is unavailable; review individual results in the history.
 
 At the end, expand **Manage market assets** to find and add assets or manage saved assets and their identifiers. Search opens automatically for an empty list or an active search. Removing a linked asset also unlinks its position after confirmation, but does not delete transactions. Expand **How historical return is estimated** or **How to read this comparison** to read the method alongside its chart and notices.
 
