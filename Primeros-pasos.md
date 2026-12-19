@@ -62,6 +62,8 @@ Tras cualquier confirmación necesaria, el indicador empieza antes de la prepara
 
 Mientras se comprueba un filtro de clase económica en **Movimientos**, el área de resultados muestra una cubierta de actualización en lugar de coincidencias desactualizadas. La clasificación se procesa en este dispositivo; si no puede completarse, reinténtala desde el mensaje mostrado.
 
+**Movimientos** separa los espacios de **Movimientos** y **Clasificación**. El primero conserva la búsqueda, los filtros, las acciones de filas y el análisis del periodo; el segundo abre la revisión de tratamientos de efectivo y los enlaces a etiquetas y reglas automáticas. Se conservan los filtros y el espacio seleccionado al navegar. **Mercado** aplica el mismo criterio entre **Análisis** y **Gestionar activos**, para que la búsqueda, los vínculos y la lista de seguimiento no desplacen las gráficas del espacio analítico.
+
 En el planificador mensual, al cambiar el año, el histórico, la vista o el filtro del calendario, una cubierta oculta temporalmente el análisis mientras se actualiza. Los controles principales del planificador y los demás apartados del Resumen siguen disponibles; el análisis utiliza la selección más reciente.
 
 ### Encuentra información

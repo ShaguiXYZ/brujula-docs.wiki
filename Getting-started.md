@@ -62,6 +62,8 @@ After any required confirmation, feedback starts before expensive preparation wh
 
 When an economic-class filter is being checked in **Transactions**, its results area shows an updating cover instead of outdated matches. The classification runs on this device; if it cannot be completed, retry from the displayed message.
 
+**Transactions** separates the **Transactions** and **Classification** workspaces. The first keeps search, period filters, row actions and period analysis; the second opens cash-treatment review and links to labels and automatic rules. Filters and the selected workspace are retained during navigation. **Market** similarly separates **Analysis** from **Manage assets**, so search, links and watchlist maintenance do not push charts out of the analytical view.
+
 In the monthly planner, changing the year, history window, view or calendar filter temporarily covers its analysis while it updates. The main planner controls and other Summary sections remain available; the analysis uses the latest selection.
 
 ### Find information
