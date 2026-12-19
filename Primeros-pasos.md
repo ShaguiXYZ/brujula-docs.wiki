@@ -92,6 +92,8 @@ Si Gemini Nano está disponible, autoriza la IA en **Preferencias → Asistente*
 
 La aplicación completa está disponible en teléfonos y tabletas. Usa la navegación lateral para abrir Resumen, Cartera, Mercado, Movimientos y Preferencias; amplíala cuando necesites ver los nombres. En pantallas estrechas, abre **Opciones de cabecera** para cambiar el idioma o exportar una copia. La búsqueda y la privacidad de pantalla permanecen en la cabecera.
 
+Elige **Perfil personal** desde el avatar al final de la barra lateral. Puedes sustituir «Usuario local» por un nombre privado y elegir una imagen local o conservar las iniciales. Los PNG, JPEG y WebP se reducen en este navegador a una miniatura WebP; el nombre y la imagen no se envían a fuentes de mercado ni al asistente. Permanecen privados en el navegador y solo llegan a otro dispositivo cuando restauras la misma copia cifrada de Drive o portátil. La misma vista está disponible en **Preferencias → Perfil personal**.
+
 En **Últimos movimientos**, las fechas, los tipos y las clases económicas se alinean con la descripción, dejando el icono en su propia columna. En las pantallas más estrechas, los importes pasan debajo de los detalles para conservar espacio de lectura; no cambian los registros ni los cálculos.
 
 Mientras se carga un destino, una luz recorre su contorno e ilumina suavemente el texto y el contador; el indicador sigue visible con la navegación plegada. Se respeta la preferencia de movimiento reducido.

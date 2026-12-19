@@ -92,6 +92,8 @@ When Gemini Nano is available, authorize AI in **Preferences → Assistant** to 
 
 The complete application is available on phones and tablets. Use the side navigation to open Summary, Portfolio, Market, Transactions and Preferences; expand it when you need the labels. On narrow screens, open **Header options** for language and backup export. Search and screen privacy remain in the header.
 
+Choose **Personal profile** from the account avatar at the bottom of the sidebar. You can replace “Local user” with a private name and choose a local avatar image or initials. PNG, JPEG and WebP files are reduced in this browser to a small WebP thumbnail; the image and name are not sent to market sources or the assistant. They are private to the current browser and travel to another device only when you restore the same encrypted Drive or portable copy. Use **Preferences → Personal profile** for the same editing view.
+
 In **Latest transactions**, dates, types and economic classes align with the description, leaving the icon in its own column. On the narrowest screens, amounts move below the details so the description retains readable space; no records or calculations change.
 
 While a destination loads, light follows its outline and gently illuminates its label and count; the indicator remains visible when the navigation is collapsed. Reduced-motion preferences are respected.
