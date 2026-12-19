@@ -159,7 +159,7 @@ These highlights do not change holdings or valuations. If your device requests r
 2. For **estimated historical performance**, open **Summary → Market → View historical portfolio return** or the equivalent section in Market. To compare the current composition as a fixed basket, open **View loaded market comparison · current composition**.
 3. Read the included-position count, the common interval and the percentage changes. The Summary uses the same period, display currency and comparison calculation as Market, without requesting more data.
 
-In Market, **Period and references** comes before the charts. The period also controls your investment story when its **Chart period** is set to **Market period**; **My story** uses its own trade-based interval by default. References affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
+In Market, **Period and references** comes before the charts and controls the page's historical charts by default. Your investment story follows it with **Follow Market period**; **My story** is an optional trade-based interval for that card only. References affect comparisons only. Expand **Choose comparison references** to select or deselect them; this does not change your portfolio holdings, though common dates may change. Live mode hides historical performance until stopped; the investment story remains available using loaded historical closes.
 
 Comparison charts show a compact tooltip beside the nearest point, with its date, series, value and available context. Click or tap the chart to keep the detail open; select **Compare** to read every series at that date. Click outside or press **Escape** to dismiss it. With keyboard focus in the chart, use **Left/Right** to change date, **Up/Down** to change series and **Enter** to toggle the full comparison. Detail cards share the investment-story tooltip styling and respect reduced-transparency preferences.
 
@@ -177,8 +177,11 @@ Filter by open positions or **No open position**, or use the previous and next b
 
 Under **Chart period**, choose:
 
-- **My story** (default): from your first recorded purchase or sale, with a small context margin. Open positions extend through today; other stories end after the last trade plus context, never in the future.
-- **Market period**: use the period selected in **Period and references**, independently of your trade dates.
+- **Follow Market period** (default): use the current period selected in **Period and references**. Changing the shared period updates this chart too.
+- **My story**: use an own interval from your first recorded purchase or sale, with a small context margin. Open positions extend through today; other stories end after the last trade plus context, never in the future. The card clearly shows its own bounds; changing the shared period does not change this interval or the other charts' settings. Return to **Follow Market period** to use the latest shared selection.
+
+The chart period filters displayed closes and trade markers, not the complete trade history or the realized result of all recorded sales.
+The card distinguishes trades outside the selected period from unavailable compatible closing history; a closed investment can still show later market prices without trade markers.
 
 The context margin is 5% of the time between the first and last recorded trades, rounded up to whole days, with a minimum of 7 and maximum of 30 days. The information button beside the interval explains this rule. The chart axes show the first and last compatible closes actually available within that interval, not necessarily its full requested bounds.
 
@@ -186,9 +189,17 @@ The line shows daily closes; circles with a plus mark purchases and circles with
 
 Select a marker with a mouse, touch or keyboard to open the corresponding history page and highlight and focus its trade. If markers overlap, review each trade directly in that list.
 
-The chart uses already loaded closes and the portfolio currency. Opening the card or choosing a story makes no data request. If the available interval does not cover all trades, the notice keeps the limitation explicit and **View all trades** opens the complete paginated history. In **Market period**, **View my story** returns to the trade-based interval; it cannot recover prices that have not been loaded. Missing execution prices or compatible exchange rates are explained separately.
+Move over the chart to inspect the **historical market close** at the nearest loaded observation. A subtle vertical guide and dot show the inspected date; the tooltip is not a live quote or your execution price. No prices are interpolated between observations. Click the chart to pin the detail, click outside or press **Escape** to dismiss it, or focus the chart and use **Left/Right** to inspect its closes.
+
+Pause over overlapping trades to open a small **fan** toward available space. Its vector purchase/sale buttons are connected by fine arrows to their original positions; neither the curve nor recorded coordinates move. The fan stays open while you move between its buttons, and contracts when you leave. Clicking its connecting area pins it; use its close button or **Escape** to dismiss it. Select a separated button to open the trade in the history. With keyboard focus on an overlapping marker, press **Enter** or **Space** to open the group and focus its first button.
+
+On narrow charts, near constrained edges, or for more than seven nearby trades, a scrollable **compact list** replaces the fan. On a touch screen, tap an overlapping marker to open the group and then choose a trade. Reduced-motion preferences disable the fan movement. Tooltips prioritize free space around the original trade points, separated buttons and group heading, and can move outside the curve area; very constrained layouts may still require some overlap.
+
+The chart uses already loaded closes and the portfolio currency. Opening the card or choosing a story makes no data request. If the available interval does not cover all trades, the notice keeps the limitation explicit and **View all trades** opens the complete paginated history. While following the Market period, **View my story** switches to the trade-based interval; it cannot recover prices that have not been loaded. Missing execution prices or compatible exchange rates are explained separately.
 
 On narrow screens, scroll the chart horizontally. If an investment is not linked, link it in **Manage market assets**; for sold investments use **Load historical closes** in the historical evolution. At least two compatible closes are required and the provider may limit the available interval. Trades without a price or compatible exchange rate are not plotted; a dash indicates an unavailable value.
+
+For closed positions, **My story** ends shortly after the last recorded trade. Recently loaded closes may fall outside that old interval. In the historical evolution, choose a period that includes those trades and use **Load historical closes**; changing the story selector does not download prices. **All** in the position filter includes open and closed investments, not every historical market price.
 
 Lines connect observations without filling missing closes. Execution prices exclude fees and are not adjusted for corporate actions; provider closes may be adjusted, which limits comparability. Conversions use available historical rates. The chart provides context, not performance or trading advice.
 
