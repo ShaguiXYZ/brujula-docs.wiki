@@ -4,7 +4,9 @@
 
 ## Read account activity and cash outlook
 
-The dashboard's **Personal finances** tab starts with recorded cash inflows, outflows and net cash flow for the selected period. Below it, **Spending limits by label**, **Spending by label** and **Personal analysis**, including **Exceptions**, are grouped together. **Cash outlook · Upcoming commitments** follows independently of the filters. Expand a heading to open its section. For assets, debts and the broader balance, see [Net worth](Wealth).
+The dashboard's **Personal finances** tab starts with recorded cash inflows, outflows and net cash flow for the selected period. Below it, **Spending limits by label**, **Spending by label** and **Personal analysis**, including **Exceptions**, are grouped together. **Cash outlook · Next 30/90 days** follows independently of the filters. Expand a heading to open its section. For assets, debts and the broader balance, see [Net worth](Wealth).
+
+**Analysis period** controls activity, spending by label and personal analysis. Monthly limits track the final month of that interval; automatic calculations identify their target month and separate historical base. The future outlook starts today. Each section states its own dates rather than applying a historical filter to future estimates.
 
 Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
 
@@ -14,13 +16,25 @@ Personal-analysis totals, label spending, comparisons and the planner use the ac
 
 Limits and planned items keep their entered amount and currency. Display conversion does not rewrite a saved USD limit when another portfolio uses EUR; comparisons convert both sides consistently. An unavailable conversion is not treated as zero spending or an unused limit.
 
-Expand **Cash outlook · Upcoming commitments** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
+Expand **Cash outlook · Next 30/90 days** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
 Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
 
 For a monthly item, leave **Day of month** empty to reveal a sparkle button proposing the day from **Next date**. Review its explanation and activate it to fill the draft. Changing the date never replaces an entered day. For example, a February date on the 28th does not establish whether the contract calls for the 28th, 29th, 30th or 31st: keep the actual recurring day. The proposal is calculated locally, without AI or external requests, and does not save the item.
 
 The 30/90-day totals also include loan estimates explicitly enabled in [Net worth](Wealth). Do not enter those instalments again as manual planned items. Loan estimates assume constant entered terms; an overdue enabled loan date makes the outlook unavailable until reviewed. Manual reconciliation links a recorded loan event to an existing bank movement without duplicating its cash charge; it does not update the next planned date automatically.
+
+## Read the Overview's time windows
+
+**Summary → Overview** combines a current snapshot with clearly dated activity; it does not apply one historical filter to the whole tab.
+
+- Balances, net worth, composition and open positions show the current state or latest available closes. Recorded dividends are historical information, not an extra amount added to wealth.
+- Cash-flow cards show this month through today and compare the same elapsed calendar days of the previous month. The cash charts cover six calendar months; their balance change is **between visible closes**, not a full-period opening-to-ending change.
+- **Purchase activity** covers six calendar months, including the current month. Its average divides recorded purchases by six; it is neither a full-month forecast nor investment performance.
+- **Top spending by label** covers three calendar months. **Observed average** divides recorded net spending by three, including the possibly incomplete current month. Missing records do not prove zero real spending. The dates and explanation also apply to each label's monthly average.
+- Investment evolution shows the available closes in its saved historical period. Adjust that period in **Summary → Market**; available history can shorten the interval. This does not change the Overview's cash or spending windows.
+
+**Recent transactions** shows up to five recorded movements dated through today, without a historical start-date filter. Future-dated records remain saved in **Transactions** and appear in a separate notice with their count and earliest date; they do not displace recent movements. If all records are future-dated, the empty state explains that there are no movements dated through today. These records are not the manually planned items in **Cash outlook**.
 
 ## Plan month by month
 
@@ -44,7 +58,7 @@ Exclusion and one-outflow settings are private to the user and portfolio in this
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
-Choose **Period** to change the account activity shown. By default, activity starts with **Year to date**, unless a previous choice is restored. Its selection is separate from transaction filters; the displayed dates describe the period used by this view. Market comparisons and portfolio-history charts keep their own period controls.
+Choose **Analysis period** to change account activity, spending by label and personal analysis. By default, activity starts with **Year to date**, unless a previous choice is restored. Its selection is separate from transaction filters; the displayed dates describe the period used by this view. Market comparisons and portfolio-history charts keep their own period controls.
 
 **Year to date** runs from 1 January through today. The 3, 6 and 12-month and 2 and 5-year options include the current calendar month; the exact dates appear beside the selector. You can also choose the complete previous month. From 1–15 January, an optional shortcut offers the last 12 months for more context. This view offers up to five years; use **Transactions** for all history. The period changes the activity shown, not the saved records or today's portfolio balance.
 
@@ -53,6 +67,8 @@ Use **Filter by label** to choose one or more existing labels from the suggestio
 The filter also chooses which spending-limit cards to show, but does not change their calculations: each limit still includes all spending for its own label, even when transactions do not have the other selected labels.
 
 **Total calculated cash at each month end** always shows the whole portfolio, not a label subtotal. Its scope is stated immediately above the chart: label filters change inflows, outflows and net flow, not the balance line. Each account uses its latest closing balance at that point and subsequent transactions; without a close, its opening balance is an estimated EUR 0. The current month's point runs through the displayed end date, not a future month end.
+
+The balance summary shows the balance before the interval starts and at its end. **Over period** subtracts those two balances, including the first month's change even for a one-month selection. It does not subtract the first visible month-end close. Earlier history remains part of the starting balance; reconciliations and exchange-rate changes can make the variation differ from net cash flow. If an endpoint or required rate is unavailable, the variation remains unavailable rather than using a later close or assuming zero.
 
 Hover over or keyboard-focus an inflow/outflow bar or balance point to inspect its month and amount in the selected display currency. Balance gaps remain unplotted when a value cannot be calculated.
 

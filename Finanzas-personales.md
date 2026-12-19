@@ -4,7 +4,9 @@
 
 ## Consulta la actividad de la cuenta y la previsión de efectivo
 
-La pestaña **Finanzas personales** del resumen empieza con las entradas, salidas y el flujo neto de efectivo del periodo. Debajo se agrupan **Límites de gasto por etiqueta**, **Gasto por etiqueta** y **Análisis personal**, que incluye **Excepciones**. Después aparece **Previsión de efectivo · Compromisos previstos**, independiente de los filtros. Expande un encabezado para abrir su sección. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
+La pestaña **Finanzas personales** del resumen empieza con las entradas, salidas y el flujo neto de efectivo del periodo. Debajo se agrupan **Límites de gasto por etiqueta**, **Gasto por etiqueta** y **Análisis personal**, que incluye **Excepciones**. Después aparece **Previsión de efectivo · Próximos 30/90 días**, independiente de los filtros. Expande un encabezado para abrir su sección. Para consultar activos, deudas y el balance completo, ve a [Patrimonio](Patrimonio).
+
+**Periodo de análisis** controla la actividad, el gasto por etiqueta y el análisis personal. Los límites mensuales siguen el último mes del intervalo; los cálculos automáticos identifican el mes objetivo y su base histórica independiente. La previsión futura empieza hoy. Cada sección indica sus fechas, sin aplicar un filtro histórico a las estimaciones futuras.
 
 Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
 
@@ -14,13 +16,25 @@ Los totales del análisis personal, el gasto por etiqueta, las comparaciones y e
 
 Los límites y compromisos conservan su importe y moneda de registro. Mostrar un límite USD en otra cartera EUR no lo reescribe; las comparaciones convierten ambos lados con un criterio coherente. Una conversión no disponible no equivale a gasto cero ni a un límite sin consumir.
 
-Despliega **Previsión de efectivo · Compromisos previstos** y añade un pago o cobro previsto para estimar el efectivo a 30 y 90 días. Incluye todos los conceptos previstos de la cartera activa y no depende del periodo de actividad ni de los filtros de etiquetas. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
+Despliega **Previsión de efectivo · Próximos 30/90 días** y añade un pago o cobro previsto para estimar el efectivo a 30 y 90 días. Incluye todos los conceptos previstos de la cartera activa y no depende del periodo de actividad ni de los filtros de etiquetas. Los pagos mensuales mantienen el día elegido, ajustándolo al último día de los meses más cortos. Los vencimientos de hoy se muestran aparte porque el saldo calculado ya incluye los movimientos registrados de hoy; los vencidos no entran en la previsión hasta que actualices su fecha. Brújula no detecta facturas, no concilia las previsiones con las importaciones ni modifica los movimientos registrados. La previsión depende de los conceptos que introduzcas.
 
 El alta y la edición se realizan en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la previsión; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 
 En un concepto mensual, deja vacío **Día del mes** para mostrar un botón de destellos que propone el día de **Próxima fecha**. Revisa su explicación y actívalo para completar el borrador. Cambiar la fecha nunca sustituye un día introducido. Por ejemplo, una fecha de febrero en día 28 no determina si el contrato corresponde al 28, 29, 30 o 31: conserva el día recurrente real. La propuesta se calcula localmente, sin IA ni consultas externas, y no guarda el concepto.
 
 Los totales de 30/90 días también incluyen estimaciones de préstamos activadas expresamente en [Patrimonio](Patrimonio). No registres otra vez esas cuotas como conceptos manuales. Las estimaciones suponen condiciones constantes; una fecha vencida de préstamo activo deja la previsión no disponible hasta revisarla. La conciliación manual vincula un registro del préstamo con un movimiento bancario existente sin duplicar su cargo; no actualiza automáticamente la próxima fecha prevista.
+
+## Lee los intervalos del Resumen
+
+**Resumen → Resumen** combina una fotografía actual con actividad fechada expresamente; no aplica un filtro histórico único a toda la pestaña.
+
+- Los saldos, el patrimonio, la composición y las posiciones abiertas muestran el estado actual o los últimos cierres disponibles. Los dividendos registrados son información histórica, no una cantidad adicional que se sume al patrimonio.
+- Las tarjetas de efectivo muestran el mes actual hasta hoy y comparan los mismos días naturales transcurridos del mes anterior. Las gráficas abarcan seis meses naturales; la variación del saldo es **entre cierres visibles**, no desde el saldo anterior al inicio de todo el intervalo.
+- **Actividad de compra** abarca seis meses naturales, incluido el actual. Su media divide las compras registradas entre seis; no es una previsión de un mes completo ni rentabilidad de las inversiones.
+- **Mayor gasto por etiqueta** abarca tres meses naturales. **Media observada** divide el gasto neto registrado entre tres, incluido el mes actual, que puede estar incompleto. La falta de registros no demuestra gasto real cero. Las fechas y la explicación también se aplican a la media mensual de cada etiqueta.
+- La evolución inversora muestra los cierres disponibles en su periodo histórico guardado. Ajústalo en **Resumen → Mercado**; el histórico disponible puede acortar el intervalo. Esto no cambia las ventanas de efectivo ni de gasto del Resumen.
+
+**Últimos movimientos** muestra hasta cinco registros con fecha hasta hoy, sin filtro de fecha inicial. Los registros futuros siguen guardados en **Movimientos** y aparecen en un aviso separado con su número y la fecha más próxima; no desplazan a los recientes. Si todos tienen fecha futura, el estado vacío explica que no hay movimientos fechados hasta hoy. Estos registros no son los compromisos manuales de **Previsión de efectivo**.
 
 ## Planifica mes a mes
 
@@ -44,7 +58,7 @@ La exclusión y la salida única son privadas para cada usuario y cartera en est
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
-Elige **Periodo** para cambiar la actividad de la cuenta mostrada. Por defecto, la actividad muestra **En lo que va de año**, salvo que se restaure una elección anterior. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista. Las comparaciones de mercado y los gráficos de evolución de cartera conservan sus propios controles de periodo.
+Elige **Periodo de análisis** para cambiar la actividad, el gasto por etiqueta y el análisis personal. Por defecto, la actividad muestra **En lo que va de año**, salvo que se restaure una elección anterior. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista. Las comparaciones de mercado y los gráficos de evolución de cartera conservan sus propios controles de periodo.
 
 **En lo que va de año** abarca desde el 1 de enero hasta hoy. Los periodos de 3, 6 y 12 meses y de 2 y 5 años incluyen el mes natural actual; sus fechas exactas aparecen junto al selector. También puedes elegir el mes anterior completo. Del 1 al 15 de enero aparece un acceso opcional a los últimos 12 meses para obtener más contexto. Esta vista ofrece hasta cinco años; para consultar todo el historial usa **Movimientos**. El periodo afecta a la actividad, no cambia los datos guardados ni el saldo actual de la cartera.
 
@@ -53,6 +67,8 @@ Usa **Filtrar por etiqueta** para elegir una o varias etiquetas existentes en la
 El filtro también decide qué tarjetas de límites mostrar, pero no cambia su cálculo: cada límite sigue incluyendo todo el gasto de su propia etiqueta, aunque los movimientos no tengan las demás etiquetas seleccionadas.
 
 **Efectivo total calculado al cierre de cada mes** siempre muestra toda la cartera, no un subtotal por etiquetas. El alcance aparece justo encima del gráfico: los filtros de etiquetas cambian las entradas, salidas y flujo neto, pero no la línea de saldo. Cada cuenta usa su último cierre en ese momento y los movimientos posteriores; sin cierre, parte de 0 EUR estimados. El punto del mes en curso llega hasta la fecha final mostrada, no hasta un cierre de mes futuro.
+
+El resumen del saldo muestra el saldo anterior al inicio del intervalo y el de su final. La variación **en el periodo** resta esos dos saldos e incluye el cambio del primer mes, también cuando solo eliges un mes. No resta el primer cierre mensual visible. El historial anterior forma parte del saldo inicial; las conciliaciones y los cambios de divisa pueden hacer que la variación difiera del flujo neto. Si falta un saldo extremo o un cambio necesario, la variación queda no disponible: no se sustituye por un cierre posterior ni por cero.
 
 Pasa el ratón por una barra de entradas/salidas o enfoca un punto del saldo para consultar el mes y el importe en la moneda de presentación elegida. Los huecos se mantienen cuando no se puede calcular un saldo.
 
