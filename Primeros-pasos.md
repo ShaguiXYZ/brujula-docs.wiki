@@ -94,4 +94,6 @@ En las tarjetas de límites de gasto, las acciones también se resaltan al pasar
 
 Cuando las pestañas no caben, un borde difuminado indica que hay más en esa dirección. Desliza o desplaza horizontalmente para verlas; con el teclado, usa las flechas, Inicio o Fin.
 
+Los paneles desplazables usan una barra discreta adaptada al tema. Desplázate normalmente con el ratón o el dedo; con alto contraste se utiliza la barra del sistema.
+
 El diseño no conecta dispositivos por sí solo. Utiliza copias cifradas en Drive o una copia JSON verificada, y conserva otra copia independiente.

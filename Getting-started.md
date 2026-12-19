@@ -94,4 +94,6 @@ In spending-limit cards, actions also highlight on hover or keyboard focus; remo
 
 When a tab bar does not fit, a faded edge indicates more tabs in that direction. Swipe or scroll horizontally to reveal them; with the keyboard, use the arrow keys, Home or End.
 
+Scrollable panels use a discreet scrollbar that follows the theme. Scroll normally with your mouse or touch; system high-contrast settings use the native scrollbar.
+
 The layout does not connect devices by itself. Use encrypted Drive copies or a verified JSON backup, and retain an independent copy.
