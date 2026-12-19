@@ -60,6 +60,10 @@ Text fields and other form controls retain their browser menu. The quick menu is
 
 After any required confirmation, feedback starts before expensive preparation when possible. Browser authorization windows still open from your click. Do not repeat the action while its control is busy; if it fails, review the local message and retry. Protected dialog drafts remain available.
 
+When an economic-class filter is being checked in **Transactions**, its results area shows an updating cover instead of outdated matches. The classification runs on this device; if it cannot be completed, retry from the displayed message.
+
+In the monthly planner, changing the year, history window, view or calendar filter temporarily covers its analysis while it updates. The main planner controls and other Summary sections remain available; the analysis uses the latest selection.
+
 ### Find information
 
 Choose the magnifying glass in the header or press **Alt + Shift + F** to search the active portfolio on this device. The index is prepared in the background; its progress appears only inside Search. Search covers transactions, investments, labels, goals, loans, external assets and debts, planned items and selected sections. Reports and backup contents are not indexed. Up to 40 matches are shown; refine the words if needed. If some private data cannot be loaded, the search says so.

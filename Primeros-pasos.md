@@ -60,6 +60,10 @@ Los campos de texto y otros controles de formulario conservan el menú del naveg
 
 Tras cualquier confirmación necesaria, el indicador empieza antes de la preparación costosa cuando es posible. Las ventanas de autorización del navegador siguen abriéndose desde tu pulsación. No repitas la acción mientras su control esté ocupado; si falla, revisa el mensaje local y vuelve a intentarlo. Los borradores protegidos de los diálogos siguen disponibles.
 
+Mientras se comprueba un filtro de clase económica en **Movimientos**, el área de resultados muestra una cubierta de actualización en lugar de coincidencias desactualizadas. La clasificación se procesa en este dispositivo; si no puede completarse, reinténtala desde el mensaje mostrado.
+
+En el planificador mensual, al cambiar el año, el histórico, la vista o el filtro del calendario, una cubierta oculta temporalmente el análisis mientras se actualiza. Los controles principales del planificador y los demás apartados del Resumen siguen disponibles; el análisis utiliza la selección más reciente.
+
 ### Encuentra información
 
 Pulsa la lupa de la cabecera o **Alt + Shift + F** para buscar en la cartera activa desde este dispositivo. El índice se prepara en segundo plano y su progreso solo aparece dentro del buscador. Incluye movimientos, inversiones, etiquetas, objetivos, préstamos, activos y deudas externos, previsiones y algunas secciones. No indexa informes ni el contenido de copias. Muestra hasta 40 resultados: concreta las palabras si necesitas afinar. Si no se pueden cargar algunos datos privados, el buscador lo indica.
