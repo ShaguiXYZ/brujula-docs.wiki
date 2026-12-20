@@ -18,6 +18,8 @@ Limits and planned items keep their entered amount and currency. Display convers
 
 Expand **Cash outlook · Next 30/90 days** and add a planned payment or receipt to see estimated cash after those items over 30 and 90 days. It includes all planned items for the active portfolio and is independent of the selected activity period and label filters. Monthly items retain their selected day, adjusted to the last day of shorter months. Items due today are shown separately because the calculated balance already includes today's recorded movements; overdue items stay out of the forecast until you update their date. Brújula does not detect bills, reconcile planned items against imports or change recorded transactions. The forecast is only as complete as the items you enter.
 
+If private planning data cannot be read, the outlook is unavailable rather than showing an empty list or calculated amounts as if no commitments existed. The notice explains how to recover the data.
+
 Create or edit an item in its focused dialog. Cancel, Close or Escape returns to the outlook; if you changed the form, Brújula asks before discarding those changes.
 
 For a monthly item, leave **Day of month** empty to reveal a sparkle button proposing the day from **Next date**. Review its explanation and activate it to fill the draft. Changing the date never replaces an entered day. For example, a February date on the 28th does not establish whether the contract calls for the 28th, 29th, 30th or 31st: keep the actual recurring day. The proposal is calculated locally, without AI or external requests, and does not save the item.
@@ -30,6 +32,7 @@ The 30/90-day totals also include loan estimates explicitly enabled in [Net wort
 
 - Balances, net worth, composition and open positions show the current state or latest available closes. Recorded dividends are historical information, not an extra amount added to wealth.
 - Cash-flow cards show this month through today and compare the same elapsed calendar days of the previous month. The cash charts cover six calendar months; their balance change is **between visible closes**, not a full-period opening-to-ending change.
+- If cash data or required exchange rates are missing, the flow is not shown as positive or zero: a notice explains that it is unavailable.
 - **Purchase activity** covers six calendar months, including the current month. Its average divides recorded purchases by six; it is neither a full-month forecast nor investment performance.
 - **Top spending by label** covers three calendar months. **Observed average** divides recorded net spending by three, including the possibly incomplete current month. Missing records do not prove zero real spending. The dates and explanation also apply to each label's monthly average.
 - Investment evolution shows the available closes in its saved historical period. Adjust that period in **Summary → Market**; available history can shorten the interval. This does not change the Overview's cash or spending windows.
@@ -45,6 +48,8 @@ The planner loads when you first open it. If you switch tabs during loading, it 
 Expand the calculation explanation to read it alongside the planner and its notices.
 
 The summary, calendar, past audit and seasonality use the portfolio currency, with historical references converted at their dates. The **Future** view values nominal commitments using the latest suitable rate as an estimate. No future exchange rate is predicted.
+
+The **seasonal buffer** estimates a monthly reserve by spreading expected excesses over typical spending across twelve months. When data is insufficient, it shows a dash rather than claiming there are no peaks; even an estimate cannot guarantee future spending.
 
 Each month averages the same calendar month in previous years, so seasonal costs are kept. Choose **History used** (12 months, 2 years or 3 years; also 5 or 10 years when the complete available history allows it): three years is recommended because it smooths one-off events without mixing in outdated habits. The 5- and 10-year options stay hidden when complete months are missing. With less history Brújula uses what exists and tells you how many months it used. If a month has no history, the typical month is shown instead. Only complete months with classified transactions count; the current month and the first month of imported data are skipped. Give your labels an economic class in **Preferences → Labels** to get meaningful figures. Averages are estimates, not guarantees or financial advice.
 
@@ -67,6 +72,8 @@ Use **Filter by label** to choose one or more existing labels from the suggestio
 The filter also chooses which spending-limit cards to show, but does not change their calculations: each limit still includes all spending for its own label, even when transactions do not have the other selected labels.
 
 **Total calculated cash at each month end** always shows the whole portfolio, not a label subtotal. Its scope is stated immediately above the chart: label filters change inflows, outflows and net flow, not the balance line. Each account uses its latest closing balance at that point and subsequent transactions; without a close, its opening balance is an estimated EUR 0. The current month's point runs through the displayed end date, not a future month end.
+
+If a monthly balance is unavailable, the next point does not present a change from an earlier month as a monthly change. If labels fail to load, filtered activity is unavailable, but the whole-portfolio balance remains visible when its own data can be calculated.
 
 The balance summary shows the balance before the interval starts and at its end. **Over period** subtracts those two balances, including the first month's change even for a one-month selection. It does not subtract the first visible month-end close. Earlier history remains part of the starting balance; reconciliations and exchange-rate changes can make the variation differ from net cash flow. If an endpoint or required rate is unavailable, the variation remains unavailable rather than using a later close or assuming zero.
 
@@ -138,7 +145,7 @@ The [cash-flow review](Market-and-assistant#how-the-classifications-connect) reu
 
 1. Create the label in **Preferences → Labels** and assign it to the relevant transactions.
 2. Open **Personal finances**. When you already have active spending limits by label, **Spending limits by label** opens by default to show their status; if you have no limits yet, it remains collapsed. You can expand or collapse it at any time, and Brújula remembers your choice during the session.
-3. On each current-month card, use the pin in the upper-right corner to fix or release the limit; a filled, highlighted pin means it is fixed. **Edit** and **Remove** retain their labels and include icons in the lower action row. To add a limit or change an amount, use **Add or change a limit** below the cards: choose a saved label, enter a positive monthly limit in recorded EUR, and save. Saving a label that already has a limit replaces its amount. **Edit** on a card loads its values into this form. Changes apply to the current month immediately.
+3. On each current-month card, use the pin in the upper-right corner to fix or release the limit; a filled, highlighted pin means it is fixed. To add a limit, select **New limit**; to change one, select **Edit** on its card. The dialog lets you choose a saved label and enter a positive monthly limit in the portfolio currency. Saving a label that already has a limit replaces its amount. Changes apply to the current month immediately.
    To remove a limit, choose **Remove** on its card and confirm in the application dialog. Cancel to leave it unchanged. In local mode, the label stays excluded from automatic calculations for this portfolio: expand **Excluded from automatic calculations** and select **Allow calculation** to include it again, or save a new limit.
 4. Expand **Automatic calculations** to recalculate the current month's plan, including labels hidden by the filter:
    - **Calculate this month's limits** averages each active label's effective limits over the six complete months before the current month. Carried-forward limits count; months without an applicable limit for that label do not. A label with no limit history receives a spending estimate instead. Exclusions are respected.
@@ -149,7 +156,7 @@ The [cash-flow review](Market-and-assistant#how-the-classifications-connect) reu
 
 Limits cover only the final month in the selected period, through the displayed end date. Past months are read-only; following months inherit the current plan and fixed states until you change them.
 
-The overview counts the limits visible under the label filter. It separates confirmed overspending, limits within budget, partial spending and unavailable spending. Use **Sort by** to put exceeded limits first (the default, ordered by largest overspend), rank by percentage used or sort by label A–Z. Each card shows spending, the limit, the percentage used and how much remains or was exceeded. Partial spending is not treated as a confirmed outcome. **Unlabelled** has no spending-limit card.
+The overview counts the limits visible under the label filter. It separates confirmed overspending, limits within budget, partial spending and unavailable spending. The legend highlights confirmed limits at or above 80%, using the unrounded amount for the warning. Use **Sort by** to put exceeded limits first (the default, ordered by largest overspend), rank by percentage used or sort by label A–Z. Each card shows spending, the limit, the percentage used and how much remains or was exceeded. “Limit from spending” and “Average limit” identify the source and months used to calculate the limit, not the period of the spending shown. Partial spending is not treated as a confirmed outcome. **Unlabelled** has no spending-limit card.
 
 By default, **Hide zero spending** hides cards with confirmed zero spending. Turn it off to see or manage them; your choice is remembered for the session. Partial or unavailable spending remains visible. The card count reflects both filters, while the overview still includes limits for the selected labels, even when their cards are hidden.
 
