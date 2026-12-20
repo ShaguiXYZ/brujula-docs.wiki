@@ -119,6 +119,8 @@ In **Portfolio → Position adjustments**, choose **Record opening balance or ad
 
 The saved balance replaces the calculated position for that asset at the selected date; transactions on or before that date remain for reference and are not added again. It does not create transactions or invent gains. Review the confirmation before saving. To correct a saved balance, void it and create a replacement.
 
+The summary distinguishes active records from the full history. In **Adjustment log**, review dates, units, cost and reason, including voided adjustments. If there are more than 20 records, use the arrows to change pages.
+
 ## Create a linked portfolio
 
 1. Open **Preferences → Portfolios → Create linked portfolio**.

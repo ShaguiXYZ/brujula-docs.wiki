@@ -119,6 +119,8 @@ En **Cartera → Regularizar posiciones**, pulsa **Registrar saldo o regularizac
 
 El saldo guardado sustituye la posición calculada de ese activo en la fecha elegida; los movimientos de ese día y anteriores quedan como referencia y no se suman otra vez. No crea movimientos ni inventa ganancias. Revisa la confirmación antes de guardar. Para corregir un saldo, anúlalo y crea uno nuevo.
 
+El resumen distingue los registros vigentes del total histórico. En **Registro de ajustes**, consulta fechas, unidades, coste y motivo, incluidos los ajustes anulados. Si hay más de 20 registros, usa las flechas para cambiar de página.
+
 ## Crea una cartera linkada
 
 1. Abre **Preferencias → Carteras → Crear cartera linkada**.
