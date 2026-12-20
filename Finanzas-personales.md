@@ -10,7 +10,7 @@ La pestaña **Finanzas personales** del resumen empieza con las entradas, salida
 
 Cambia entre **Resumen**, **Patrimonio**, **Mercado**, **Finanzas personales** y **Planificador mensual** con las pestañas. Cuando una pestaña tiene el foco, usa las flechas, Inicio o Fin para cambiar la selección.
 
-Al abrir el planificador, un indicador centrado informa de su carga. Si no puede cargarse, puedes reintentarlo desde la misma pestaña.
+Al abrir por primera vez Finanzas personales o el planificador, un indicador informa de la carga. Si no puede completarse, puedes reintentarlo desde la misma pestaña.
 
 Los totales del análisis personal, el gasto por etiqueta, las comparaciones y el planificador usan la moneda de la cartera activa. Los importes originales se usan directamente cuando coinciden las divisas; los demás movimientos se convierten en sus fechas antes de sumar o calcular medias. El efectivo se reconstruye por cuenta/divisa y se valora en la fecha de cada saldo mostrado. Las variaciones entre saldos valorados pueden incluir FX. La falta de datos o cambios necesarios se explica expresamente.
 

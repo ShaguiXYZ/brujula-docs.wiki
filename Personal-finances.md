@@ -10,7 +10,7 @@ The dashboard's **Personal finances** tab starts with recorded cash inflows, out
 
 Switch between **Overview**, **Net worth**, **Market**, **Personal finances** and **Monthly planner** using the tabs. When a tab is focused, use the arrow keys, Home or End to change the selection.
 
-When opening the planner, a centered indicator shows that it is loading. If it cannot load, you can retry in the same tab.
+When first opening Personal finances or the planner, an indicator shows that the section is loading. If it cannot load, you can retry in the same tab.
 
 Personal-analysis totals, label spending, comparisons and the planner use the active portfolio currency. Original transaction amounts are used directly when currencies match; other movements convert at their dates before totals or averages are calculated. Cash is reconstructed by account/currency and valued at each displayed balance date. Changes between valued balances may include FX effects. Missing data or necessary rates remain explicit.
 
