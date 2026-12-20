@@ -40,7 +40,7 @@ Los totales de 30/90 días también incluyen estimaciones de préstamos activada
 
 La pestaña **Planificador mensual** muestra un calendario de 12 meses del año que elijas. Cada mes indica el gasto medio, la inversión media y los ingresos medios, las tres etiquetas donde más dinero se va, el margen previsto (ingresos − gasto − inversión neta) y una barra que compara su gasto con el del mes más caro del año. Los meses ya vividos muestran además lo que ocurrió, cómo se compara con la media, en qué se gastó más y sus mayores salidas de dinero; los meses futuros muestran las mayores salidas del mismo mes en años anteriores. Si una lista tiene más de tres registros, pulsa **Ver lista** para consultarla en un diálogo; estas selecciones no incluyen necesariamente todos los movimientos del mes. Los ingresos incluyen los dividendos, que se indican aparte. Si un mes no tiene movimientos clasificados, se estima con las entradas y salidas de efectivo sin clasificar y se marca con ~; asignar una clase económica a las etiquetas da cifras exactas.
 
-El planificador se carga al abrirlo por primera vez. Si falla la carga, pulsa **Reintentar**; cambiar de pestaña no descarta un filtro de etiquetas sin terminar.
+El planificador se carga al abrirlo por primera vez. Si cambias de pestaña durante la carga, se reanuda al volver. Si falla la carga, pulsa **Reintentar**; cambiar de pestaña no descarta un filtro de etiquetas sin terminar.
 
 Despliega la explicación de los cálculos para leerla junto al planificador y sus avisos.
 
@@ -58,7 +58,7 @@ La exclusión y la salida única son privadas para cada usuario y cartera en est
 
 **Flujo neto no equivale a ahorro personal.** También incluye compraventas de valores, ingresos y reintegros.
 
-Elige **Periodo de análisis** para cambiar la actividad, el gasto por etiqueta y el análisis personal. Por defecto, la actividad muestra **En lo que va de año**, salvo que se restaure una elección anterior. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista. Las comparaciones de mercado y los gráficos de evolución de cartera conservan sus propios controles de periodo.
+Elige **Periodo de análisis** para cambiar la actividad, el gasto por etiqueta, el análisis personal y el intervalo del gráfico de saldo de efectivo. Por defecto, la actividad muestra **En lo que va de año**, salvo que se restaure una elección anterior. La selección es independiente de los filtros de movimientos; las fechas visibles indican el intervalo de esta vista. Las comparaciones de mercado y los gráficos de evolución de cartera conservan sus propios controles de periodo.
 
 **En lo que va de año** abarca desde el 1 de enero hasta hoy. Los periodos de 3, 6 y 12 meses y de 2 y 5 años incluyen el mes natural actual; sus fechas exactas aparecen junto al selector. También puedes elegir el mes anterior completo. Del 1 al 15 de enero aparece un acceso opcional a los últimos 12 meses para obtener más contexto. Esta vista ofrece hasta cinco años; para consultar todo el historial usa **Movimientos**. El periodo afecta a la actividad, no cambia los datos guardados ni el saldo actual de la cartera.
 

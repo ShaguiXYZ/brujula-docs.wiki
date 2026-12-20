@@ -103,7 +103,7 @@ Interprétalo como **liquidez, no como ingresos, gastos o rentabilidad**. Las co
 
 ## Añade o edita un movimiento
 
-En **Movimientos**, pulsa **Añadir** para registrar una operación como aparece en el extracto. Introduce los importes en la moneda de la cartera; Brújula los normaliza a EUR y conserva los originales. Para cambiar un registro existente, pulsa **Editar** en su fila: si procede de otra moneda, el formulario muestra de nuevo sus importes originales. El origen de la cuenta y la identidad del movimiento no se pueden cambiar en ese formulario.
+En **Movimientos**, pulsa **Añadir** para registrar una operación como aparece en el extracto. Introduce los importes en la moneda de la cartera; Brújula los normaliza a EUR y conserva los originales. Al guardar, permaneces en la sección desde la que abriste el formulario. Para cambiar un registro existente, pulsa **Editar** en su fila: si procede de otra moneda, el formulario muestra de nuevo sus importes originales. El origen de la cuenta y la identidad del movimiento no se pueden cambiar en ese formulario.
 
 El formulario se abre en un diálogo. Pulsa **Cancelar**, **Cerrar** o Escape para volver a la lista; si has cambiado el formulario, Brújula pregunta antes de descartar los cambios.
 

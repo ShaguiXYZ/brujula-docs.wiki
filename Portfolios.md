@@ -103,7 +103,7 @@ Read it as **liquidity, not income, spending or return**. Purchases reduce cash 
 
 ## Add or edit a transaction
 
-In **Transactions**, choose **Add** to enter a movement as shown on your statement. Enter amounts in the portfolio currency; Brújula normalizes them to EUR and retains the original values. To change an existing record, choose **Edit** on its row: a foreign-currency record reopens with its original amounts. The account origin and transaction identity cannot be changed in that form.
+In **Transactions**, choose **Add** to enter a movement as shown on your statement. Enter amounts in the portfolio currency; Brújula normalizes them to EUR and retains the original values. After saving, you remain in the section where you opened the form. To change an existing record, choose **Edit** on its row: a foreign-currency record reopens with its original amounts. The account origin and transaction identity cannot be changed in that form.
 
 The form opens in a focused dialog. Cancel, Close or Escape returns to the list; if you changed the form, Brújula asks before discarding those changes.
 

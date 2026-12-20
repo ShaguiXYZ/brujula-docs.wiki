@@ -16,6 +16,8 @@ En **Preferencias → General**, abre **Ver instrucciones** para consultar los p
 
 Tras la primera carga completa, la PWA instalada se abre desde su propio icono y las vistas cargadas quedan disponibles sin conexión. Las importaciones, ediciones y la sincronización requieren un navegador compatible con almacenamiento local. Borrar los datos del sitio elimina los datos locales de ese dispositivo.
 
+Al abrir Brújula, la pantalla de bienvenida describe la fase en curso: preparar el almacenamiento privado, abrir el espacio, cargar registros y preferencias o preparar la vista. Las fases no son un porcentaje ni una estimación del tiempo restante. Las carteras grandes pueden tardar en prepararse y la animación puede detenerse mientras el navegador está ocupado.
+
 Cuando hay una versión nueva, Brújula puede ofrecer **Actualizar** o **Más tarde**. Guarda los cambios pendientes antes de actualizar. Si una instalación anterior no muestra el aviso, puede necesitar una recarga manual tras publicar la corrección; no borres los datos del sitio.
 
 Para identificar la aplicación que tienes abierta, entra en **Preferencias → General** y pulsa **Ver información** en **Acerca de Brújula**. El diálogo muestra la versión, la edición y, cuando se ha incluido al compilar, un identificador abreviado de compilación. **No disponible** significa que no se proporcionó ese identificador; no indica un fallo de actualización.

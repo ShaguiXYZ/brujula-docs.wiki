@@ -40,7 +40,7 @@ The 30/90-day totals also include loan estimates explicitly enabled in [Net wort
 
 The **Monthly planner** tab shows a 12-month calendar for the year you choose. Each month card shows average spending, average investment and average income, the three labels where most money goes, the expected margin (income − spending − net investment) and a bar comparing its spending with the heaviest month of the year. Months already lived also show what actually happened, how it compares with the average, where most was spent and the largest outflows; future months show the largest outflows of the same month in earlier years. When a list has more than three entries, choose **View list** to review it in a dialog; these selections are not necessarily all the month's movements. Income includes dividends, which are shown separately. If a month has no classified movements, it is estimated from unclassified cash inflows and outflows and marked with ~; giving your labels an economic class makes the figures exact.
 
-The planner loads when you first open it. If loading fails, choose **Retry**; switching tabs does not discard an unfinished label filter.
+The planner loads when you first open it. If you switch tabs during loading, it resumes when you return. If loading fails, choose **Retry**; switching tabs does not discard an unfinished label filter.
 
 Expand the calculation explanation to read it alongside the planner and its notices.
 
@@ -58,7 +58,7 @@ Exclusion and one-outflow settings are private to the user and portfolio in this
 
 **Net cash flow is not personal savings.** It also includes securities purchases/sales, deposits and withdrawals.
 
-Choose **Analysis period** to change account activity, spending by label and personal analysis. By default, activity starts with **Year to date**, unless a previous choice is restored. Its selection is separate from transaction filters; the displayed dates describe the period used by this view. Market comparisons and portfolio-history charts keep their own period controls.
+Choose **Analysis period** to change account activity, spending by label, personal analysis and the interval shown by the cash-balance chart. By default, activity starts with **Year to date**, unless a previous choice is restored. Its selection is separate from transaction filters; the displayed dates describe the period used by this view. Market comparisons and portfolio-history charts keep their own period controls.
 
 **Year to date** runs from 1 January through today. The 3, 6 and 12-month and 2 and 5-year options include the current calendar month; the exact dates appear beside the selector. You can also choose the complete previous month. From 1–15 January, an optional shortcut offers the last 12 months for more context. This view offers up to five years; use **Transactions** for all history. The period changes the activity shown, not the saved records or today's portfolio balance.
 

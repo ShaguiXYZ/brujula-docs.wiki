@@ -16,6 +16,8 @@ In **Preferences → General**, use **Show instructions** for your device. The *
 
 After the first complete load, the installed PWA opens from its own icon and the loaded views remain available offline. Imports, edits and synchronization require a compatible browser with local storage available. Clearing the site's browser data deletes that device's local data.
 
+While Brújula opens, its welcome screen describes the current stage: preparing private storage, opening your workspace, loading records and preferences, or preparing the view. The stages are not a percentage or an estimate of remaining time. Large portfolios can still take time to prepare, and the animation may pause while the browser is busy.
+
 When a new version is available, Brújula can offer **Update** or **Later**. Save unfinished work before updating. An older installation affected by a missing update notice may need one manual reload after the fix is published; do not clear site data.
 
 To identify the application currently open, select **Preferences → General → View information** under **About Brújula**. The dialog shows its version, edition and, when included in the build, a shortened build identifier. **Unavailable** means that identifier was not provided; it does not indicate an update failure.
