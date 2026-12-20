@@ -77,7 +77,7 @@ Nunca envíes contraseñas, extractos originales ni copias en un informe públic
 
 ### Elige qué copiar de un aviso de error
 
-En **Mensajes → Errores de la aplicación**, cada aviso ofrece **Copiar resumen seguro** para una primera consulta. Solo contiene la categoría del evento, la clase de error, la pantalla y la hora, además de categorías acotadas de importación cuando corresponda.
+En **Mensajes → Errores de la aplicación**, abre **Ver resumen seguro** para revisarlo y utiliza **Copiar resumen seguro** para una primera consulta. Solo contiene la categoría del evento, la clase de error, la pantalla y la hora, además de categorías acotadas de importación cuando corresponda.
 
 Los nuevos avisos guardados localmente también pueden ofrecer **Diagnóstico técnico local**, cerrado inicialmente. Ábrelo para revisar la versión, el identificador de compilación cuando esté disponible, la familia del navegador, el entorno, la sección de Preferencias cuando corresponda y las posiciones disponibles en el código generado de la aplicación. Hasta cinco clics, cambios o envíos de formulario genéricos de los dos minutos anteriores aportan contexto, no una prueba de la causa. No se registran valores de campos ni interacciones con contraseñas.
 

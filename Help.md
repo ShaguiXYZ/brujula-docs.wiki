@@ -77,7 +77,7 @@ Never send passwords, raw statements or backups in a public report. Do not promi
 
 ### Choose what to copy from an error notice
 
-In **Messages → Application errors**, each notice offers **Copy safe summary** for an initial enquiry. It contains only the event category, error class, screen and time, plus bounded import categories when applicable.
+In **Messages → Application errors**, open **View safe summary** to review it and use **Copy safe summary** for an initial enquiry. It contains only the event category, error class, screen and time, plus bounded import categories when applicable.
 
 New locally saved notices can also offer **Local technical diagnostic**, initially collapsed. Open it to review the captured app version, build identifier when available, browser family, runtime, Settings section when relevant, and available positions in the generated application bundle. Up to five generic clicks, changes or form submissions from the preceding two minutes provide context, not proof of the cause. No field values or password interactions are recorded.
 
