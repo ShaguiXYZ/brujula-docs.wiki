@@ -177,7 +177,7 @@ Choose a series directly from the selector to inspect it alone without aiming at
 
 In **Market → Every purchase has a story**, use the single **Investment** field to search by name, symbol, exchange or ISIN, then choose a suggestion. The autocomplete works like labels: combine words in any order, with or without accents; use the arrow keys and **Enter** to choose, or **Escape** to dismiss suggestions. Suggestions include available identifiers to distinguish equal names. Typing alone does not change the chart; an unmatched search keeps the current investment and explains that there are no matches.
 
-Filter by open positions or **No open position**, or use the previous and next buttons to explore one story at a time, including investments you have sold. From an open position in **Portfolio**, select **Investment story** to open that investment directly in Market.
+Filter by open positions or **No open position**, or use the previous and next buttons to explore one story at a time, including investments you have sold. From an open position in **Portfolio**, select **Investment story** beside its name to open that investment directly in Market.
 
 Under **Chart period**, choose:
 

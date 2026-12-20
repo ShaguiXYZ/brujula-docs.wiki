@@ -180,7 +180,7 @@ Elige una serie directamente en el selector para consultarla sola, sin tener que
 
 En **Mercado → Cada compra cuenta una historia**, usa el único campo **Inversión** para buscar por nombre, símbolo, mercado o ISIN y elige una sugerencia. El autocompletado funciona como el de etiquetas: combina palabras en cualquier orden, con o sin tildes; usa las flechas e **Intro** para elegir o **Escape** para cerrar las sugerencias. Estas incluyen los identificadores disponibles para distinguir nombres iguales. Escribir no cambia la gráfica; una búsqueda sin coincidencias conserva la inversión actual y lo indica.
 
-Filtra por posiciones abiertas o **Sin posición abierta**, o usa los botones anterior y siguiente para explorar una historia cada vez, también de inversiones que ya has vendido. Desde una posición abierta en **Cartera**, selecciona **Historia inversora** para abrir directamente esa inversión en Mercado.
+Filtra por posiciones abiertas o **Sin posición abierta**, o usa los botones anterior y siguiente para explorar una historia cada vez, también de inversiones que ya has vendido. Desde una posición abierta en **Cartera**, selecciona **Historia inversora** junto a su nombre para abrir directamente esa inversión en Mercado.
 
 En **Periodo del gráfico**, elige:
 
